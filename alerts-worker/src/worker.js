@@ -26,6 +26,15 @@ export async function sessionAlarms(env, sess, now, log) {
       const r = await push(env, { title: pre ? `⏰ ${x.label} opens in ${lead} min` : `🔔 ${x.label} is open`, message: `${x.name} opens at ${hm(open * 1000)} SAST · check your bias and zones`, priority: 4, tags: ['alarm_clock'] });
       if (r.ok) log.sent++; else log.errors.push(r.err || r.skip); } } }
 
+// ---- big-move warning: N minutes before a red box (market open where big moves usually start) for the pairs you trade ----
+export async function bigAlarms(env, big, now, log) {
+  if (!big || !big.on || !(big.rules || []).length) return; const lead = Math.max(1, Math.min(60, +big.lead || 10)); const groups = {};
+  for (const r of big.rules) { const D = tzYMD(r.tz, now * 1000); if (D.wd === 'Sat' || D.wd === 'Sun') continue; const a = tzEpoch(r.tz, D.y, D.m, D.d, r.a), b = tzEpoch(r.tz, D.y, D.m, D.d, r.b);
+    const at = a - lead * 60; if (now - at < 0 || now - at >= 60) continue; const G = groups[a] || (groups[a] = { a, b, names: [], pairs: [] }); G.b = Math.max(G.b, b);
+    if (!G.names.includes(r.n)) G.names.push(r.n); for (const x of r.pairs || []) if (!G.pairs.includes(x)) G.pairs.push(x); }
+  for (const G of Object.values(groups)) { const res = await push(env, { title: `🟥 Big move in ${lead} min — ${G.names.join(' + ')}`, message: `${G.pairs.join(' · ')} · red box ${hm(G.a * 1000)}–${hm(G.b * 1000)} SAST · get ready`, priority: 5, tags: ['rotating_light'] });
+    if (res.ok) log.sent++; else log.errors.push(res.err || res.skip); } }
+
 // one WebSocket to Deriv, many requests, answers matched by req_id
 export async function derivBatch(reqs, timeoutMs = 12000, WS = globalThis.WebSocket) {
   if (!reqs.length) return [];
@@ -69,6 +78,7 @@ export async function run(env, nowMs = Date.now(), WS) {
   let stDirty = false; const log = { at: nowMs, zones: 0, cc: [], sent: 0, errors: [] };
   const cc = cfg.cc || { on: false, sel: {} };
   await sessionAlarms(env, cfg.sess, now, log);
+  await bigAlarms(env, cfg.big, now, log);
   // what is due this minute
   const due = []; let B = 0;
   if (cc.on) for (const tf of Object.keys(TF)) { const b = boundary(tf, now, cc.anchor); if (now - b < 60 && (cc.sel[tf] || []).length) { due.push(tf); B = Math.max(B, b); } }
@@ -131,7 +141,8 @@ function cleanCfg(c) {
   const sel = {}; for (const tf of Object.keys(TF)) sel[tf] = ((c.cc && c.cc.sel && c.cc.sel[tf]) || []).slice(0, 40).map(pair).filter(p => p.deriv || p.binance);
   const zones = (c.zones || []).slice(0, 200).map(z => ({ ...pair(z), id: sym(z.id), lo: num(z.lo), hi: num(z.hi), mode: z.mode === 'close' ? 'close' : 'touch', tf: TF[z.tf] ? z.tf : '1h', repeat: !!z.repeat, on: !!z.on, armedAt: num(z.armedAt) || 0, kind: z.kind === 'level' ? 'level' : 'zone' })).filter(z => z.id && isFinite(z.lo) && isFinite(z.hi) && (z.deriv || z.binance));
   const ss = c.sess || {};
-  return { sess: { london: !!ss.london, ny: !!ss.ny, nyse: !!ss.nyse, atOpen: !!ss.atOpen, lead: Math.max(1, Math.min(120, +ss.lead || 15)) }, cc: { on: !!(c.cc && c.cc.on), anchor: c.cc && c.cc.anchor === 'utc' ? 'utc' : 'ny', from: String((c.cc && c.cc.from) || '00:00').slice(0, 5), to: String((c.cc && c.cc.to) || '23:59').slice(0, 5), sel }, zones, at: Date.now() };
+  const bg = c.big || {}; const big = { on: !!bg.on, lead: Math.max(1, Math.min(60, +bg.lead || 10)), rules: (bg.rules || []).slice(0, 20).map(r => ({ n: sym(r.n), tz: sym(r.tz), a: Math.max(0, Math.min(1439, num(r.a) || 0)), b: Math.max(0, Math.min(1440, num(r.b) || 0)), pairs: (r.pairs || []).slice(0, 40).map(sym) })).filter(r => r.tz) };
+  return { big, sess: { london: !!ss.london, ny: !!ss.ny, nyse: !!ss.nyse, atOpen: !!ss.atOpen, lead: Math.max(1, Math.min(120, +ss.lead || 15)) }, cc: { on: !!(c.cc && c.cc.on), anchor: c.cc && c.cc.anchor === 'utc' ? 'utc' : 'ny', from: String((c.cc && c.cc.from) || '00:00').slice(0, 5), to: String((c.cc && c.cc.to) || '23:59').slice(0, 5), sel }, zones, at: Date.now() };
 }
 export default {
   async scheduled(event, env, ctx) { ctx.waitUntil(run(env).catch(async e => { await env.KV.put('last', JSON.stringify({ at: Date.now(), errors: [String(e && e.message || e)] })).catch(() => { }); })); },

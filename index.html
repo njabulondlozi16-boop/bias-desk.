@@ -1744,6 +1744,16 @@ body.ui-neon.ui-galaxy .aurora{background:radial-gradient(900px 520px at 82% -8%
 #bga-red .bga-box{pointer-events:auto;max-width:min(560px,calc(100vw - 32px));padding:22px 26px;border-radius:18px;background:#1a0709;border:2px solid #f0435a;box-shadow:0 20px 60px rgba(0,0,0,.6);color:#fff;text-align:center}
 #bga-red h2{margin:0 0 6px;font:800 26px 'Space Grotesk',sans-serif;color:#ff6b7f;letter-spacing:.02em}#bga-red p{margin:4px 0;font-size:15px;color:#f4d4d8;line-height:1.5}#bga-red .bga-pairs{font:700 18px ui-monospace,Menlo,monospace;color:#fff;margin:10px 0}
 #bga-red button{margin-top:14px;border:none;border-radius:999px;padding:12px 30px;background:#f0435a;color:#fff;font:800 15px 'Space Grotesk',sans-serif;cursor:pointer}
+
+/* phone fit: bottom menu scrolls sideways (every page reachable), toolbars wrap, cards never wider than the screen */
+@media (max-width:760px){
+  .sn-links{overflow-x:auto;overflow-y:hidden;justify-content:flex-start!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .sn-links::-webkit-scrollbar{display:none}
+  .sn-links a{flex:1 0 auto;min-width:56px;padding:8px 4px!important;scroll-snap-align:start}
+  .tvh-right{flex-wrap:wrap;row-gap:6px;min-width:0;max-width:100%}
+  .iv-grid>*,.iv-card{min-width:0;max-width:100%}.iv-top{flex-wrap:wrap}
+  html,body{overflow-x:hidden}
+}
 </style>
 </head>
 <body>
@@ -1962,7 +1972,7 @@ body.ui-neon.ui-galaxy .aurora{background:radial-gradient(900px 520px at 82% -8%
 function lsGet(key, fallback=null){ try{ const v=localStorage.getItem(key); return v===null?fallback:JSON.parse(v);}catch(e){ console.warn('lsGet',e); return fallback; } }
 // ===== Version + "new version ready" banner — so an open tab never keeps running old code =====
 const ICON={"spike":"<svg viewBox=\"0 0 24 24\"><path d=\"M4 20V14M8 20V11M12 20V5M16 20V12M20 20V15\"/><path d=\"M12 2.5l-1.6 1.6h3.2z\"/></svg>","cog":"<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1\"/></svg>","zone":"<svg viewBox=\"0 0 24 24\"><rect x=\"3.5\" y=\"7\" width=\"17\" height=\"10\" rx=\"1.5\" stroke-dasharray=\"3 2.2\"/><path d=\"M12 4.2v1.3M9.6 12h4.8M10.2 12V10.6a1.8 1.8 0 0 1 3.6 0V12\"/></svg>","clock":"<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"13\" r=\"7.5\"/><path d=\"M12 9v4.2l2.6 1.6M9 3h6\"/></svg>","arrow": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 20L19 5\"/><path d=\"M11 5h8v8\"/></svg>", "fvg": "<svg viewBox=\"0 0 24 24\"><path d=\"M5 3v6M5 15v6M19 3v4M19 13v8\"/><rect x=\"3.5\" y=\"9\" width=\"3\" height=\"6\"/><rect x=\"17.5\" y=\"7\" width=\"3\" height=\"6\"/><rect x=\"8\" y=\"9.5\" width=\"8\" height=\"3\" stroke-dasharray=\"2 1.5\"/></svg>", "fib": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 5H21M3 9.5H21M3 13H21M3 19H21\"/><path d=\"M5 19L19 5\" stroke-dasharray=\"2 2\"/></svg>", "gear": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1\"/></svg>", "hray": "<svg viewBox=\"0 0 24 24\"><path d=\"M6 12H22\"/><circle cx=\"5\" cy=\"12\" r=\"2.2\"/></svg>", "cursor": "<svg viewBox=\"0 0 24 24\"><path d=\"M5 3l14 8-6.2 1.6L10 19z\"/></svg>", "line": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 20L20 4\"/><circle cx=\"4.5\" cy=\"19.5\" r=\"2\"/><circle cx=\"19.5\" cy=\"4.5\" r=\"2\"/></svg>", "rect": "<svg viewBox=\"0 0 24 24\"><rect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"1\"/><circle cx=\"4\" cy=\"6\" r=\"1.8\"/><circle cx=\"20\" cy=\"18\" r=\"1.8\"/></svg>", "vp": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 4v16M4 6h9M4 9h13M4 12h16M4 15h11M4 18h6\"/></svg>", "bell": "<svg viewBox=\"0 0 24 24\"><path d=\"M6 16V11a6 6 0 0112 0v5l1.5 2h-15z\"/><path d=\"M10 20.5a2 2 0 004 0\"/></svg>", "trash": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6\"/></svg>", "trade": "<svg viewBox=\"0 0 24 24\"><path d=\"M7 20V5M3.5 8.5 7 5l3.5 3.5M17 4v15M13.5 15.5 17 19l3.5-3.5\"/></svg>", "ms": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 17l4-5 3 3 5-8 3 4 3-3\"/><path d=\"M3 6h7M14 19h7\" stroke-dasharray=\"2 2\"/></svg>"};
-const BUILD='2026-11-28.1';
+const BUILD='2026-11-29.1';
 async function checkForUpdate(){
   if(!/^https?:/.test(location.protocol)) return;
   if(document.hidden||navigator.onLine===false||document.getElementById('update-bar')) return;
@@ -6588,6 +6598,11 @@ async function claim(key){ const run=()=>{ const c=lsGet('bd_claims',{})||{}; if
   try{ if(navigator.locks) return await navigator.locks.request('bd-claim',run); }catch(e){} return run(); }
 // --- phone push through ntfy (your topic stays on this device; it is never synced or uploaded) ---
 const PUSH_DEF={topic:'',on:true,sender:!(window.matchMedia&&matchMedia('(pointer:coarse)').matches),types:{cc:true,zone:true,price:true,trade:true,news:true}};
+
+// ---- keep the screen on (phones stop a website's timers when the screen locks — then in-app alerts can't ring). Device-only setting.
+function wakeOn(){ const v=lsGet('bd_wake',null); return v===null?matchMedia('(pointer:coarse)').matches:v===true; }
+let wakeLk=null; async function wakeSync(){ try{ if(!('wakeLock' in navigator)) return; if(wakeOn()&&!document.hidden){ if(!wakeLk){ wakeLk=await navigator.wakeLock.request('screen'); wakeLk.addEventListener('release',()=>{ wakeLk=null; }); } } else if(wakeLk){ await wakeLk.release(); wakeLk=null; } }catch(e){ wakeLk=null; } }
+document.addEventListener('visibilitychange',()=>wakeSync()); document.addEventListener('pointerdown',()=>{ if(!wakeLk) wakeSync(); },{passive:true}); setTimeout(wakeSync,3000);
 function pushCfg(){ const c=lsGet('bd_push',{})||{}; return {...PUSH_DEF,...c,types:{...PUSH_DEF.types,...(c.types||{})}}; }
 function pushSent(){ const n=lsGet('bd_push_n',{})||{}; return n.d===sastDay()?n.c||0:0; }
 async function pushPhone({title,message,priority=4,tags=[],click,type},force){
@@ -6729,7 +6744,8 @@ function srvPayload(){ const C=ccCfg(), ins=getInstruments(); const sel={};
   for(const a of getAlerts()){ if(!a.active) continue; const inst=ins.find(i=>i.symbol===a.sym); if(!inst) continue; let lv=a.price;
     if(a.kind==='line'){ const l=drawLines(a.sym).find(x=>x.id===a.lineId); if(!l||l.kind!=='hray') continue; lv=l.p1; } // trendlines stay browser-only (they slope)
     if(isFinite(lv)) zones.push({...srvPair(inst),id:a.id,lo:lv,hi:lv,mode:'touch',tf:'1h',repeat:false,on:true,armedAt:a.created||1,kind:'level'}); }
-  const S=saCfg(); return {cc:{on:C.on,anchor:C.anchor,from:C.from,to:C.to,sel},zones,sess:{london:!!S.london,ny:!!S.ny,nyse:!!S.nyse,lead:+S.lead||15,atOpen:!!S.atOpen}}; }
+  const B=bgaCfg(), rules={}; for(const inst of bgaPairs()) for(const w of bigRules(inst)){ const k=w.n+'|'+w.tz+'|'+w.a; const R=rules[k]||(rules[k]={n:w.n,tz:w.tz,a:w.a,b:w.b,pairs:[]}); const nm=inst.name||inst.symbol; if(!R.pairs.includes(nm)) R.pairs.push(nm); }
+  const S=saCfg(); return {big:{on:!!B.on,lead:+B.lead||10,rules:Object.values(rules)},cc:{on:C.on,anchor:C.anchor,from:C.from,to:C.to,sel},zones,sess:{london:!!S.london,ny:!!S.ny,nyse:!!S.nyse,lead:+S.lead||15,atOpen:!!S.atOpen}}; }
 let srvT=null, srvHash='', srvLast={ok:null,msg:''};
 function srvSoon(){ if(!srvOn()) return; clearTimeout(srvT); srvT=setTimeout(srvSync,3000); }
 async function srvSync(force){ if(!srvOn()||feedMode!=='live') return; const p=srvPayload(); const h=JSON.stringify(p); if(!force&&h===srvHash) return; // only when something changed (server storage has a daily write limit)
@@ -6762,6 +6778,7 @@ function renderAlertsPage(){ const root=$('alc-body'); if(!root) return; const P
     <div class="alc-row"><span>PC notifications: <b class="${perm==='granted'?'pos':'neg'}">${perm==='granted'?'on':perm==='denied'?'blocked in browser settings':'off'}</b></span>${perm==='default'?'<button class="btn-soft" id="alc-perm">Turn on</button>':''}</div>
     <label class="alc-f"><span>Sound on this PC for candle closes</span><select id="alc-pc"><option value="chime" ${C.pc==='chime'?'selected':''}>Short ring</option><option value="alarm" ${C.pc==='alarm'?'selected':''}>Full alarm</option><option value="off" ${C.pc==='off'?'selected':''}>Silent</option></select></label>
     <label class="check-row"><input type="checkbox" id="alc-loop" ${alertCfg().loop!==false?'checked':''}> Keep ringing until I press Stop <span class="alc-muted">(stops by itself after 30 min)</span></label>
+    <label class="check-row"><input type="checkbox" id="alc-wake" ${wakeOn()?'checked':''}> Keep the screen on while Bias Desk is open <span class="alc-muted">(phones pause websites when the screen locks, so alerts in the app need the screen on — or use the always-on server)</span></label>
     <label class="check-row"><input type="checkbox" id="alc-bga" ${bgaCfg().on?'checked':''}> 🟥 Red screen + alarm <select id="alc-bga-lead">${[5,10,15,20].map(n=>`<option value="${n}" ${+bgaCfg().lead===n?'selected':''}>${n} min</option>`).join('')}</select> before a red big-move box <span class="alc-muted">(${bgaPairs().map(i=>i.name||i.symbol).join(', ')})</span></label>
     <p class="alc-muted">Each alert stays on screen until you press Stop. On your phone they arrive as urgent — in the ntfy app open your topic's settings and turn on "Keep alerting for highest priority" so the phone keeps ringing too. Keep Bias Desk open on the PC (minimised is fine).</p>
     </div></div></section>
@@ -6810,7 +6827,7 @@ function renderAlertsPage(){ const root=$('alc-body'); if(!root) return; const P
   root.querySelectorAll('[data-pt]').forEach(x=>x.addEventListener('change',()=>{ const P=pushCfg(); saveP({types:{...P.types,[x.dataset.pt]:x.checked}}); }));
   $('alc-test').addEventListener('click',async()=>{ const r=$('alc-test-r'); r.textContent='Sending…'; const res=await pushPhone({title:'Bias Desk test ✅',message:`Phone alerts work · ${sastHM(Date.now())} SAST`,priority:4,tags:['white_check_mark'],type:'test'},true); r.textContent=res.ok?'Sent — check your phone':'Not sent: '+(res.skip||res.err); });
   $('alc-perm')?.addEventListener('click',async()=>{ await askNotify(); renderAlertsPage(); });
-  (()=>{ $('alc-bga')?.addEventListener('change',e=>{ lsSet('bd_bigalarm',{...bgaCfg(),on:e.target.checked}); toast(e.target.checked?'Red-screen warning on':'Red-screen warning off'); }); $('alc-bga-lead')?.addEventListener('change',e=>{ lsSet('bd_bigalarm',{...bgaCfg(),lead:+e.target.value}); toast('Warning '+e.target.value+' min before the red box'); }); $('alc-loop')?.addEventListener('change',e=>{ lsSet('bd_alert_cfg',{...(lsGet('bd_alert_cfg',{})||{}),loop:e.target.checked}); toast(e.target.checked?'Alerts ring until you press Stop':'Alerts ring once'); }); return $('alc-pc'); })().addEventListener('change',e=>{ saveC({pc:e.target.value}); if(e.target.value!=='off') playAlarm(alertCfg().tone,e.target.value==='chime'?2.2:4,{preview:true}); });
+  (()=>{ $('alc-wake')?.addEventListener('change',e=>{ lsSet('bd_wake',e.target.checked); wakeSync(); toast(e.target.checked?'Screen stays on while Bias Desk is open':'Screen can lock again'); }); $('alc-bga')?.addEventListener('change',e=>{ lsSet('bd_bigalarm',{...bgaCfg(),on:e.target.checked}); srvSoon(); toast(e.target.checked?'Red-screen warning on':'Red-screen warning off'); }); $('alc-bga-lead')?.addEventListener('change',e=>{ lsSet('bd_bigalarm',{...bgaCfg(),lead:+e.target.value}); srvSoon(); toast('Warning '+e.target.value+' min before the red box'); }); $('alc-loop')?.addEventListener('change',e=>{ lsSet('bd_alert_cfg',{...(lsGet('bd_alert_cfg',{})||{}),loop:e.target.checked}); toast(e.target.checked?'Alerts ring until you press Stop':'Alerts ring once'); }); return $('alc-pc'); })().addEventListener('change',e=>{ saveC({pc:e.target.value}); if(e.target.value!=='off') playAlarm(alertCfg().tone,e.target.value==='chime'?2.2:4,{preview:true}); });
   $('alc-on').addEventListener('change',e=>saveC({on:e.target.checked}));
   $('alc-anchor').addEventListener('change',e=>{ saveC({anchor:e.target.value}); ccLast=null; _anc.at=0; msCache&&msCache.clear&&msCache.clear(); renderAlertsPage(); toast('Charts now cut 4H / daily candles at '+(e.target.value==='utc'?'UTC midnight':'17:00 New York')+' — reopen the chart to reload'); });
   $('alc-from').addEventListener('change',e=>saveC({from:e.target.value||'00:00'})); $('alc-to').addEventListener('change',e=>saveC({to:e.target.value||'23:59'}));
@@ -7096,7 +7113,7 @@ async function bgaTick(nowS){ const C=bgaCfg(); if(!C.on||rp.active) return; con
   for(const G of Object.values(groups)) G.w.n=G.names.join(' + ');
   for(const [k,G] of Object.entries(groups)){ const key='bga:'+k; if(bgaFired[key]) continue; bgaFired[key]=1; if(!(await claim(key))) continue;
     const mins=Math.max(1,Math.round((G.w.a-nowS)/60)), pairs=G.list.join(' · '), when=`${G.w.n} red box ${sastHM(G.w.a*1000)}–${sastHM(G.w.b*1000)} SAST`;
-    fireAlert(`🟥 Big move in ${mins} min — ${G.w.n}`,`${pairs} · ${when}`,'bad',key,{sound:'alarm',ptype:'price',prio:5,tags:['rotating_light'],noToast:true});
+    fireAlert(`🟥 Big move in ${mins} min — ${G.w.n}`,`${pairs} · ${when}`,'bad',key,{sound:'alarm',ptype:'price',prio:5,tags:['rotating_light'],noToast:true,push:!srvOn()});
     bgaShow(`Big move in ${mins} minutes`,pairs,when); } }
 setInterval(()=>{ bgaTick(Math.floor(Date.now()/1000)).catch(()=>{}); },10000);
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&document.getElementById('bga-red')){ document.getElementById('bga-red').remove(); alStopAll(); } });
