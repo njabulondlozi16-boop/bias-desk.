@@ -86,8 +86,8 @@ jobs:
           URL: ${{ steps.dep.outputs.url }}
           KEY: ${{ secrets.ALERTS_KEY }}
         run: |
-          sleep 15
           echo "Server address: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
+          for i in $(seq 1 24); do H=$(curl -sS -m 15 "$URL/health" 2>&1); case "$H" in *'"ok":true'*) break;; esac; echo "waiting for the new address ($i): $H"; sleep 15; done
           echo "Health: $(curl -s "$URL/health")" | tee -a "$GITHUB_STEP_SUMMARY"
           echo "Deriv from Cloudflare: $(curl -s -H "X-Key: $KEY" "$URL/probe")" | tee -a "$GITHUB_STEP_SUMMARY"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "Test push: $(curl -s -H "X-Key: $KEY" "$URL/test")" | tee -a "$GITHUB_STEP_SUMMARY"; fi
