@@ -43,6 +43,22 @@ jobs:
             ID=$(curl -s -X POST -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" -d '{"title":"bias-desk-alerts"}' "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/storage/kv/namespaces" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);if(!j.success){console.error(JSON.stringify(j.errors));process.exit(1)}console.log(j.result.id)})')
           fi
           sed -i "s/KV_ID_PLACEHOLDER/$ID/" wrangler.toml
+      - name: workers.dev address (new accounts have none yet)
+        if: steps.chk.outputs.ok == '1'
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACC: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          API="https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain"
+          CUR=$(curl -s -H "Authorization: Bearer $CF" "$API" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const j=JSON.parse(s);console.log(j.success&&j.result&&j.result.subdomain||"")}catch(e){console.log("")}})')
+          if [ -n "$CUR" ]; then echo "workers.dev address: $CUR"; exit 0; fi
+          for i in 1 2 3 4 5; do
+            NAME="biasdesk-$(openssl rand -hex 3)"
+            OUT=$(curl -s -X PUT -H "Authorization: Bearer $CF" -H "Content-Type: application/json" -d "{\"subdomain\":\"$NAME\"}" "$API")
+            if echo "$OUT" | grep -q '"success":true'; then echo "Registered workers.dev address: $NAME"; sleep 20; exit 0; fi
+            echo "try $i: $OUT"
+          done
+          echo "Could not register a workers.dev address" | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
       - name: Deploy
         if: steps.chk.outputs.ok == '1'
         id: dep
@@ -50,7 +66,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          npx --yes wrangler@4 deploy 2>&1 | tee deploy.log
+          set -o pipefail; npx --yes wrangler@4 deploy 2>&1 | tee deploy.log
           URL=$(grep -o 'https://[a-zA-Z0-9.-]*workers\.dev' deploy.log | head -1)
           echo "url=$URL" >> "$GITHUB_OUTPUT"
       - name: Secrets
