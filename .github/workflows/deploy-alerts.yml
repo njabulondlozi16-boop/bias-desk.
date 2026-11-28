@@ -55,7 +55,7 @@ jobs:
           for i in 1 2 3 4 5; do
             NAME="biasdesk-$(openssl rand -hex 3)"
             OUT=$(curl -s -X PUT -H "Authorization: Bearer $CF" -H "Content-Type: application/json" -d "{\"subdomain\":\"$NAME\"}" "$API")
-            if echo "$OUT" | grep -q '"success":true'; then echo "Registered workers.dev address: $NAME"; sleep 20; exit 0; fi
+            if echo "$OUT" | grep -Eq '"success": *true'; then echo "Registered workers.dev address: $NAME"; sleep 20; exit 0; fi
             echo "try $i: $OUT"
           done
           echo "Could not register a workers.dev address" | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
