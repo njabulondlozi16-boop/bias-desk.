@@ -66,8 +66,8 @@ export async function push(env, msg) {
   const headers = env.NTFY_TOKEN ? { Authorization: 'Bearer ' + env.NTFY_TOKEN } : {};
   const body = JSON.stringify({ topic: env.NTFY_TOPIC, click: SITE, ...msg });
   if (env.DRY_RUN) { (env.SENT ||= []).push(JSON.parse(body)); return { ok: true }; }
-  for (let i = 0; i < 3; i++) { try { const r = await fetch('https://ntfy.sh/', { method: 'POST', body, headers }); if (r.ok) return { ok: true }; if (r.status === 429) return { err: 'ntfy limit' }; } catch (e) { } await new Promise(r => setTimeout(r, 800 * (i + 1))); }
-  return { err: 'ntfy unreachable' };
+  let why = ''; for (let i = 0; i < 3; i++) { try { const r = await fetch('https://ntfy.sh/', { method: 'POST', body, headers: { 'Content-Type': 'application/json', ...headers } }); if (r.ok) return { ok: true }; if (r.status === 429) return { err: 'ntfy limit' }; why = 'HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160); } catch (e) { why = String(e && e.message || e).slice(0, 160); } await new Promise(r => setTimeout(r, 800 * (i + 1))); }
+  return { err: 'ntfy unreachable: ' + why };
 }
 
 // ---- the every-minute job ----
