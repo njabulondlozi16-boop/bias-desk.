@@ -57,6 +57,9 @@ async function getCandles(items, WS) {
   const res = await derivBatch(der.map(x => ({ ticks_history: x.deriv, adjust_start_time: 1, count: x.n, end: 'latest', style: 'candles', granularity: x.g })), 12000, WS);
   const map = {}; der.forEach((x, i) => { map[x.key] = candles(res[i]); });
   await Promise.all(bn.map(async x => { map[x.key] = await binance(x.binance, x.g === 60 ? '1m' : x.g === 900 ? '15m' : '1h', x.n); }));
+  // Binance often refuses Cloudflare's servers → use Deriv's price for the same coin instead
+  const fb = bn.filter(x => !(map[x.key] || []).length && x.deriv);
+  if (fb.length) { const r2 = await derivBatch(fb.map(x => ({ ticks_history: x.deriv, adjust_start_time: 1, count: x.n, end: 'latest', style: 'candles', granularity: x.g })), 12000, WS); fb.forEach((x, i) => { map[x.key] = candles(r2[i]); }); }
   return map;
 }
 function agg(cs, B, s) { const w = (cs || []).filter(c => c.time >= B - s && c.time < B); if (!w.length) return null; return { o: w[0].open, h: Math.max(...w.map(c => c.high)), l: Math.min(...w.map(c => c.low)), c: w[w.length - 1].close }; }
