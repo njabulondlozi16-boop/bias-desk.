@@ -64,7 +64,8 @@ function agg(cs, B, s) { const w = (cs || []).filter(c => c.time >= B - s && c.t
 export async function push(env, msg) {
   if (!env.NTFY_TOPIC) return { skip: 'no topic' };
   const headers = env.NTFY_TOKEN ? { Authorization: 'Bearer ' + env.NTFY_TOKEN } : {};
-  const body = JSON.stringify({ topic: env.NTFY_TOPIC, click: SITE, ...msg });
+  const topic = String(env.NTFY_TOPIC).trim().replace(/^https?:\/\/ntfy\.sh\//i, '').replace(/\/+$/, ''); // the saved secret can carry a stray space / line break
+  const body = JSON.stringify({ topic, click: SITE, ...msg });
   if (env.DRY_RUN) { (env.SENT ||= []).push(JSON.parse(body)); return { ok: true }; }
   let why = ''; for (let i = 0; i < 3; i++) { try { const r = await fetch('https://ntfy.sh/', { method: 'POST', body, headers: { 'Content-Type': 'application/json', ...headers } }); if (r.ok) return { ok: true }; if (r.status === 429) return { err: 'ntfy limit' }; why = 'HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160); } catch (e) { why = String(e && e.message || e).slice(0, 160); } await new Promise(r => setTimeout(r, 800 * (i + 1))); }
   return { err: 'ntfy unreachable: ' + why };
