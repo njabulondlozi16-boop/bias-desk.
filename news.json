@@ -1,166 +1,198 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-11-29T00:04:21Z",
+ "fetched": "2026-11-29T09:30:28Z",
  "events": [
   {
-   "t": 1795392000,
+   "t": 1795947300,
+   "cur": "ALL",
+   "title": "OPEC-JMMC Meetings",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1795950900,
+   "cur": "ALL",
+   "title": "OPEC Meetings",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796000700,
    "cur": "JPY",
-   "title": "Bank Holiday",
-   "impact": "holiday",
+   "title": "BOJ Gov Ueda Speaks",
+   "impact": "high",
    "forecast": "",
    "previous": ""
   },
   {
-   "t": 1795421700,
+   "t": 1796023740,
    "cur": "EUR",
-   "title": "French Flash Manufacturing PMI",
+   "title": "German Prelim CPI m/m",
    "impact": "medium",
-   "forecast": "49.8",
-   "previous": "49.3"
+   "forecast": "-0.3%",
+   "previous": "-0.2%"
   },
   {
-   "t": 1795421700,
-   "cur": "EUR",
-   "title": "French Flash Services PMI",
-   "impact": "medium",
-   "forecast": "47.4",
-   "previous": "48.4"
-  },
-  {
-   "t": 1795422600,
-   "cur": "EUR",
-   "title": "German Flash Manufacturing PMI",
-   "impact": "medium",
-   "forecast": "54.1",
-   "previous": "54.2"
-  },
-  {
-   "t": 1795422600,
-   "cur": "EUR",
-   "title": "German Flash Services PMI",
-   "impact": "medium",
-   "forecast": "52.4",
-   "previous": "51.7"
-  },
-  {
-   "t": 1795426200,
-   "cur": "GBP",
-   "title": "Flash Manufacturing PMI",
-   "impact": "medium",
-   "forecast": "53.0",
-   "previous": "52.8"
-  },
-  {
-   "t": 1795426200,
-   "cur": "GBP",
-   "title": "Flash Services PMI",
-   "impact": "medium",
-   "forecast": "53.0",
-   "previous": "53.1"
-  },
-  {
-   "t": 1795445100,
-   "cur": "USD",
-   "title": "Flash Manufacturing PMI",
-   "impact": "medium",
-   "forecast": "54.5",
-   "previous": "56.0"
-  },
-  {
-   "t": 1795445100,
-   "cur": "USD",
-   "title": "Flash Services PMI",
-   "impact": "medium",
-   "forecast": "55.6",
-   "previous": "57.9"
-  },
-  {
-   "t": 1795532400,
-   "cur": "USD",
-   "title": "CB Consumer Confidence",
-   "impact": "medium",
-   "forecast": "92.4",
-   "previous": "91.7"
-  },
-  {
-   "t": 1795541100,
+   "t": 1796045400,
    "cur": "CAD",
-   "title": "BOC Gov Macklem Speaks",
+   "title": "GDP m/m",
+   "impact": "high",
+   "forecast": "-0.1%",
+   "previous": "0.0%"
+  },
+  {
+   "t": 1796049000,
+   "cur": "EUR",
+   "title": "ECB President Lagarde Speaks",
    "impact": "medium",
    "forecast": "",
    "previous": ""
   },
   {
-   "t": 1795566600,
+   "t": 1796056200,
+   "cur": "EUR",
+   "title": "ECB President Lagarde Speaks",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796112900,
    "cur": "AUD",
+   "title": "RBA Gov Bullock Speaks",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796119200,
+   "cur": "EUR",
+   "title": "Core CPI Flash Estimate y/y",
+   "impact": "medium",
+   "forecast": "2.6%",
+   "previous": "2.5%"
+  },
+  {
+   "t": 1796119200,
+   "cur": "EUR",
+   "title": "CPI Flash Estimate y/y",
+   "impact": "medium",
+   "forecast": "3.8%",
+   "previous": "4.0%"
+  },
+  {
+   "t": 1796137200,
+   "cur": "USD",
+   "title": "ISM Manufacturing PMI",
+   "impact": "medium",
+   "forecast": "55.2",
+   "previous": "55.5"
+  },
+  {
+   "t": 1796137200,
+   "cur": "USD",
+   "title": "JOLTS Job Openings",
+   "impact": "medium",
+   "forecast": "7.49M",
+   "previous": "7.52M"
+  },
+  {
+   "t": 1796171400,
+   "cur": "AUD",
+   "title": "GDP q/q",
+   "impact": "high",
+   "forecast": "0.5%",
+   "previous": "0.4%"
+  },
+  {
+   "t": 1796196600,
+   "cur": "CHF",
    "title": "CPI m/m",
    "impact": "high",
-   "forecast": "0.4%",
-   "previous": "0.8%"
+   "forecast": "-0.3%",
+   "previous": "0.2%"
   },
   {
-   "t": 1795566600,
-   "cur": "AUD",
-   "title": "CPI y/y",
+   "t": 1796200800,
+   "cur": "EUR",
+   "title": "ECB President Lagarde Speaks",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796288400,
+   "cur": "EUR",
+   "title": "ECB President Lagarde Speaks",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796310000,
+   "cur": "USD",
+   "title": "ISM Services PMI",
+   "impact": "medium",
+   "forecast": "54.6",
+   "previous": "54.5"
+  },
+  {
+   "t": 1796391000,
+   "cur": "CAD",
+   "title": "Employment Change",
    "impact": "high",
-   "forecast": "4.7%",
+   "forecast": "20.3K",
+   "previous": "-4.7K"
+  },
+  {
+   "t": 1796391000,
+   "cur": "CAD",
+   "title": "Unemployment Rate",
+   "impact": "high",
+   "forecast": "6.7%",
+   "previous": "6.7%"
+  },
+  {
+   "t": 1796391000,
+   "cur": "USD",
+   "title": "Average Hourly Earnings m/m",
+   "impact": "high",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "t": 1796391000,
+   "cur": "USD",
+   "title": "Non-Farm Employment Change",
+   "impact": "high",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "t": 1796391000,
+   "cur": "USD",
+   "title": "Unemployment Rate",
+   "impact": "high",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "t": 1796396400,
+   "cur": "USD",
+   "title": "Prelim UoM Consumer Sentiment",
+   "impact": "medium",
+   "forecast": "53.1",
+   "previous": "51.0"
+  },
+  {
+   "t": 1796396400,
+   "cur": "USD",
+   "title": "Prelim UoM Inflation Expectations",
+   "impact": "medium",
+   "forecast": "",
    "previous": "4.3%"
-  },
-  {
-   "t": 1795566600,
-   "cur": "AUD",
-   "title": "Trimmed Mean CPI m/m",
-   "impact": "high",
-   "forecast": "0.3%",
-   "previous": "0.3%"
-  },
-  {
-   "t": 1795613400,
-   "cur": "USD",
-   "title": "Core PCE Price Index m/m",
-   "impact": "high",
-   "forecast": "0.3%",
-   "previous": "0.3%"
-  },
-  {
-   "t": 1795613400,
-   "cur": "USD",
-   "title": "Prelim GDP q/q",
-   "impact": "high",
-   "forecast": "3.5%",
-   "previous": "3.4%"
-  },
-  {
-   "t": 1795613400,
-   "cur": "USD",
-   "title": "Prelim GDP Price Index q/q",
-   "impact": "medium",
-   "forecast": "2.3%",
-   "previous": "2.3%"
-  },
-  {
-   "t": 1795616100,
-   "cur": "GBP",
-   "title": "Monetary Policy Report Hearings",
-   "impact": "medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1795698000,
-   "cur": "USD",
-   "title": "Bank Holiday",
-   "impact": "holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1795735800,
-   "cur": "JPY",
-   "title": "Tokyo Core CPI y/y",
-   "impact": "medium",
-   "forecast": "3.0%",
-   "previous": "2.6%"
   }
  ]
 }
