@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28 14:16 SAST",
+ "generated_at": "2026-11-29 17:27 SAST",
  "data_date": "2026-11-27",
  "markets_scanned": 181,
  "note": "Ideas to research with your own technical analysis - not trade signals and not financial advice.",
@@ -583,10 +583,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 127.48 on strong volume",
    "cancel": "A close back below the 20-day average (118.91)"
@@ -627,10 +627,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 93.48 on strong volume",
    "cancel": "A close back below the 20-day average (91.1)"
@@ -671,10 +671,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 1101.3 on strong volume",
    "cancel": "A close back below the 20-day average (1052.37)"
@@ -715,10 +715,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 179.68 on strong volume",
    "cancel": "A close back below the 20-day average (170.29)"
@@ -759,10 +759,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 174.56 on strong volume",
    "cancel": "A close back below the 20-day average (168.5)"
@@ -803,10 +803,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 18550.0 on strong volume",
    "cancel": "A close back below the 20-day average (17442.6)"
@@ -847,10 +847,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 596.92 on strong volume",
    "cancel": "A close back below the 20-day average (575.68)"
@@ -888,13 +888,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 397.78"
@@ -935,10 +935,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 35310.0 on strong volume",
    "cancel": "A close back below the 20-day average (34111.8)"
@@ -979,10 +979,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 360.83 on strong volume",
    "cancel": "A close back below the 20-day average (349.04)"
@@ -1020,13 +1020,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 244.81"
@@ -1067,10 +1067,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 441.41 on strong volume",
    "cancel": "A close back below the 20-day average (419.77)"
@@ -1111,10 +1111,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 49619.0 on strong volume",
    "cancel": "A close back below the 20-day average (46995.15)"
@@ -1155,10 +1155,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 481.21 on strong volume",
    "cancel": "A close back below the 20-day average (459.42)"
@@ -1199,10 +1199,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 101.81 on strong volume",
    "cancel": "A close back below the 20-day average (98.28)"
@@ -1243,10 +1243,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 681.99 on strong volume",
    "cancel": "A close back below the 20-day average (651.33)"
@@ -1287,10 +1287,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 196.08 on strong volume",
    "cancel": "A close back below the 20-day average (183.92)"
@@ -1331,10 +1331,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 237.27 on strong volume",
    "cancel": "A close back below the 20-day average (229.2)"
@@ -1372,13 +1372,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 1374.52"
@@ -1419,10 +1419,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 18370.0 on strong volume",
    "cancel": "A close back below the 20-day average (17274.15)"
@@ -1463,10 +1463,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 546.4 on strong volume",
    "cancel": "A close back below the 20-day average (518.94)"
@@ -1507,10 +1507,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 68.92 on strong volume",
    "cancel": "A close back below the 20-day average (66.61)"
@@ -1548,13 +1548,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 560.76"
@@ -1595,10 +1595,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 21651.0 on strong volume",
    "cancel": "A close back below the 20-day average (21014.35)"
@@ -1636,13 +1636,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 16563.0"
@@ -1683,10 +1683,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 176.73 on strong volume",
    "cancel": "A close back below the 20-day average (162.95)"
@@ -1724,13 +1724,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 25756.0"
@@ -1768,13 +1768,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 193.97"
@@ -1812,13 +1812,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 123.11"
@@ -1859,10 +1859,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 9548.0 on strong volume",
    "cancel": "A close back below the 20-day average (9119.9)"
@@ -1900,13 +1900,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 87.13"
@@ -1944,13 +1944,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 26.31"
@@ -1991,10 +1991,10 @@
     "trades": 584,
     "win_rate": 0.459,
     "avg_ret_pct": 0.81,
-    "holding_pct": 1.88,
-    "edge_pct": -1.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.88% for just holding."
+    "holding_pct": 1.87,
+    "edge_pct": -1.06,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 46% of 584 cases, avg +0.81% a trade after costs, vs +1.87% for just holding."
    },
    "confirm": "A daily close above 110.85 on strong volume",
    "cancel": "A close back below the 20-day average (106.65)"
@@ -2032,13 +2032,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 235.96"
@@ -2076,13 +2076,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 479.4"
@@ -2120,13 +2120,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 78.2"
@@ -2164,13 +2164,13 @@
    "history": {
     "key": "pullback_uptrend",
     "status": "research",
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_ret_pct": 0.43,
-    "holding_pct": 1.72,
-    "edge_pct": -1.29,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 43% of 552 cases, avg +0.43% a trade after costs, vs +1.72% for just holding."
+    "holding_pct": 1.71,
+    "edge_pct": -1.28,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 43% of 558 cases, avg +0.43% a trade after costs, vs +1.71% for just holding."
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 57.88"
@@ -2210,10 +2210,10 @@
     "trades": 163,
     "win_rate": 0.301,
     "avg_ret_pct": 1.96,
-    "holding_pct": 2.03,
-    "edge_pct": -0.07,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 30% of 163 cases, avg +1.96% a trade after costs, vs +2.03% for just holding."
+    "holding_pct": 2.0,
+    "edge_pct": -0.04,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 30% of 163 cases, avg +1.96% a trade after costs, vs +2.00% for just holding."
    },
    "confirm": "Price keeps holding above the gap-day low",
    "cancel": "Price fills the gap (125.53)"
@@ -2253,10 +2253,10 @@
     "trades": 130,
     "win_rate": 0.262,
     "avg_ret_pct": -1.19,
-    "holding_pct": -1.03,
-    "edge_pct": -0.16,
-    "period": "2023-01-01 to 2026-11-24",
-    "text": "Since 2023 this setup won 26% of 130 cases, avg -1.19% a trade after costs, vs -1.03% for just holding."
+    "holding_pct": -1.01,
+    "edge_pct": -0.18,
+    "period": "2023-01-01 to 2026-11-28",
+    "text": "Since 2023 this setup won 26% of 130 cases, avg -1.19% a trade after costs, vs -1.01% for just holding."
    },
    "confirm": "Bounces fail below the gap",
    "cancel": "Price fills the gap (310.02)"
@@ -2299,7 +2299,7 @@
     "avg_ret_pct": -3.19,
     "holding_pct": -1.33,
     "edge_pct": -1.86,
-    "period": "2023-01-01 to 2026-11-24",
+    "period": "2023-01-01 to 2026-11-28",
     "text": "Since 2023 this setup won 36% of 75 cases, avg -3.19% a trade after costs, vs -1.33% for just holding."
    },
    "confirm": "Lower lows continue",
@@ -2341,7 +2341,7 @@
     "avg_ret_pct": -3.19,
     "holding_pct": -1.33,
     "edge_pct": -1.86,
-    "period": "2023-01-01 to 2026-11-24",
+    "period": "2023-01-01 to 2026-11-28",
     "text": "Since 2023 this setup won 36% of 75 cases, avg -3.19% a trade after costs, vs -1.33% for just holding."
    },
    "confirm": "Lower lows continue",
@@ -2493,12 +2493,12 @@
     "avg_ret_pct": 0.81,
     "profit_factor": 1.2,
     "max_dd_pct_at_1pct_risk": -33.1,
-    "cagr_pct_at_1pct_risk": 13.2,
+    "cagr_pct_at_1pct_risk": 13.1,
     "sharpe": 0.81,
-    "avg_days": 31.4
+    "avg_days": 31.3
    },
-   "baseline_avg_ret_pct": 1.88,
-   "edge_vs_holding_pct": -1.07,
+   "baseline_avg_ret_pct": 1.87,
+   "edge_vs_holding_pct": -1.06,
    "settings": {
     "dist": 0.02,
     "vmult": 1.2,
@@ -2514,18 +2514,18 @@
    "name": "Pullback to the 50-day in an uptrend",
    "status": "research",
    "test": {
-    "trades": 552,
-    "win_rate": 0.431,
+    "trades": 558,
+    "win_rate": 0.432,
     "avg_R": -0.053,
     "avg_ret_pct": 0.43,
     "profit_factor": 0.9,
-    "max_dd_pct_at_1pct_risk": -47.9,
-    "cagr_pct_at_1pct_risk": -8.6,
-    "sharpe": -0.42,
+    "max_dd_pct_at_1pct_risk": -47.6,
+    "cagr_pct_at_1pct_risk": -8.7,
+    "sharpe": -0.43,
     "avg_days": 30.4
    },
-   "baseline_avg_ret_pct": 1.72,
-   "edge_vs_holding_pct": -1.29,
+   "baseline_avg_ret_pct": 1.71,
+   "edge_vs_holding_pct": -1.28,
    "settings": {
     "rsi_max": 45,
     "near": 0.0,
@@ -2551,8 +2551,8 @@
     "sharpe": 0.6,
     "avg_days": 28.2
    },
-   "baseline_avg_ret_pct": 2.03,
-   "edge_vs_holding_pct": -0.07,
+   "baseline_avg_ret_pct": 2.0,
+   "edge_vs_holding_pct": -0.04,
    "settings": {
     "gap": 0.06,
     "vmult": 2.0,
@@ -2577,8 +2577,8 @@
     "sharpe": -1.59,
     "avg_days": 8.5
    },
-   "baseline_avg_ret_pct": -1.03,
-   "edge_vs_holding_pct": -0.16,
+   "baseline_avg_ret_pct": -1.01,
+   "edge_vs_holding_pct": -0.18,
    "settings": {
     "gap": 0.06,
     "vmult": 3.0,
@@ -2601,7 +2601,7 @@
     "profit_factor": 0.49,
     "max_dd_pct_at_1pct_risk": -19.4,
     "cagr_pct_at_1pct_risk": -5.1,
-    "sharpe": -1.35,
+    "sharpe": -1.34,
     "avg_days": 16.0
    },
    "baseline_avg_ret_pct": -1.33,
@@ -2641,6 +2641,6 @@
    ]
   }
  },
- "test_period": "2023-01-01 to 2026-11-24",
- "backtest_generated_at": "2026-11-24 16:00 SAST"
+ "test_period": "2023-01-01 to 2026-11-28",
+ "backtest_generated_at": "2026-11-28 17:39 SAST"
 }
