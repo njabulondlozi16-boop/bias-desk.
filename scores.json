@@ -1,83 +1,83 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "04:12 SAST",
+  "date": "2026-11-30",
+  "generated_at": "04:13 SAST",
   "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
       "score": -7,
       "label": "Strong Bearish",
-      "reason": "Diverging growth and central bank outlooks strongly favor the USD over the weakening Eurozone."
+      "reason": "Fed hike expectations clash with Eurozone political risks and falling European inflation."
     },
     "GBPUSD": {
-      "score": -4,
+      "score": -5,
       "label": "Moderately Bearish",
-      "reason": "BoE hike expectations cushion downside, but hawkish Fed and robust USD dominate."
+      "reason": "BoE tightening expectations are overshadowed by pervasive US dollar momentum and safe-haven flows."
     },
     "AUDUSD": {
       "score": -6,
       "label": "Strong Bearish",
-      "reason": "RBA rate cut pricing and strong US data heavily pressure the pair."
+      "reason": "RBA dovish repricing and sluggish China manufacturing PMI keep heavy pressure on the pair."
     },
     "NZDUSD": {
       "score": -5,
       "label": "Moderately Bearish",
-      "reason": "USD momentum and domestic political stalemate weigh on the Kiwi."
+      "reason": "Broad USD dominance and New Zealand parliamentary coalition uncertainty keep bias bearish."
     },
     "USDCHF": {
       "score": 6,
       "label": "Strong Bullish",
-      "reason": "Widening rate differentials and safe-haven outflows from the franc push USDCHF higher."
+      "reason": "Diverging Fed-SNB rate paths and improving risk sentiment favor USD over CHF."
     },
     "XAUUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Rising Treasury yields and high Fed rate expectations limit gold's technical rebound attempt."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Higher US Treasury yields and hawkish Fed hike expectations directly pressure gold prices."
     },
     "US30": {
       "score": 4,
       "label": "Moderately Bullish",
-      "reason": "Equities bounce back strongly from pre-holiday declines, led by broad market dip-buying."
+      "reason": "Positive momentum extends after Friday rally led by broad industrial and tech gains."
     },
     "US100": {
-      "score": 5,
+      "score": 4,
       "label": "Moderately Bullish",
-      "reason": "Aggressive short-covering and dip-buying in semiconductor and AI hyperscaler stocks lift tech."
+      "reason": "Tech rebound builds momentum though upside remains capped by hawkish Fed interest-rate bets."
     },
     "GER30": {
-      "score": 3,
+      "score": 5,
       "label": "Moderately Bullish",
-      "reason": "Lower regional inflation spurs ECB rate cut bets, boosting European equities."
+      "reason": "Lower regional inflation boosts ECB easing hopes, sustaining strong index rebound toward record highs."
     },
     "BTCUSD": {
-      "score": -7,
+      "score": -8,
       "label": "Strong Bearish",
-      "reason": "Heavy ETF outflows, persistent hack fallout, and hawkish Fed sentiment severely depress crypto."
+      "reason": "Massive ETF outflows, exchange hack fallout, and hawkish Fed pressure fuel steep selloff."
     }
   },
   "currencies": {
     "USD": {
       "score": 7,
-      "reason": "Strong 4.3% GDP growth and high core PCE solidify December Fed rate hike expectations."
+      "reason": "Strong GDP, sticky inflation, and solid market bets on December Fed rate hike."
     },
     "EUR": {
       "score": -6,
-      "reason": "Cooling inflation in France and Spain, French GDP contraction, and rising German unemployment weigh."
+      "reason": "Spanish political uncertainty, cooling inflation, and French recession weigh heavily on the euro."
     },
     "GBP": {
       "score": 1,
-      "reason": "Hawkish BoE rate hike odds and energy cap rises counter broad dollar strength."
+      "reason": "Hawkish BoE rate hike bets provide slight defense against broad dollar strength."
     },
     "AUD": {
-      "score": -3,
-      "reason": "Weak jobs data spurs RBA cut bets, though equity rebound offers mild support."
+      "score": -5,
+      "reason": "Weak jobs data spurs rate cut expectations, compounded by soft China PMIs."
     },
     "NZD": {
-      "score": -1,
-      "reason": "Hung parliament results create political uncertainty, though market reaction remains relatively muted."
+      "score": -3,
+      "reason": "Election overhang remains unresolved while strong USD pressures the Kiwi lower."
     },
     "CHF": {
       "score": -4,
-      "reason": "Safe-haven unwind and low rates keep franc pressured as a primary carry funding currency."
+      "reason": "Global tech rebound dampens safe-haven demand; franc remains an attractive carry trade funding currency."
     }
   },
   "sources": {
@@ -98,17 +98,17 @@
     },
     "AUD": {
       "paragraphs": 3,
-      "headlines": 6,
+      "headlines": 5,
       "problems": []
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 0,
+      "headlines": 2,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 1,
+      "headlines": 0,
       "problems": []
     },
     "GOLD": {
