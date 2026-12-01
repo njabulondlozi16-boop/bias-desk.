@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-01T18:08:33Z",
+ "fetched": "2026-12-01T23:15:34Z",
  "events": [
   {
    "t": 1795947300,
@@ -175,7 +175,7 @@
    "cur": "USD",
    "title": "Non-Farm Employment Change",
    "impact": "high",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
