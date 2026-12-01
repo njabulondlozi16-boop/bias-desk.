@@ -1,83 +1,83 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "04:13 SAST",
+  "date": "2026-12-01",
+  "generated_at": "10:55 SAST",
   "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
       "score": -7,
       "label": "Strong Bearish",
-      "reason": "Fed hike expectations clash with Eurozone political risks and falling European inflation."
+      "reason": "European fiscal and political risks contrast starkly with aggressive Federal Reserve rate hikes."
     },
     "GBPUSD": {
       "score": -5,
       "label": "Moderately Bearish",
-      "reason": "BoE tightening expectations are overshadowed by pervasive US dollar momentum and safe-haven flows."
+      "reason": "Firm dollar momentum and dovish Bailey remarks overshadow modest sterling yield support."
     },
     "AUDUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "RBA dovish repricing and sluggish China manufacturing PMI keep heavy pressure on the pair."
-    },
-    "NZDUSD": {
       "score": -5,
       "label": "Moderately Bearish",
-      "reason": "Broad USD dominance and New Zealand parliamentary coalition uncertainty keep bias bearish."
+      "reason": "Widening Fed-RBA divergence and caution ahead of Bullock speech keep Aussie vulnerable."
+    },
+    "NZDUSD": {
+      "score": -8,
+      "label": "Strong Bearish",
+      "reason": "Kiwi faces strong headwinds from weak economy, low rates, and towering US dollar."
     },
     "USDCHF": {
       "score": 6,
       "label": "Strong Bullish",
-      "reason": "Diverging Fed-SNB rate paths and improving risk sentiment favor USD over CHF."
+      "reason": "Tech-led risk rebound reduces safe-haven franc flows while Fed hiking bets drive USD."
     },
     "XAUUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "Higher US Treasury yields and hawkish Fed hike expectations directly pressure gold prices."
+      "score": -5,
+      "label": "Moderately Bearish",
+      "reason": "Rising Fed rate hike expectations and a strong dollar weigh heavily on non-yielding bullion."
     },
     "US30": {
-      "score": 4,
+      "score": 3,
       "label": "Moderately Bullish",
-      "reason": "Positive momentum extends after Friday rally led by broad industrial and tech gains."
+      "reason": "Edging higher on broader equity sentiment, though rising interest rate expectations limit upside."
     },
     "US100": {
       "score": 4,
       "label": "Moderately Bullish",
-      "reason": "Tech rebound builds momentum though upside remains capped by hawkish Fed interest-rate bets."
+      "reason": "Artificial intelligence rebound and tech megacap strength offset headwinds from anticipated Fed tightening."
     },
     "GER30": {
-      "score": 5,
-      "label": "Moderately Bullish",
-      "reason": "Lower regional inflation boosts ECB easing hopes, sustaining strong index rebound toward record highs."
+      "score": 2,
+      "label": "Neutral",
+      "reason": "Tech and banking gains provide modest lift despite aerospace weakness and fragile sentiment."
     },
     "BTCUSD": {
-      "score": -8,
+      "score": -7,
       "label": "Strong Bearish",
-      "reason": "Massive ETF outflows, exchange hack fallout, and hawkish Fed pressure fuel steep selloff."
+      "reason": "Severe ETF outflows, hack contagion, and aggressive Fed tightening outlook drive heavy selling."
     }
   },
   "currencies": {
     "USD": {
       "score": 7,
-      "reason": "Strong GDP, sticky inflation, and solid market bets on December Fed rate hike."
+      "reason": "Strong Fed tightening expectations with high probability of December rate hike and robust growth."
     },
     "EUR": {
-      "score": -6,
-      "reason": "Spanish political uncertainty, cooling inflation, and French recession weigh heavily on the euro."
+      "score": -4,
+      "reason": "Weighed down by French fiscal outlook downgrade, Spanish political concerns, and cooling inflation."
     },
     "GBP": {
-      "score": 1,
-      "reason": "Hawkish BoE rate hike bets provide slight defense against broad dollar strength."
+      "score": -1,
+      "reason": "Slightly dovish BoE guidance offset by elevated yields and steady global risk appetite."
     },
     "AUD": {
-      "score": -5,
-      "reason": "Weak jobs data spurs rate cut expectations, compounded by soft China PMIs."
+      "score": -2,
+      "reason": "Pressured by widening Fed-RBA yield divergence and rate cut speculation ahead of GDP."
     },
     "NZD": {
-      "score": -3,
-      "reason": "Election overhang remains unresolved while strong USD pressures the Kiwi lower."
+      "score": -6,
+      "reason": "Plagued by multi-year lows, weak domestic growth, labor softness, and political hung parliament."
     },
     "CHF": {
-      "score": -4,
-      "reason": "Global tech rebound dampens safe-haven demand; franc remains an attractive carry trade funding currency."
+      "score": -3,
+      "reason": "Softens as safe-haven demand wanes and carry trade funding status persists."
     }
   },
   "sources": {
@@ -98,17 +98,17 @@
     },
     "AUD": {
       "paragraphs": 3,
-      "headlines": 5,
+      "headlines": 6,
       "problems": []
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 2,
+      "headlines": 5,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 0,
+      "headlines": 4,
       "problems": []
     },
     "GOLD": {
