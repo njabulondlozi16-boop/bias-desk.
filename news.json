@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-11-30T16:16:27Z",
+ "fetched": "2026-12-01T00:25:43Z",
  "events": [
   {
    "t": 1795947300,
@@ -14,6 +14,14 @@
    "t": 1795950900,
    "cur": "ALL",
    "title": "OPEC Meetings",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1795950900,
+   "cur": "EUR",
+   "title": "Spanish Parliamentary Election",
    "impact": "medium",
    "forecast": "",
    "previous": ""
@@ -87,7 +95,7 @@
    "cur": "USD",
    "title": "ISM Manufacturing PMI",
    "impact": "medium",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5"
   },
   {
@@ -95,7 +103,7 @@
    "cur": "USD",
    "title": "JOLTS Job Openings",
    "impact": "medium",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M"
   },
   {
@@ -111,7 +119,7 @@
    "cur": "CHF",
    "title": "CPI m/m",
    "impact": "high",
-   "forecast": "-0.3%",
+   "forecast": "-0.2%",
    "previous": "0.2%"
   },
   {
@@ -143,7 +151,7 @@
    "cur": "CAD",
    "title": "Employment Change",
    "impact": "high",
-   "forecast": "20.3K",
+   "forecast": "19.2K",
    "previous": "-4.7K"
   },
   {
@@ -167,7 +175,7 @@
    "cur": "USD",
    "title": "Non-Farm Employment Change",
    "impact": "high",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K"
   },
   {
@@ -183,7 +191,7 @@
    "cur": "USD",
    "title": "Prelim UoM Consumer Sentiment",
    "impact": "medium",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0"
   },
   {
