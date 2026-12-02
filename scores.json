@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "10:55 SAST",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-02",
+  "generated_at": "05:25 SAST",
+  "model": "gemini-3.5-flash-lite",
   "scores": {
     "EURUSD": {
       "score": -7,
       "label": "Strong Bearish",
-      "reason": "European fiscal and political risks contrast starkly with aggressive Federal Reserve rate hikes."
+      "reason": "Strong USD and ECB easing expectations push pair lower."
     },
     "GBPUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Firm dollar momentum and dovish Bailey remarks overshadow modest sterling yield support."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Broad US dollar strength pulls sterling down."
     },
     "AUDUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Widening Fed-RBA divergence and caution ahead of Bullock speech keep Aussie vulnerable."
-    },
-    "NZDUSD": {
       "score": -8,
       "label": "Strong Bearish",
-      "reason": "Kiwi faces strong headwinds from weak economy, low rates, and towering US dollar."
+      "reason": "Disappointing Australian GDP and strong USD pressure pair."
+    },
+    "NZDUSD": {
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Strong US dollar outweighs minor domestic support."
     },
     "USDCHF": {
       "score": 6,
       "label": "Strong Bullish",
-      "reason": "Tech-led risk rebound reduces safe-haven franc flows while Fed hiking bets drive USD."
+      "reason": "Greenback strength pushes USDCHF higher."
     },
     "XAUUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Rising Fed rate hike expectations and a strong dollar weigh heavily on non-yielding bullion."
-    },
-    "US30": {
-      "score": 3,
-      "label": "Moderately Bullish",
-      "reason": "Edging higher on broader equity sentiment, though rising interest rate expectations limit upside."
-    },
-    "US100": {
-      "score": 4,
-      "label": "Moderately Bullish",
-      "reason": "Artificial intelligence rebound and tech megacap strength offset headwinds from anticipated Fed tightening."
-    },
-    "GER30": {
-      "score": 2,
-      "label": "Neutral",
-      "reason": "Tech and banking gains provide modest lift despite aerospace weakness and fragile sentiment."
-    },
-    "BTCUSD": {
       "score": -7,
       "label": "Strong Bearish",
-      "reason": "Severe ETF outflows, hack contagion, and aggressive Fed tightening outlook drive heavy selling."
+      "reason": "Stronger USD and higher yields depress gold prices."
+    },
+    "US30": {
+      "score": 2,
+      "label": "Neutral",
+      "reason": "Modest gains driven by selective AI and industrial strength."
+    },
+    "US100": {
+      "score": 1,
+      "label": "Neutral",
+      "reason": "Mixed tech sentiment limits upside despite AI strength."
+    },
+    "GER30": {
+      "score": 4,
+      "label": "Moderately Bullish",
+      "reason": "DAX tracks global equity recovery and cooling inflation."
+    },
+    "BTCUSD": {
+      "score": -8,
+      "label": "Strong Bearish",
+      "reason": "Crypto headwinds, ETF outflows, and hawkish Fed sink bitcoin."
     }
   },
   "currencies": {
     "USD": {
-      "score": 7,
-      "reason": "Strong Fed tightening expectations with high probability of December rate hike and robust growth."
+      "score": 8,
+      "reason": "Strong US data and Fed rate hike bets boost dollar."
     },
     "EUR": {
-      "score": -4,
-      "reason": "Weighed down by French fiscal outlook downgrade, Spanish political concerns, and cooling inflation."
+      "score": -3,
+      "reason": "Softer inflation and ECB rate expectations weigh on euro."
     },
     "GBP": {
-      "score": -1,
-      "reason": "Slightly dovish BoE guidance offset by elevated yields and steady global risk appetite."
+      "score": -2,
+      "reason": "Softer sterling on dollar strength and dovish BoE tone."
     },
     "AUD": {
-      "score": -2,
-      "reason": "Pressured by widening Fed-RBA yield divergence and rate cut speculation ahead of GDP."
+      "score": -4,
+      "reason": "Weak Q3 GDP growth miss weighs heavily on AUD."
     },
     "NZD": {
-      "score": -6,
-      "reason": "Plagued by multi-year lows, weak domestic growth, labor softness, and political hung parliament."
+      "score": -2,
+      "reason": "Sluggish growth and political uncertainty weigh on kiwi."
     },
     "CHF": {
-      "score": -3,
-      "reason": "Softens as safe-haven demand wanes and carry trade funding status persists."
+      "score": 2,
+      "reason": "Franc supported by carry trade dynamics and SNB outlook."
     }
   },
   "sources": {
@@ -103,12 +103,12 @@
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 5,
+      "headlines": 6,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 4,
+      "headlines": 1,
       "problems": []
     },
     "GOLD": {
@@ -133,8 +133,10 @@
     },
     "BTC": {
       "paragraphs": 3,
-      "headlines": 6,
-      "problems": []
+      "headlines": 0,
+      "problems": [
+        "Google News failed: HTTP Error 429: Too Many Requests"
+      ]
     }
   }
 }
