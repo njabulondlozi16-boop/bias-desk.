@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02 19:39 SAST",
+ "generated_at": "2026-12-03 01:24 SAST",
  "instruments": [
   {
    "ticker": "AAPL",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -20,8 +20,8 @@
   {
    "ticker": "ABBV",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -30,8 +30,8 @@
   {
    "ticker": "ABT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -40,8 +40,8 @@
   {
    "ticker": "ACN",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -50,8 +50,8 @@
   {
    "ticker": "ADBE",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -60,8 +60,8 @@
   {
    "ticker": "AIG",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -70,8 +70,8 @@
   {
    "ticker": "AMD",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -80,8 +80,8 @@
   {
    "ticker": "AMGN",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -90,8 +90,8 @@
   {
    "ticker": "AMT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -100,8 +100,8 @@
   {
    "ticker": "AMZN",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -116,8 +116,8 @@
   {
    "ticker": "AVGO",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -132,8 +132,8 @@
   {
    "ticker": "AXP",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -142,8 +142,8 @@
   {
    "ticker": "BA",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -152,8 +152,8 @@
   {
    "ticker": "BAC",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -170,8 +170,8 @@
   {
    "ticker": "BKNG",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -186,8 +186,8 @@
   {
    "ticker": "BLK",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -196,8 +196,8 @@
   {
    "ticker": "BMY",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -206,8 +206,8 @@
   {
    "ticker": "BRK-B",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -216,8 +216,8 @@
   {
    "ticker": "C",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -226,8 +226,8 @@
   {
    "ticker": "CAT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -236,8 +236,8 @@
   {
    "ticker": "CHTR",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -246,8 +246,8 @@
   {
    "ticker": "CL",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -256,8 +256,8 @@
   {
    "ticker": "CMCSA",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -276,8 +276,8 @@
   {
    "ticker": "COF",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -286,8 +286,8 @@
   {
    "ticker": "COP",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -296,8 +296,8 @@
   {
    "ticker": "COST",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -306,8 +306,8 @@
   {
    "ticker": "CRM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -316,8 +316,8 @@
   {
    "ticker": "CSCO",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -326,8 +326,8 @@
   {
    "ticker": "CVS",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -336,8 +336,8 @@
   {
    "ticker": "CVX",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -346,8 +346,8 @@
   {
    "ticker": "DE",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -356,8 +356,8 @@
   {
    "ticker": "DHR",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -372,8 +372,8 @@
   {
    "ticker": "DIS",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -382,8 +382,8 @@
   {
    "ticker": "DUK",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -392,8 +392,8 @@
   {
    "ticker": "EMR",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -402,8 +402,8 @@
   {
    "ticker": "F",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -412,8 +412,8 @@
   {
    "ticker": "FDX",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -428,8 +428,8 @@
   {
    "ticker": "GD",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -438,8 +438,8 @@
   {
    "ticker": "GE",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -462,8 +462,8 @@
   {
    "ticker": "GILD",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -472,8 +472,8 @@
   {
    "ticker": "GM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -482,8 +482,8 @@
   {
    "ticker": "GOOG",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -498,8 +498,8 @@
   {
    "ticker": "GOOGL",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -514,8 +514,8 @@
   {
    "ticker": "GS",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -524,8 +524,8 @@
   {
    "ticker": "HD",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -534,8 +534,8 @@
   {
    "ticker": "HON",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -558,8 +558,8 @@
   {
    "ticker": "IBM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -574,8 +574,8 @@
   {
    "ticker": "INTC",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -584,8 +584,8 @@
   {
    "ticker": "INTU",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -594,8 +594,8 @@
   {
    "ticker": "ISRG",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -614,8 +614,8 @@
   {
    "ticker": "JNJ",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -624,8 +624,8 @@
   {
    "ticker": "JPM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -634,8 +634,8 @@
   {
    "ticker": "KO",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -644,8 +644,8 @@
   {
    "ticker": "LIN",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -654,8 +654,8 @@
   {
    "ticker": "LLY",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -664,8 +664,8 @@
   {
    "ticker": "LMT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -674,8 +674,8 @@
   {
    "ticker": "LOW",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -684,8 +684,8 @@
   {
    "ticker": "MA",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -694,8 +694,8 @@
   {
    "ticker": "MCD",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -704,8 +704,8 @@
   {
    "ticker": "MDLZ",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -714,8 +714,8 @@
   {
    "ticker": "MDT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -724,8 +724,8 @@
   {
    "ticker": "MET",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -740,8 +740,8 @@
   {
    "ticker": "META",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -750,8 +750,8 @@
   {
    "ticker": "MMM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -766,8 +766,8 @@
   {
    "ticker": "MO",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -776,8 +776,8 @@
   {
    "ticker": "MRK",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -792,8 +792,8 @@
   {
    "ticker": "MS",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -802,8 +802,8 @@
   {
    "ticker": "MSFT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -812,8 +812,8 @@
   {
    "ticker": "NEE",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -828,8 +828,8 @@
   {
    "ticker": "NFLX",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -846,8 +846,8 @@
   {
    "ticker": "NKE",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -856,8 +856,8 @@
   {
    "ticker": "NOW",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -872,8 +872,8 @@
   {
    "ticker": "NVDA",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -892,8 +892,8 @@
   {
    "ticker": "ORCL",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [
@@ -904,8 +904,8 @@
   {
    "ticker": "PEP",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -914,8 +914,8 @@
   {
    "ticker": "PFE",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -930,8 +930,8 @@
   {
    "ticker": "PG",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -950,8 +950,8 @@
   {
    "ticker": "PM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -960,8 +960,8 @@
   {
    "ticker": "PYPL",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -970,8 +970,8 @@
   {
    "ticker": "QCOM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -980,8 +980,8 @@
   {
    "ticker": "RTX",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -996,8 +996,8 @@
   {
    "ticker": "SBUX",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1006,8 +1006,8 @@
   {
    "ticker": "SCHW",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1016,8 +1016,8 @@
   {
    "ticker": "SO",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1026,8 +1026,8 @@
   {
    "ticker": "SPG",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1036,8 +1036,8 @@
   {
    "ticker": "T",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1052,8 +1052,8 @@
   {
    "ticker": "TGT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1062,8 +1062,8 @@
   {
    "ticker": "TMO",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1072,8 +1072,8 @@
   {
    "ticker": "TMUS",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1082,8 +1082,8 @@
   {
    "ticker": "TSLA",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1102,8 +1102,8 @@
   {
    "ticker": "TXN",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1124,8 +1124,8 @@
   {
    "ticker": "UNH",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1134,8 +1134,8 @@
   {
    "ticker": "UNP",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1144,8 +1144,8 @@
   {
    "ticker": "UPS",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1154,8 +1154,8 @@
   {
    "ticker": "USB",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1164,8 +1164,8 @@
   {
    "ticker": "V",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1174,8 +1174,8 @@
   {
    "ticker": "VZ",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1184,8 +1184,8 @@
   {
    "ticker": "WFC",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1194,8 +1194,8 @@
   {
    "ticker": "WMT",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1210,8 +1210,8 @@
   {
    "ticker": "XOM",
    "market": "US",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1220,8 +1220,8 @@
   {
    "ticker": "XLK",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1236,8 +1236,8 @@
   {
    "ticker": "XLF",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1246,8 +1246,8 @@
   {
    "ticker": "XLE",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1262,8 +1262,8 @@
   {
    "ticker": "XLV",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1272,8 +1272,8 @@
   {
    "ticker": "XLI",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1282,8 +1282,8 @@
   {
    "ticker": "XLY",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1298,8 +1298,8 @@
   {
    "ticker": "XLP",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1308,8 +1308,8 @@
   {
    "ticker": "XLU",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1324,8 +1324,8 @@
   {
    "ticker": "XLB",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1340,8 +1340,8 @@
   {
    "ticker": "XLRE",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1360,8 +1360,8 @@
   {
    "ticker": "SPY",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1370,8 +1370,8 @@
   {
    "ticker": "QQQ",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1380,8 +1380,8 @@
   {
    "ticker": "IWM",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1390,8 +1390,8 @@
   {
    "ticker": "DIA",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1400,8 +1400,8 @@
   {
    "ticker": "EFA",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1410,8 +1410,8 @@
   {
    "ticker": "EEM",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1420,8 +1420,8 @@
   {
    "ticker": "GLD",
    "market": "Commodity",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1430,8 +1430,8 @@
   {
    "ticker": "SLV",
    "market": "Commodity",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1440,8 +1440,8 @@
   {
    "ticker": "USO",
    "market": "Commodity",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "splits": [
@@ -1456,8 +1456,8 @@
   {
    "ticker": "TLT",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1466,8 +1466,8 @@
   {
    "ticker": "IEF",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1476,8 +1476,8 @@
   {
    "ticker": "DBC",
    "market": "Commodity",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -1486,10 +1486,10 @@
   {
    "ticker": "NPN.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "splits": [
     {
      "date": "2023-09-13",
@@ -1506,10 +1506,10 @@
   {
    "ticker": "PRX.JO",
    "market": "JSE",
-   "rows": 1807,
+   "rows": 1806,
    "first": "2019-09-11",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "splits": [
     {
      "date": "2023-09-13",
@@ -1522,30 +1522,30 @@
   {
    "ticker": "CFR.JO",
    "market": "JSE",
-   "rows": 906,
+   "rows": 905,
    "first": "2023-04-19",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "BTI.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "AGL.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "splits": [
     {
      "date": "2025-06-02",
@@ -1558,20 +1558,20 @@
   {
    "ticker": "FSR.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "SBK.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "cleaned": [
     "2025-04-25 x100 (rand/cents glitch)"
    ],
@@ -1584,10 +1584,10 @@
   {
    "ticker": "CPI.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [
     "1 big one-day jumps (check splits): 2020-03-20 +42%"
    ],
@@ -1596,40 +1596,40 @@
   {
    "ticker": "MTN.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "ABG.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "NED.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "SLM.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "cleaned": [
     "2025-01-10 x100 (rand/cents glitch)"
    ],
@@ -1642,70 +1642,70 @@
   {
    "ticker": "BHG.JO",
    "market": "JSE",
-   "rows": 1209,
+   "rows": 1208,
    "first": "2022-01-31",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "GLN.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "VAL.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "ANG.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "GFI.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "IMP.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "SOL.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [
     "3 big one-day jumps (check splits): 2020-03-09 -47%, 2020-03-13 +36%, 2020-04-07 +53%"
    ],
@@ -1714,10 +1714,10 @@
   {
    "ticker": "VOD.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "cleaned": [
     "2025-01-10 x100 (rand/cents glitch)"
    ],
@@ -1730,60 +1730,60 @@
   {
    "ticker": "SHP.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "BID.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "BVT.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "CLS.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "WHL.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "MNP.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "splits": [
     {
      "date": "2024-01-24",
@@ -1796,60 +1796,60 @@
   {
    "ticker": "REM.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "OMU.JO",
    "market": "JSE",
-   "rows": 2109,
+   "rows": 2108,
    "first": "2018-06-27",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "DSY.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "INL.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "INP.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "NRP.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "splits": [
     {
      "date": "2020-09-09",
@@ -1862,70 +1862,70 @@
   {
    "ticker": "GRT.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "APN.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "HAR.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "NPH.JO",
    "market": "JSE",
-   "rows": 1302,
+   "rows": 1301,
    "first": "2021-09-16",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "SSW.JO",
    "market": "JSE",
-   "rows": 1695,
+   "rows": 1694,
    "first": "2020-02-21",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "EXX.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "PPH.JO",
    "market": "JSE",
-   "rows": 2303,
+   "rows": 2302,
    "first": "2017-09-20",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "cleaned": [
     "2025-01-10 x100 (rand/cents glitch)"
    ],
@@ -1938,10 +1938,10 @@
   {
    "ticker": "ANH.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "cleaned": [
     "2025-04-25 x100 (rand/cents glitch)"
    ],
@@ -1954,30 +1954,30 @@
   {
    "ticker": "MRP.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "OUT.JO",
    "market": "JSE",
-   "rows": 2507,
+   "rows": 2506,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "STX40.JO",
    "market": "JSE",
-   "rows": 2495,
+   "rows": 2494,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "cleaned": [
     "2025-04-25 x100 (rand/cents glitch)"
    ],
@@ -1990,30 +1990,30 @@
   {
    "ticker": "STXIND.JO",
    "market": "JSE",
-   "rows": 2495,
+   "rows": 2494,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "STXRES.JO",
    "market": "JSE",
-   "rows": 2502,
+   "rows": 2501,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
   {
    "ticker": "STXFIN.JO",
    "market": "JSE",
-   "rows": 2495,
+   "rows": 2494,
    "first": "2016-12-02",
-   "last": "2026-12-02",
-   "age_days": 0,
+   "last": "2026-12-01",
+   "age_days": 1,
    "problems": [],
    "status": "ok"
   },
@@ -2060,8 +2060,8 @@
   {
    "ticker": "^GSPC",
    "market": "Index",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
@@ -2110,8 +2110,8 @@
   {
    "ticker": "HYG",
    "market": "ETF",
-   "rows": 2513,
-   "first": "2016-12-02",
+   "rows": 2512,
+   "first": "2016-12-05",
    "last": "2026-12-02",
    "age_days": 0,
    "problems": [],
