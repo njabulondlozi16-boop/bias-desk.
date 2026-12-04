@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "04:18 SAST",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-04",
+  "generated_at": "05:04 SAST",
+  "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
-      "score": -6,
+      "score": -7,
       "label": "Strong Bearish",
-      "reason": "Hawkish Fed bets and strong US data overpower expected ECB hikes."
+      "reason": "Aggressive Fed rate hike bets strongly overpower an economically stagnant eurozone."
     },
     "GBPUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Buoyant dollar keeps sterling pinned near yearly lows."
-    },
-    "AUDUSD": {
       "score": -6,
       "label": "Strong Bearish",
-      "reason": "Weak Australian GDP and strong US dollar drive downside."
+      "reason": "Dollar strength dominates as sterling softens on dovish BoE communications and NFP caution."
+    },
+    "AUDUSD": {
+      "score": -7,
+      "label": "Strong Bearish",
+      "reason": "Fading RBA tightening odds and rising local unemployment amplify broad USD strength."
     },
     "NZDUSD": {
-      "score": -7,
+      "score": -8,
       "label": "Strong Bearish",
-      "reason": "Kiwi hits multi-year lows amid surging greenback and weak data."
+      "reason": "Multi-year lows persist amid sluggish domestic growth and aggressive Fed rate hike pricing."
     },
     "USDCHF": {
-      "score": 6,
+      "score": 7,
       "label": "Strong Bullish",
-      "reason": "Widening US-Swiss rate divergence pushes pair higher."
+      "reason": "Zero-rate Swiss policy and hawkish Fed outlook drive widening interest rate differentials."
     },
     "XAUUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Stronger dollar and rising rate hike expectations pressure bullion."
-    },
-    "US30": {
       "score": 3,
       "label": "Moderately Bullish",
-      "reason": "Sector rotation into cyclical stocks supports the Dow despite tech drag."
+      "reason": "Safe-haven inflows from crypto sell-off offset pressure from elevated US interest rates."
+    },
+    "US30": {
+      "score": -3,
+      "label": "Moderately Bearish",
+      "reason": "Rate hike bets and AI-related cybersecurity worries pressure financials and blue chips."
     },
     "US100": {
-      "score": -4,
-      "label": "Moderately Bearish",
-      "reason": "Tech shares face renewed selling pressure and AI regulatory scrutiny."
+      "score": -2,
+      "label": "Neutral",
+      "reason": "Quantum and AI security scrutiny and rising yields create headwinds ahead of NFP."
     },
     "GER30": {
-      "score": 4,
-      "label": "Moderately Bullish",
-      "reason": "Strong industrial deliveries and robust corporate momentum lift DAX."
+      "score": 1,
+      "label": "Neutral",
+      "reason": "Industrial and tech gains counterbalance heavy weakness across the banking and insurance sectors."
     },
     "BTCUSD": {
-      "score": -7,
+      "score": -9,
       "label": "Strong Bearish",
-      "reason": "Hawkish rate outlook, ETF outflows, and crypto headwinds weigh heavily."
+      "reason": "Plunging to two-year lows after NSA and tech warnings regarding post-quantum encryption threats."
     }
   },
   "currencies": {
     "USD": {
-      "score": 8,
-      "reason": "Strong US growth, rising inflation, and high Fed rate hike expectations."
+      "score": 7,
+      "reason": "Strong momentum and hawkish Fed rate hike expectations drive DXY to 21-month highs."
     },
     "EUR": {
       "score": -4,
-      "reason": "Weighed down by broad USD strength and sticky Eurozone inflation."
+      "reason": "Weak growth outlook, high debt concerns, and political uncertainty limit ECB hawkish scope."
     },
     "GBP": {
       "score": -3,
-      "reason": "Sterling pressured near lows by strong dollar and cautious BoE stance."
+      "reason": "Bailey's dovish tone and fully priced BoE hikes soften sterling's fundamental appeal."
     },
     "AUD": {
-      "score": -5,
-      "reason": "Softer-than-expected Q3 GDP growth weighs heavily on the currency."
+      "score": -4,
+      "reason": "Rising unemployment and fading RBA rate hike expectations pressure the currency lower."
     },
     "NZD": {
       "score": -6,
-      "reason": "Slumping toward multi-year lows on strong USD and weak domestic growth."
+      "reason": "Weak domestic labor market, sluggish growth, and political uncertainty depress the kiwi."
     },
     "CHF": {
       "score": -5,
-      "reason": "Widening rate differentials and dovish SNB expectations undermine franc."
+      "reason": "Widening rate differentials and SNB extended pause make franc an attractive carry funding currency."
     }
   },
   "sources": {
@@ -108,7 +108,7 @@
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 6,
+      "headlines": 5,
       "problems": []
     },
     "GOLD": {
