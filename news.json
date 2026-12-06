@@ -1,206 +1,222 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-06T00:37:03Z",
+ "fetched": "2026-12-06T09:31:19Z",
  "events": [
   {
-   "t": 1795947300,
-   "cur": "ALL",
-   "title": "OPEC-JMMC Meetings",
+   "t": 1796634900,
+   "cur": "GBP",
+   "title": "BOE Gov Bailey Speaks",
    "impact": "medium",
    "forecast": "",
    "previous": ""
   },
   {
-   "t": 1795950900,
-   "cur": "ALL",
-   "title": "OPEC Meetings",
-   "impact": "medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1795950900,
+   "t": 1796650200,
    "cur": "EUR",
-   "title": "Spanish Parliamentary Election",
-   "impact": "medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796000700,
-   "cur": "JPY",
-   "title": "BOJ Gov Ueda Speaks",
+   "title": "ECB President-Designate Hernandez de Cos Speaks",
    "impact": "high",
    "forecast": "",
    "previous": ""
   },
   {
-   "t": 1796023740,
-   "cur": "EUR",
-   "title": "German Prelim CPI m/m",
-   "impact": "medium",
-   "forecast": "-0.3%",
-   "previous": "-0.2%"
+   "t": 1796700600,
+   "cur": "AUD",
+   "title": "Cash Rate",
+   "impact": "high",
+   "forecast": "4.85%",
+   "previous": "4.85%"
   },
   {
-   "t": 1796045400,
+   "t": 1796700600,
+   "cur": "AUD",
+   "title": "RBA Rate Statement",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796704200,
+   "cur": "AUD",
+   "title": "RBA Press Conference",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796713380,
+   "cur": "EUR",
+   "title": "Italian Bank Holiday",
+   "impact": "holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796778000,
+   "cur": "NZD",
+   "title": "Official Cash Rate",
+   "impact": "high",
+   "forecast": "3.00%",
+   "previous": "2.75%"
+  },
+  {
+   "t": 1796778000,
+   "cur": "NZD",
+   "title": "RBNZ Monetary Policy Statement",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796778000,
+   "cur": "NZD",
+   "title": "RBNZ Rate Statement",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796781600,
+   "cur": "NZD",
+   "title": "RBNZ Press Conference",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796807400,
+   "cur": "EUR",
+   "title": "ECB President Lagarde Speaks",
+   "impact": "medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796827500,
    "cur": "CAD",
-   "title": "GDP m/m",
+   "title": "BOC Rate Statement",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796827500,
+   "cur": "CAD",
+   "title": "Overnight Rate",
+   "impact": "high",
+   "forecast": "2.75%",
+   "previous": "2.50%"
+  },
+  {
+   "t": 1796830200,
+   "cur": "CAD",
+   "title": "BOC Press Conference",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796842800,
+   "cur": "USD",
+   "title": "Federal Funds Rate",
+   "impact": "high",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "t": 1796842800,
+   "cur": "USD",
+   "title": "FOMC Economic Projections",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796842800,
+   "cur": "USD",
+   "title": "FOMC Statement",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796844600,
+   "cur": "USD",
+   "title": "FOMC Press Conference",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796891400,
+   "cur": "CHF",
+   "title": "SNB Monetary Policy Assessment",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796891400,
+   "cur": "CHF",
+   "title": "SNB Policy Rate",
+   "impact": "high",
+   "forecast": "0.00%",
+   "previous": "0.00%"
+  },
+  {
+   "t": 1796893200,
+   "cur": "CHF",
+   "title": "SNB Press Conference",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796909400,
+   "cur": "USD",
+   "title": "Core CPI m/m",
+   "impact": "high",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "t": 1796909400,
+   "cur": "USD",
+   "title": "Core CPI y/y",
+   "impact": "high",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "t": 1796909400,
+   "cur": "USD",
+   "title": "CPI m/m",
    "impact": "high",
    "forecast": "-0.1%",
-   "previous": "0.0%"
-  },
-  {
-   "t": 1796049000,
-   "cur": "EUR",
-   "title": "ECB President Lagarde Speaks",
-   "impact": "medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796056200,
-   "cur": "EUR",
-   "title": "ECB President Lagarde Speaks",
-   "impact": "medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796112900,
-   "cur": "AUD",
-   "title": "RBA Gov Bullock Speaks",
-   "impact": "high",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796119200,
-   "cur": "EUR",
-   "title": "Core CPI Flash Estimate y/y",
-   "impact": "medium",
-   "forecast": "2.6%",
-   "previous": "2.5%"
-  },
-  {
-   "t": 1796119200,
-   "cur": "EUR",
-   "title": "CPI Flash Estimate y/y",
-   "impact": "medium",
-   "forecast": "3.8%",
-   "previous": "4.0%"
-  },
-  {
-   "t": 1796137200,
-   "cur": "USD",
-   "title": "ISM Manufacturing PMI",
-   "impact": "medium",
-   "forecast": "55.0",
-   "previous": "55.5"
-  },
-  {
-   "t": 1796137200,
-   "cur": "USD",
-   "title": "JOLTS Job Openings",
-   "impact": "medium",
-   "forecast": "7.44M",
-   "previous": "7.52M"
-  },
-  {
-   "t": 1796171400,
-   "cur": "AUD",
-   "title": "GDP q/q",
-   "impact": "high",
-   "forecast": "0.5%",
    "previous": "0.4%"
   },
   {
-   "t": 1796196600,
-   "cur": "CHF",
-   "title": "CPI m/m",
+   "t": 1796909400,
+   "cur": "USD",
+   "title": "CPI y/y",
    "impact": "high",
-   "forecast": "-0.2%",
+   "forecast": "3.7%",
+   "previous": "3.7%"
+  },
+  {
+   "t": 1796972400,
+   "cur": "GBP",
+   "title": "GDP m/m",
+   "impact": "high",
+   "forecast": "0.1%",
    "previous": "0.2%"
   },
   {
-   "t": 1796200800,
-   "cur": "EUR",
-   "title": "ECB President Lagarde Speaks",
+   "t": 1797015600,
+   "cur": "USD",
+   "title": "FOMC Member Waller Speaks",
    "impact": "medium",
    "forecast": "",
    "previous": ""
-  },
-  {
-   "t": 1796288400,
-   "cur": "EUR",
-   "title": "ECB President Lagarde Speaks",
-   "impact": "medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796310000,
-   "cur": "USD",
-   "title": "ISM Services PMI",
-   "impact": "medium",
-   "forecast": "54.6",
-   "previous": "54.5"
-  },
-  {
-   "t": 1796391000,
-   "cur": "CAD",
-   "title": "Employment Change",
-   "impact": "high",
-   "forecast": "19.2K",
-   "previous": "-4.7K"
-  },
-  {
-   "t": 1796391000,
-   "cur": "CAD",
-   "title": "Unemployment Rate",
-   "impact": "high",
-   "forecast": "6.7%",
-   "previous": "6.7%"
-  },
-  {
-   "t": 1796391000,
-   "cur": "USD",
-   "title": "Average Hourly Earnings m/m",
-   "impact": "high",
-   "forecast": "0.3%",
-   "previous": "0.4%"
-  },
-  {
-   "t": 1796391000,
-   "cur": "USD",
-   "title": "Non-Farm Employment Change",
-   "impact": "high",
-   "forecast": "92K",
-   "previous": "165K"
-  },
-  {
-   "t": 1796391000,
-   "cur": "USD",
-   "title": "Unemployment Rate",
-   "impact": "high",
-   "forecast": "4.1%",
-   "previous": "4.1%"
-  },
-  {
-   "t": 1796396400,
-   "cur": "USD",
-   "title": "Prelim UoM Consumer Sentiment",
-   "impact": "medium",
-   "forecast": "53.4",
-   "previous": "51.0"
-  },
-  {
-   "t": 1796396400,
-   "cur": "USD",
-   "title": "Prelim UoM Inflation Expectations",
-   "impact": "medium",
-   "forecast": "",
-   "previous": "4.3%"
   }
  ]
 }
