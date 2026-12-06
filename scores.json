@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "04:04 SAST",
+  "date": "2026-12-06",
+  "generated_at": "04:23 SAST",
   "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
       "score": 1,
       "label": "Neutral",
-      "reason": "Modest relief bounce driven by soft US payrolls despite ongoing eurozone growth concerns."
+      "reason": "Marginal bounce following weak US NFP, though both currencies suffer weak domestic drivers."
     },
     "GBPUSD": {
       "score": 2,
       "label": "Neutral",
-      "reason": "Sterling bounced slightly as the US dollar eased after disappointing jobs data."
+      "reason": "Sterling gains slight traction as softer US payrolls prompt minor dollar retracement."
     },
     "AUDUSD": {
-      "score": -1,
-      "label": "Neutral",
-      "reason": "AUD vulnerability from paused RBA offset slight dollar weakness from soft NFP."
-    },
-    "NZDUSD": {
-      "score": -2,
-      "label": "Neutral",
-      "reason": "Persistent domestic growth headwinds and kiwi weakness outweigh mild USD pullback."
-    },
-    "USDCHF": {
       "score": 1,
       "label": "Neutral",
-      "reason": "SNB zero-rate stance maintains upward bias for USDCHF despite softer US yields."
+      "reason": "US jobs miss pauses breakdown, but high Australian unemployment caps upside potential."
+    },
+    "NZDUSD": {
+      "score": -1,
+      "label": "Neutral",
+      "reason": "Kiwi domestic weakness and election overhang outweigh modest post-NFP dollar softness."
+    },
+    "USDCHF": {
+      "score": 0,
+      "label": "Neutral",
+      "reason": "Softer US payrolls balance out wide interest rate differential favoring the dollar."
     },
     "XAUUSD": {
-      "score": 3,
-      "label": "Moderately Bullish",
-      "reason": "Lower US yields and crypto safe-haven flows provide support above key levels."
+      "score": 2,
+      "label": "Neutral",
+      "reason": "Rebounded above $3,700 from safe-haven flows as crypto crashes, aided by softer dollar."
     },
     "US30": {
-      "score": -4,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Hit by unexpected US job losses and broad AI sector risk-off sentiment."
+      "reason": "Down 396 points due to negative payrolls and spillover tech sector weakness."
     },
     "US100": {
-      "score": -7,
+      "score": -6,
       "label": "Strong Bearish",
-      "reason": "Heavily battered by OpenAI revenue miss, Nvidia delays, and semiconductor rout."
+      "reason": "Plunged 2.6% on Nvidia filing delay, OpenAI revenue miss, and chipmaker rout."
     },
     "GER30": {
       "score": 2,
       "label": "Neutral",
-      "reason": "Outperformed global peers, boosted by aerospace defense contracts despite tech sector jitters."
+      "reason": "Outperformed global peers, rising 0.4% led by Rheinmetall defense contracts and SAP."
     },
     "BTCUSD": {
-      "score": -9,
+      "score": -8,
       "label": "Strong Bearish",
-      "reason": "Severe capitulation driven by quantum computing fears and encryption vulnerability concerns."
+      "reason": "Plunged toward $50k on severe fears regarding quantum computing and encryption vulnerability."
     }
   },
   "currencies": {
     "USD": {
-      "score": -2,
-      "reason": "Unexpected payroll decline and soft wages slightly trimmed Fed rate hike expectations."
+      "score": -3,
+      "reason": "Unexpected job losses in NFP slightly trimmed Fed hike odds and softened DXY."
     },
     "EUR": {
-      "score": -1,
-      "reason": "Gained slightly vs USD but burdened by sluggish growth and political uncertainty."
+      "score": -2,
+      "reason": "Sluggish eurozone growth and political uncertainty keep pressure on despite modest USD weakness."
     },
     "GBP": {
-      "score": 0,
-      "reason": "Edged higher on USD weakness, but BoE rate hike scope remains subdued."
+      "score": -1,
+      "reason": "Deteriorating economic outlook and limited hawkish BoE scope offset minor dollar pullback."
     },
     "AUD": {
-      "score": -3,
-      "reason": "Rising unemployment and RBA pause expectations keep strong selling pressure intact."
+      "score": -2,
+      "reason": "Rising unemployment to 4.9% and slowing GDP weigh ahead of RBA meeting."
     },
     "NZD": {
       "score": -4,
-      "reason": "Plunged to multi-year lows amid sluggish domestic economy and dovish RBNZ path."
+      "reason": "Historic multi-year lows driven by weak domestic growth, labor data, and political uncertainty."
     },
     "CHF": {
       "score": -3,
-      "reason": "Widening interest rate differentials and zero SNB rates fuel carry-trade selling."
+      "reason": "Zero policy rates and widening rate differentials maintain franc's carry trade funding appeal."
     }
   },
   "sources": {
@@ -103,12 +103,12 @@
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 6,
+      "headlines": 3,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 5,
+      "headlines": 1,
       "problems": []
     },
     "GOLD": {
