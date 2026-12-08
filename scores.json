@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "04:04 SAST",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-08",
+  "generated_at": "08:24 SAST",
+  "model": "gemini-3.5-flash-lite",
   "scores": {
     "EURUSD": {
       "score": -4,
       "label": "Moderately Bearish",
-      "reason": "Firm USD rate-hike expectations and eurozone fiscal drag keep pair heavily pressured."
+      "reason": "Dollar strength and Eurozone growth concerns press EURUSD lower."
     },
     "GBPUSD": {
-      "score": -4,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Sterling hovers near yearly lows against strong dollar ahead of central bank meetings."
+      "reason": "Pound weakness aligns with firm dollar ahead of Fed."
     },
     "AUDUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Widening monetary divergence as RBA holds rates while Fed prepares another rate hike."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "RBA pause and weak confidence combine with a firm USD."
     },
     "NZDUSD": {
-      "score": -4,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Kiwi remains battered at long-term lows despite expected RBNZ rate increase."
+      "reason": "Persistent kiwi vulnerability against a resilient greenback."
     },
     "USDCHF": {
-      "score": 6,
-      "label": "Strong Bullish",
-      "reason": "Broadening rate divergence and heavy carry trade sales severely weaken the franc."
+      "score": 3,
+      "label": "Moderately Bullish",
+      "reason": "Rate differentials and US dollar demand lift USDCHF."
     },
     "XAUUSD": {
-      "score": -1,
+      "score": -2,
       "label": "Neutral",
-      "reason": "Pressure from Fed rate hike expectations partially counterbalanced by crypto safe-haven demand."
+      "reason": "Expected Fed rate hike pressures gold near $3,800."
     },
     "US30": {
       "score": -4,
       "label": "Moderately Bearish",
-      "reason": "Tech weakness, AI revenue doubts, and looming Fed hike weigh on futures."
+      "reason": "Tech selloff and Nvidia troubles weigh broadly on US stocks."
     },
     "US100": {
       "score": -6,
       "label": "Strong Bearish",
-      "reason": "Hit hard by OpenAI revenue misses, chipmaker selloff, and impending Fed tightening."
+      "reason": "Heavy losses in tech and AI stocks drive Nasdaq futures down."
     },
     "GER30": {
-      "score": 2,
-      "label": "Neutral",
-      "reason": "Supported by defense and software orders despite mild tech drag and softer futures."
+      "score": -4,
+      "label": "Moderately Bearish",
+      "reason": "Poor German factory orders and global AI uncertainty pressure DAX."
     },
     "BTCUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "Damaged heavily by quantum computing encryption concerns despite short-term bounce."
+      "score": -3,
+      "label": "Moderately Bearish",
+      "reason": "Ongoing crypto security fears and post-quantum AI risks weigh."
     }
   },
   "currencies": {
     "USD": {
       "score": 4,
-      "reason": "Dollar holds firm ahead of expected December rate hike despite soft NFP data."
+      "reason": "Anticipated Fed rate hike and steady DXY support dollar strength."
     },
     "EUR": {
-      "score": -2,
-      "reason": "Vulnerable near multi-month lows on weak growth and fiscal concerns despite hike talk."
+      "score": -3,
+      "reason": "Subdued growth outlook, fiscal pressures, and political uncertainty weigh down."
     },
     "GBP": {
-      "score": -3,
-      "reason": "Subdued below 1.30 as economic outlook deteriorates and hike probabilities wane."
+      "score": -2,
+      "reason": "Weak near 1.30 as limited scope for BoE hawkish surprises."
     },
     "AUD": {
-      "score": -4,
-      "reason": "Near yearly lows with RBA widely expected to pause while Fed hikes."
+      "score": -5,
+      "reason": "RBA rate hold and dropping business confidence push Aussie lower."
     },
     "NZD": {
-      "score": -3,
-      "reason": "Plunging to multi-year lows amid fragile domestic economy despite impending RBNZ hike."
+      "score": -2,
+      "reason": "Cautious 2027 outlook expected ahead of RBNZ policy decision."
     },
     "CHF": {
-      "score": -5,
-      "reason": "Pressured by world-lowest 0% rate and expanding carry trade differential against USD."
+      "score": -1,
+      "reason": "Low yields and diverging Fed-SNB policy paths weigh on franc."
     }
   },
   "sources": {
@@ -108,7 +108,7 @@
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 0,
+      "headlines": 6,
       "problems": []
     },
     "GOLD": {
