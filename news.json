@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-08T12:25:23Z",
+ "fetched": "2026-12-08T16:00:15Z",
  "events": [
   {
    "t": 1796634900,
@@ -47,6 +47,14 @@
    "cur": "EUR",
    "title": "Italian Bank Holiday",
    "impact": "holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796740200,
+   "cur": "USD",
+   "title": "Treasury Sec Bessent Speaks",
+   "impact": "medium",
    "forecast": "",
    "previous": ""
   },
