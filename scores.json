@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "08:24 SAST",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-09",
+  "generated_at": "06:04 SAST",
+  "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
       "score": -4,
       "label": "Moderately Bearish",
-      "reason": "Dollar strength and Eurozone growth concerns press EURUSD lower."
+      "reason": "Fed tightening expectations contrast with weak Eurozone economic growth prospects."
     },
     "GBPUSD": {
-      "score": -3,
+      "score": -4,
       "label": "Moderately Bearish",
-      "reason": "Pound weakness aligns with firm dollar ahead of Fed."
+      "reason": "Stronger dollar ahead of Fed hike outweighs weak UK monetary policy momentum."
     },
     "AUDUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "RBA pause and weak confidence combine with a firm USD."
+      "score": -5,
+      "label": "Moderately Bearish",
+      "reason": "RBA policy pause and souring sentiment weigh heavily against firm USD."
     },
     "NZDUSD": {
-      "score": -3,
-      "label": "Moderately Bearish",
-      "reason": "Persistent kiwi vulnerability against a resilient greenback."
+      "score": 0,
+      "label": "Neutral",
+      "reason": "Hawkish RBNZ rate hike effectively balances firm pre-Fed US dollar strength."
     },
     "USDCHF": {
-      "score": 3,
+      "score": 5,
       "label": "Moderately Bullish",
-      "reason": "Rate differentials and US dollar demand lift USDCHF."
+      "reason": "Diverging central bank policies and carry trades favor upside against the franc."
     },
     "XAUUSD": {
-      "score": -2,
-      "label": "Neutral",
-      "reason": "Expected Fed rate hike pressures gold near $3,800."
+      "score": -4,
+      "label": "Moderately Bearish",
+      "reason": "Imminent Fed rate increase and high yields pressure non-yielding gold lower."
     },
     "US30": {
-      "score": -4,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Tech selloff and Nvidia troubles weigh broadly on US stocks."
+      "reason": "Index futures dip as investors turn cautious ahead of Fed interest decision."
     },
     "US100": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "Heavy losses in tech and AI stocks drive Nasdaq futures down."
-    },
-    "GER30": {
       "score": -4,
       "label": "Moderately Bearish",
-      "reason": "Poor German factory orders and global AI uncertainty pressure DAX."
+      "reason": "Rate hike expectations and lingering scrutiny over AI chipmakers pressure tech."
+    },
+    "GER30": {
+      "score": -3,
+      "label": "Moderately Bearish",
+      "reason": "Slumping industrial output and pre-Fed caution dampen German equity sentiment."
     },
     "BTCUSD": {
       "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Ongoing crypto security fears and post-quantum AI risks weigh."
+      "reason": "Rebound stalls as ongoing cryptographic security concerns and rate headwinds weigh."
     }
   },
   "currencies": {
     "USD": {
       "score": 4,
-      "reason": "Anticipated Fed rate hike and steady DXY support dollar strength."
+      "reason": "Supported near 21-month highs as markets price in expected Fed rate hike."
     },
     "EUR": {
-      "score": -3,
-      "reason": "Subdued growth outlook, fiscal pressures, and political uncertainty weigh down."
+      "score": -2,
+      "reason": "Subdued near multi-month lows over Eurozone growth concerns and political risks."
     },
     "GBP": {
       "score": -2,
-      "reason": "Weak near 1.30 as limited scope for BoE hawkish surprises."
+      "reason": "Weak momentum with limited scope for a hawkish BoE surprise next week."
     },
     "AUD": {
-      "score": -5,
-      "reason": "RBA rate hold and dropping business confidence push Aussie lower."
+      "score": -3,
+      "reason": "Pressured after RBA paused rate hikes amid plunging business confidence."
     },
     "NZD": {
-      "score": -2,
-      "reason": "Cautious 2027 outlook expected ahead of RBNZ policy decision."
+      "score": 4,
+      "reason": "Strengthened following RBNZ 25-bps rate hike and higher projected OCR peak."
     },
     "CHF": {
-      "score": -1,
-      "reason": "Low yields and diverging Fed-SNB policy paths weigh on franc."
+      "score": -3,
+      "reason": "Under pressure from widening interest rate differentials and carry trade funding."
     }
   },
   "sources": {
