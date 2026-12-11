@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "10:09 SAST",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-11",
+  "generated_at": "11:39 SAST",
+  "model": "gemini-3.5-flash-lite",
   "scores": {
     "EURUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "Fed-ECB policy divergence and Eurozone growth fragility heavily favour the US dollar."
-    },
-    "GBPUSD": {
       "score": -5,
       "label": "Moderately Bearish",
-      "reason": "Hawkish Fed trajectory contrasts with an increasingly cautious Bank of England stance."
+      "reason": "Strong Fed tightening driving dollar dominance over euro."
     },
-    "AUDUSD": {
+    "GBPUSD": {
       "score": -6,
       "label": "Strong Bearish",
-      "reason": "RBA rate pause and weak business confidence leave Aussie weak against the dollar."
+      "reason": "Weak UK growth metrics combined with surging dollar."
+    },
+    "AUDUSD": {
+      "score": -7,
+      "label": "Strong Bearish",
+      "reason": "RBA policy pause contrasts with aggressive Fed rate path."
     },
     "NZDUSD": {
-      "score": -3,
+      "score": -5,
       "label": "Moderately Bearish",
-      "reason": "RBNZ rate hike support is overwhelmed by broad post-Fed US dollar strength."
+      "reason": "RBNZ rate hike dampened by broad dollar strength."
     },
     "USDCHF": {
-      "score": 5,
-      "label": "Moderately Bullish",
-      "reason": "Wide interest rate differential and Fed policy outlook continue to support the pair."
+      "score": 6,
+      "label": "Strong Bullish",
+      "reason": "Widening interest rate differential between Fed and SNB."
     },
     "XAUUSD": {
-      "score": -4,
-      "label": "Moderately Bearish",
-      "reason": "Higher interest rate outlook increases the opportunity cost of holding non-yielding gold."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Higher-for-longer Fed rate path and surging dollar weigh."
     },
     "US30": {
-      "score": -3,
-      "label": "Moderately Bearish",
-      "reason": "Fed's projected 2027 rate hikes raise borrowing costs and weigh on economic growth."
+      "score": -7,
+      "label": "Strong Bearish",
+      "reason": "AI funding fears and sticky inflation trigger sharp selloff."
     },
     "US100": {
-      "score": -4,
-      "label": "Moderately Bearish",
-      "reason": "Higher-for-longer policy trajectory directly pressures richly valued technology and growth stocks."
+      "score": -8,
+      "label": "Strong Bearish",
+      "reason": "Tech rout driven by higher rates and AI sustainability worries."
     },
     "GER30": {
-      "score": 2,
-      "label": "Neutral",
-      "reason": "Solid corporate earnings in defense and travel provide resilient momentum despite rate concerns."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Global equity sell-off and rate fears pressure DAX."
     },
     "BTCUSD": {
       "score": -5,
       "label": "Moderately Bearish",
-      "reason": "Post-Fed liquidity tightening and cryptographic quantum concerns trigger extensive crypto liquidations."
+      "reason": "Risk-off sentiment and AI cryptographic security fears weigh."
     }
   },
   "currencies": {
     "USD": {
-      "score": 6,
-      "reason": "Fed delivered a 25bps rate hike and signaled two more increases in 2027."
+      "score": 7,
+      "reason": "Hawkish Fed rate hike and strong dollar momentum."
     },
     "EUR": {
-      "score": -4,
-      "reason": "Eurozone growth concerns, fiscal issues, and political uncertainty pressure the single currency."
+      "score": -2,
+      "reason": "Weighed down by broad USD strength and cautious ECB."
     },
     "GBP": {
       "score": -3,
-      "reason": "Sterling softens with expectations of a BoE pause and general dollar strength."
+      "reason": "Stalling UK GDP and strong USD pressure."
     },
     "AUD": {
-      "score": -5,
-      "reason": "RBA paused rate hikes while Australian business confidence plunged to negative territory."
+      "score": -4,
+      "reason": "RBA pause and declining business confidence weigh heavily."
     },
     "NZD": {
-      "score": 1,
-      "reason": "RBNZ hiked 25bps and projected more hikes, but gains remain constrained by USD."
+      "score": -2,
+      "reason": "Hawkish RBNZ hike offset by surging US dollar."
     },
     "CHF": {
-      "score": -2,
-      "reason": "Persistent rate disadvantage keeps the franc subdued as a popular funding currency."
+      "score": -5,
+      "reason": "SNB rates at zero widen yield gap with US."
     }
   },
   "sources": {
@@ -127,7 +127,7 @@
       "problems": []
     },
     "GER30": {
-      "paragraphs": 3,
+      "paragraphs": 2,
       "headlines": 6,
       "problems": []
     },
