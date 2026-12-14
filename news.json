@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-14T08:19:35Z",
+ "fetched": "2026-12-14T16:24:49Z",
  "events": [
   {
    "t": 1797255000,
@@ -25,14 +25,6 @@
    "impact": "high",
    "forecast": "1.9%",
    "previous": "1.8%"
-  },
-  {
-   "t": 1797255000,
-   "cur": "CAD",
-   "title": "Common CPI y/y",
-   "impact": "medium",
-   "forecast": "2.6%",
-   "previous": "2.5%"
   },
   {
    "t": 1797318000,
