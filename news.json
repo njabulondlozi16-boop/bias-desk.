@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-14T16:24:49Z",
+ "fetched": "2026-12-14T21:44:25Z",
  "events": [
   {
    "t": 1797255000,
@@ -55,7 +55,7 @@
    "cur": "USD",
    "title": "PPI m/m",
    "impact": "high",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%"
   },
   {
@@ -79,7 +79,7 @@
    "cur": "EUR",
    "title": "French Flash Manufacturing PMI",
    "impact": "medium",
-   "forecast": "48.0",
+   "forecast": "47.9",
    "previous": "47.9"
   },
   {
@@ -103,7 +103,7 @@
    "cur": "EUR",
    "title": "German Flash Services PMI",
    "impact": "medium",
-   "forecast": "54.7",
+   "forecast": "54.6",
    "previous": "54.0"
   },
   {
@@ -151,7 +151,7 @@
    "cur": "AUD",
    "title": "Employment Change",
    "impact": "high",
-   "forecast": "20.5K",
+   "forecast": "23.0K",
    "previous": "-43.5K"
   },
   {
@@ -183,7 +183,7 @@
    "cur": "GBP",
    "title": "MPC Official Bank Rate Votes",
    "impact": "high",
-   "forecast": "6-0-3",
+   "forecast": "5-0-4",
    "previous": "9-0-0"
   },
   {
@@ -215,7 +215,7 @@
    "cur": "USD",
    "title": "Philly Fed Manufacturing Index",
    "impact": "medium",
-   "forecast": "11.8",
+   "forecast": "12.3",
    "previous": "6.3"
   },
   {
@@ -255,7 +255,7 @@
    "cur": "GBP",
    "title": "Retail Sales m/m",
    "impact": "medium",
-   "forecast": "-0.2%",
+   "forecast": "-0.3%",
    "previous": "0.7%"
   },
   {
