@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-16T12:54:44Z",
+ "fetched": "2026-12-16T15:40:41Z",
  "events": [
   {
    "t": 1797255000,
@@ -151,7 +151,7 @@
    "cur": "AUD",
    "title": "Employment Change",
    "impact": "high",
-   "forecast": "23.0K",
+   "forecast": "21.5K",
    "previous": "-43.5K"
   },
   {
