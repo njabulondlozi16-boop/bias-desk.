@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-17T22:33:07Z",
+ "fetched": "2026-12-18T07:21:11Z",
  "events": [
   {
    "t": 1797255000,
@@ -227,7 +227,7 @@
    "previous": ""
   },
   {
-   "t": 1797564600,
+   "t": 1797562380,
    "cur": "JPY",
    "title": "BOJ Policy Rate",
    "impact": "high",
@@ -235,7 +235,7 @@
    "previous": "<1.25%"
   },
   {
-   "t": 1797564600,
+   "t": 1797562380,
    "cur": "JPY",
    "title": "Monetary Policy Statement",
    "impact": "high",
