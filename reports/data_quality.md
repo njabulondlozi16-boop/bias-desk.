@@ -1,191 +1,191 @@
-# Investor desk - data quality (2026-12-18 09:19 SAST)
+# Investor desk - data quality (2026-12-19 03:26 SAST)
 
 Instruments: **176 ok**, 5 with warnings, **1 failed** (of 182). Economy series: 7 ok, 0 failed.
 
 | Ticker | Market | Status | Rows | Last bar | Source | Problems |
 |---|---|---|---|---|---|---|
 | BK | US | failed |  |  |  | yahoo returned no price rows |
-| CPI.JO | JSE | warning | 2505 | 2026-12-15 |  | 1 big one-day jumps (check splits): 2020-03-20 +42% |
-| NFLX | US | warning | 2512 | 2026-12-16 |  | 1 big one-day jumps (check splits): 2022-04-20 -35% |
-| ORCL | US | warning | 2512 | 2026-12-16 |  | 1 big one-day jumps (check splits): 2025-09-10 +36% |
-| SOL.JO | JSE | warning | 2505 | 2026-12-15 |  | 3 big one-day jumps (check splits): 2020-03-09 -47%, 2020-03-13 +36%, 2020-04-07 +53% |
-| UBER | US | warning | 1912 | 2026-12-16 |  | 1 big one-day jumps (check splits): 2020-03-19 +38% |
-| AAPL | US | ok | 2512 | 2026-12-16 |  |  |
-| ABBV | US | ok | 2512 | 2026-12-16 |  |  |
-| ABG.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| ABT | US | ok | 2512 | 2026-12-16 |  |  |
-| ACN | US | ok | 2512 | 2026-12-16 |  |  |
-| ADBE | US | ok | 2512 | 2026-12-16 |  |  |
-| AGL.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| AIG | US | ok | 2512 | 2026-12-16 |  |  |
-| AMD | US | ok | 2512 | 2026-12-16 |  |  |
-| AMGN | US | ok | 2512 | 2026-12-16 |  |  |
-| AMT | US | ok | 2512 | 2026-12-16 |  |  |
-| AMZN | US | ok | 2512 | 2026-12-16 |  |  |
-| ANG.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| ANH.JO | JSE | ok | 2505 | 2026-12-15 | yahoo |  (fixed: 2025-04-25 x100 (rand/cents glitch)) |
-| APN.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| AVGO | US | ok | 2512 | 2026-12-16 |  |  |
-| AXP | US | ok | 2512 | 2026-12-16 |  |  |
-| BA | US | ok | 2512 | 2026-12-16 |  |  |
-| BAC | US | ok | 2512 | 2026-12-16 |  |  |
-| BHG.JO | JSE | ok | 1218 | 2026-12-15 |  |  |
-| BID.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| BKNG | US | ok | 2512 | 2026-12-16 |  |  |
-| BLK | US | ok | 2512 | 2026-12-16 |  |  |
-| BMY | US | ok | 2512 | 2026-12-16 |  |  |
-| BRK-B | US | ok | 2512 | 2026-12-16 |  |  |
-| BTC-USD | Crypto | ok | 3652 | 2026-12-18 |  |  |
-| BTI.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| BVT.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| C | US | ok | 2512 | 2026-12-16 |  |  |
-| CAT | US | ok | 2512 | 2026-12-16 |  |  |
-| CFR.JO | JSE | ok | 915 | 2026-12-15 |  |  |
-| CHTR | US | ok | 2512 | 2026-12-16 |  |  |
-| CL | US | ok | 2512 | 2026-12-16 |  |  |
-| CL=F | Index | ok | 2515 | 2026-12-18 |  |  |
-| CLS.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| CMCSA | US | ok | 2512 | 2026-12-16 |  |  |
-| COF | US | ok | 2512 | 2026-12-16 |  |  |
-| COP | US | ok | 2512 | 2026-12-16 |  |  |
-| COST | US | ok | 2512 | 2026-12-16 |  |  |
-| CRM | US | ok | 2512 | 2026-12-16 |  |  |
-| CSCO | US | ok | 2512 | 2026-12-16 |  |  |
-| CVS | US | ok | 2512 | 2026-12-16 |  |  |
-| CVX | US | ok | 2512 | 2026-12-16 |  |  |
-| DBC | Commodity | ok | 2512 | 2026-12-16 |  |  |
-| DE | US | ok | 2512 | 2026-12-16 |  |  |
-| DHR | US | ok | 2512 | 2026-12-16 |  |  |
-| DIA | ETF | ok | 2512 | 2026-12-16 |  |  |
-| DIS | US | ok | 2512 | 2026-12-16 |  |  |
-| DSY.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| DUK | US | ok | 2512 | 2026-12-16 |  |  |
-| DX-Y.NYB | Index | ok | 2515 | 2026-12-18 |  |  |
-| EEM | ETF | ok | 2512 | 2026-12-16 |  |  |
-| EFA | ETF | ok | 2512 | 2026-12-16 |  |  |
-| EMR | US | ok | 2512 | 2026-12-16 |  |  |
-| ETH-USD | Crypto | ok | 3326 | 2026-12-18 |  |  |
-| EXX.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| F | US | ok | 2512 | 2026-12-16 |  |  |
-| FDX | US | ok | 2512 | 2026-12-16 |  |  |
-| FSR.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| GC=F | Index | ok | 2515 | 2026-12-18 |  |  |
-| GD | US | ok | 2512 | 2026-12-16 |  |  |
-| GE | US | ok | 2512 | 2026-12-16 |  |  |
-| GFI.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| GILD | US | ok | 2512 | 2026-12-16 |  |  |
-| GLD | Commodity | ok | 2512 | 2026-12-16 |  |  |
-| GLN.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| GM | US | ok | 2512 | 2026-12-16 |  |  |
-| GOOG | US | ok | 2512 | 2026-12-16 |  |  |
-| GOOGL | US | ok | 2512 | 2026-12-16 |  |  |
-| GRT.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| GS | US | ok | 2512 | 2026-12-16 |  |  |
-| HAR.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| HD | US | ok | 2512 | 2026-12-16 |  |  |
-| HON | US | ok | 2512 | 2026-12-16 |  |  |
-| HYG | ETF | ok | 2512 | 2026-12-16 |  |  |
-| IBM | US | ok | 2512 | 2026-12-16 |  |  |
-| IEF | ETF | ok | 2512 | 2026-12-16 |  |  |
-| IMP.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| INL.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| INP.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| INTC | US | ok | 2512 | 2026-12-16 |  |  |
-| INTU | US | ok | 2512 | 2026-12-16 |  |  |
-| ISRG | US | ok | 2512 | 2026-12-16 |  |  |
-| IWM | ETF | ok | 2512 | 2026-12-16 |  |  |
-| JNJ | US | ok | 2512 | 2026-12-16 |  |  |
-| JPM | US | ok | 2512 | 2026-12-16 |  |  |
-| KO | US | ok | 2512 | 2026-12-16 |  |  |
-| LIN | US | ok | 2512 | 2026-12-16 |  |  |
-| LLY | US | ok | 2512 | 2026-12-16 |  |  |
-| LMT | US | ok | 2512 | 2026-12-16 |  |  |
-| LOW | US | ok | 2512 | 2026-12-16 |  |  |
-| MA | US | ok | 2512 | 2026-12-16 |  |  |
-| MCD | US | ok | 2512 | 2026-12-16 |  |  |
-| MDLZ | US | ok | 2512 | 2026-12-16 |  |  |
-| MDT | US | ok | 2512 | 2026-12-16 |  |  |
-| MET | US | ok | 2512 | 2026-12-16 |  |  |
-| META | US | ok | 2512 | 2026-12-16 |  |  |
-| MMM | US | ok | 2512 | 2026-12-16 |  |  |
-| MNP.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| MO | US | ok | 2512 | 2026-12-16 |  |  |
-| MRK | US | ok | 2512 | 2026-12-16 |  |  |
-| MRP.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| MS | US | ok | 2512 | 2026-12-16 |  |  |
-| MSFT | US | ok | 2512 | 2026-12-16 |  |  |
-| MTN.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| NED.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| NEE | US | ok | 2512 | 2026-12-16 |  |  |
-| NKE | US | ok | 2512 | 2026-12-16 |  |  |
-| NOW | US | ok | 2512 | 2026-12-16 |  |  |
-| NPH.JO | JSE | ok | 1311 | 2026-12-15 |  |  |
-| NPN.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| NRP.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| NVDA | US | ok | 2512 | 2026-12-16 |  |  |
-| OMU.JO | JSE | ok | 2118 | 2026-12-15 |  |  |
-| OUT.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| PEP | US | ok | 2512 | 2026-12-16 |  |  |
-| PFE | US | ok | 2512 | 2026-12-16 |  |  |
-| PG | US | ok | 2512 | 2026-12-16 |  |  |
-| PLTR | US | ok | 1561 | 2026-12-16 |  |  |
-| PM | US | ok | 2512 | 2026-12-16 |  |  |
-| PPH.JO | JSE | ok | 2312 | 2026-12-15 | yahoo |  (fixed: 2025-01-10 x100 (rand/cents glitch)) |
-| PRX.JO | JSE | ok | 1816 | 2026-12-15 |  |  |
-| PYPL | US | ok | 2512 | 2026-12-16 |  |  |
-| QCOM | US | ok | 2512 | 2026-12-16 |  |  |
-| QQQ | ETF | ok | 2512 | 2026-12-16 |  |  |
-| REM.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| RTX | US | ok | 2512 | 2026-12-16 |  |  |
-| SBK.JO | JSE | ok | 2505 | 2026-12-15 | yahoo |  (fixed: 2025-04-25 x100 (rand/cents glitch)) |
-| SBUX | US | ok | 2512 | 2026-12-16 |  |  |
-| SCHW | US | ok | 2512 | 2026-12-16 |  |  |
-| SHP.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| SLM.JO | JSE | ok | 2505 | 2026-12-15 | yahoo |  (fixed: 2025-01-10 x100 (rand/cents glitch)) |
-| SLV | Commodity | ok | 2512 | 2026-12-16 |  |  |
-| SO | US | ok | 2512 | 2026-12-16 |  |  |
-| SOL-USD | Crypto | ok | 2443 | 2026-12-18 |  |  |
-| SPG | US | ok | 2512 | 2026-12-16 |  |  |
-| SPY | ETF | ok | 2512 | 2026-12-16 |  |  |
-| SSW.JO | JSE | ok | 1704 | 2026-12-15 |  |  |
+| CPI.JO | JSE | warning | 2506 | 2026-12-17 |  | 1 big one-day jumps (check splits): 2020-03-20 +42% |
+| NFLX | US | warning | 2513 | 2026-12-17 |  | 1 big one-day jumps (check splits): 2022-04-20 -35% |
+| ORCL | US | warning | 2513 | 2026-12-17 |  | 1 big one-day jumps (check splits): 2025-09-10 +36% |
+| SOL.JO | JSE | warning | 2506 | 2026-12-17 |  | 3 big one-day jumps (check splits): 2020-03-09 -47%, 2020-03-13 +36%, 2020-04-07 +53% |
+| UBER | US | warning | 1913 | 2026-12-17 |  | 1 big one-day jumps (check splits): 2020-03-19 +38% |
+| AAPL | US | ok | 2513 | 2026-12-17 |  |  |
+| ABBV | US | ok | 2513 | 2026-12-17 |  |  |
+| ABG.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| ABT | US | ok | 2513 | 2026-12-17 |  |  |
+| ACN | US | ok | 2513 | 2026-12-17 |  |  |
+| ADBE | US | ok | 2513 | 2026-12-17 |  |  |
+| AGL.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| AIG | US | ok | 2513 | 2026-12-17 |  |  |
+| AMD | US | ok | 2513 | 2026-12-17 |  |  |
+| AMGN | US | ok | 2513 | 2026-12-17 |  |  |
+| AMT | US | ok | 2513 | 2026-12-17 |  |  |
+| AMZN | US | ok | 2513 | 2026-12-17 |  |  |
+| ANG.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| ANH.JO | JSE | ok | 2506 | 2026-12-17 | yahoo |  (fixed: 2025-04-25 x100 (rand/cents glitch)) |
+| APN.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| AVGO | US | ok | 2513 | 2026-12-17 |  |  |
+| AXP | US | ok | 2513 | 2026-12-17 |  |  |
+| BA | US | ok | 2513 | 2026-12-17 |  |  |
+| BAC | US | ok | 2513 | 2026-12-17 |  |  |
+| BHG.JO | JSE | ok | 1219 | 2026-12-17 |  |  |
+| BID.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| BKNG | US | ok | 2513 | 2026-12-17 |  |  |
+| BLK | US | ok | 2513 | 2026-12-17 |  |  |
+| BMY | US | ok | 2513 | 2026-12-17 |  |  |
+| BRK-B | US | ok | 2513 | 2026-12-17 |  |  |
+| BTC-USD | Crypto | ok | 3652 | 2026-12-19 |  |  |
+| BTI.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| BVT.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| C | US | ok | 2513 | 2026-12-17 |  |  |
+| CAT | US | ok | 2513 | 2026-12-17 |  |  |
+| CFR.JO | JSE | ok | 916 | 2026-12-17 |  |  |
+| CHTR | US | ok | 2513 | 2026-12-17 |  |  |
+| CL | US | ok | 2513 | 2026-12-17 |  |  |
+| CL=F | Index | ok | 2516 | 2026-12-18 |  |  |
+| CLS.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| CMCSA | US | ok | 2513 | 2026-12-17 |  |  |
+| COF | US | ok | 2513 | 2026-12-17 |  |  |
+| COP | US | ok | 2513 | 2026-12-17 |  |  |
+| COST | US | ok | 2513 | 2026-12-17 |  |  |
+| CRM | US | ok | 2513 | 2026-12-17 |  |  |
+| CSCO | US | ok | 2513 | 2026-12-17 |  |  |
+| CVS | US | ok | 2513 | 2026-12-17 |  |  |
+| CVX | US | ok | 2513 | 2026-12-17 |  |  |
+| DBC | Commodity | ok | 2513 | 2026-12-17 |  |  |
+| DE | US | ok | 2513 | 2026-12-17 |  |  |
+| DHR | US | ok | 2513 | 2026-12-17 |  |  |
+| DIA | ETF | ok | 2513 | 2026-12-17 |  |  |
+| DIS | US | ok | 2513 | 2026-12-17 |  |  |
+| DSY.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| DUK | US | ok | 2513 | 2026-12-17 |  |  |
+| DX-Y.NYB | Index | ok | 2516 | 2026-12-18 |  |  |
+| EEM | ETF | ok | 2513 | 2026-12-17 |  |  |
+| EFA | ETF | ok | 2513 | 2026-12-17 |  |  |
+| EMR | US | ok | 2513 | 2026-12-17 |  |  |
+| ETH-USD | Crypto | ok | 3327 | 2026-12-19 |  |  |
+| EXX.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| F | US | ok | 2513 | 2026-12-17 |  |  |
+| FDX | US | ok | 2513 | 2026-12-17 |  |  |
+| FSR.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| GC=F | Index | ok | 2516 | 2026-12-18 |  |  |
+| GD | US | ok | 2513 | 2026-12-17 |  |  |
+| GE | US | ok | 2513 | 2026-12-17 |  |  |
+| GFI.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| GILD | US | ok | 2513 | 2026-12-17 |  |  |
+| GLD | Commodity | ok | 2513 | 2026-12-17 |  |  |
+| GLN.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| GM | US | ok | 2513 | 2026-12-17 |  |  |
+| GOOG | US | ok | 2513 | 2026-12-17 |  |  |
+| GOOGL | US | ok | 2513 | 2026-12-17 |  |  |
+| GRT.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| GS | US | ok | 2513 | 2026-12-17 |  |  |
+| HAR.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| HD | US | ok | 2513 | 2026-12-17 |  |  |
+| HON | US | ok | 2513 | 2026-12-17 |  |  |
+| HYG | ETF | ok | 2513 | 2026-12-17 |  |  |
+| IBM | US | ok | 2513 | 2026-12-17 |  |  |
+| IEF | ETF | ok | 2513 | 2026-12-17 |  |  |
+| IMP.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| INL.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| INP.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| INTC | US | ok | 2513 | 2026-12-17 |  |  |
+| INTU | US | ok | 2513 | 2026-12-17 |  |  |
+| ISRG | US | ok | 2513 | 2026-12-17 |  |  |
+| IWM | ETF | ok | 2513 | 2026-12-17 |  |  |
+| JNJ | US | ok | 2513 | 2026-12-17 |  |  |
+| JPM | US | ok | 2513 | 2026-12-17 |  |  |
+| KO | US | ok | 2513 | 2026-12-17 |  |  |
+| LIN | US | ok | 2513 | 2026-12-17 |  |  |
+| LLY | US | ok | 2513 | 2026-12-17 |  |  |
+| LMT | US | ok | 2513 | 2026-12-17 |  |  |
+| LOW | US | ok | 2513 | 2026-12-17 |  |  |
+| MA | US | ok | 2513 | 2026-12-17 |  |  |
+| MCD | US | ok | 2513 | 2026-12-17 |  |  |
+| MDLZ | US | ok | 2513 | 2026-12-17 |  |  |
+| MDT | US | ok | 2513 | 2026-12-17 |  |  |
+| MET | US | ok | 2513 | 2026-12-17 |  |  |
+| META | US | ok | 2513 | 2026-12-17 |  |  |
+| MMM | US | ok | 2513 | 2026-12-17 |  |  |
+| MNP.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| MO | US | ok | 2513 | 2026-12-17 |  |  |
+| MRK | US | ok | 2513 | 2026-12-17 |  |  |
+| MRP.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| MS | US | ok | 2513 | 2026-12-17 |  |  |
+| MSFT | US | ok | 2513 | 2026-12-17 |  |  |
+| MTN.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| NED.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| NEE | US | ok | 2513 | 2026-12-17 |  |  |
+| NKE | US | ok | 2513 | 2026-12-17 |  |  |
+| NOW | US | ok | 2513 | 2026-12-17 |  |  |
+| NPH.JO | JSE | ok | 1312 | 2026-12-17 |  |  |
+| NPN.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| NRP.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| NVDA | US | ok | 2513 | 2026-12-17 |  |  |
+| OMU.JO | JSE | ok | 2119 | 2026-12-17 |  |  |
+| OUT.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| PEP | US | ok | 2513 | 2026-12-17 |  |  |
+| PFE | US | ok | 2513 | 2026-12-17 |  |  |
+| PG | US | ok | 2513 | 2026-12-17 |  |  |
+| PLTR | US | ok | 1562 | 2026-12-17 |  |  |
+| PM | US | ok | 2513 | 2026-12-17 |  |  |
+| PPH.JO | JSE | ok | 2313 | 2026-12-17 | yahoo |  (fixed: 2025-01-10 x100 (rand/cents glitch)) |
+| PRX.JO | JSE | ok | 1817 | 2026-12-17 |  |  |
+| PYPL | US | ok | 2513 | 2026-12-17 |  |  |
+| QCOM | US | ok | 2513 | 2026-12-17 |  |  |
+| QQQ | ETF | ok | 2513 | 2026-12-17 |  |  |
+| REM.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| RTX | US | ok | 2513 | 2026-12-17 |  |  |
+| SBK.JO | JSE | ok | 2506 | 2026-12-17 | yahoo |  (fixed: 2025-04-25 x100 (rand/cents glitch)) |
+| SBUX | US | ok | 2513 | 2026-12-17 |  |  |
+| SCHW | US | ok | 2513 | 2026-12-17 |  |  |
+| SHP.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| SLM.JO | JSE | ok | 2506 | 2026-12-17 | yahoo |  (fixed: 2025-01-10 x100 (rand/cents glitch)) |
+| SLV | Commodity | ok | 2513 | 2026-12-17 |  |  |
+| SO | US | ok | 2513 | 2026-12-17 |  |  |
+| SOL-USD | Crypto | ok | 2444 | 2026-12-19 |  |  |
+| SPG | US | ok | 2513 | 2026-12-17 |  |  |
+| SPY | ETF | ok | 2513 | 2026-12-17 |  |  |
+| SSW.JO | JSE | ok | 1705 | 2026-12-17 |  |  |
 | STX40.JO | JSE | ok | 2495 | 2026-12-17 | yahoo |  (fixed: 2025-04-25 x100 (rand/cents glitch)) |
 | STXFIN.JO | JSE | ok | 2495 | 2026-12-17 |  |  |
 | STXIND.JO | JSE | ok | 2495 | 2026-12-17 |  |  |
 | STXRES.JO | JSE | ok | 2502 | 2026-12-17 |  |  |
-| T | US | ok | 2512 | 2026-12-16 |  |  |
-| TGT | US | ok | 2512 | 2026-12-16 |  |  |
-| TLT | ETF | ok | 2512 | 2026-12-16 |  |  |
-| TMO | US | ok | 2512 | 2026-12-16 |  |  |
-| TMUS | US | ok | 2512 | 2026-12-16 |  |  |
-| TSLA | US | ok | 2512 | 2026-12-16 |  |  |
-| TXN | US | ok | 2512 | 2026-12-16 |  |  |
-| UNH | US | ok | 2512 | 2026-12-16 |  |  |
-| UNP | US | ok | 2512 | 2026-12-16 |  |  |
-| UPS | US | ok | 2512 | 2026-12-16 |  |  |
-| USB | US | ok | 2512 | 2026-12-16 |  |  |
-| USO | Commodity | ok | 2512 | 2026-12-16 |  |  |
-| V | US | ok | 2512 | 2026-12-16 |  |  |
-| VAL.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| VOD.JO | JSE | ok | 2505 | 2026-12-15 | yahoo |  (fixed: 2025-01-10 x100 (rand/cents glitch)) |
-| VZ | US | ok | 2512 | 2026-12-16 |  |  |
-| WFC | US | ok | 2512 | 2026-12-16 |  |  |
-| WHL.JO | JSE | ok | 2505 | 2026-12-15 |  |  |
-| WMT | US | ok | 2512 | 2026-12-16 |  |  |
-| XLB | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLC | ETF | ok | 2136 | 2026-12-16 |  |  |
-| XLE | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLF | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLI | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLK | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLP | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLRE | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLU | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLV | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XLY | ETF | ok | 2512 | 2026-12-16 |  |  |
-| XOM | US | ok | 2512 | 2026-12-16 |  |  |
-| ZAR=X | FX | ok | 2602 | 2026-12-18 |  |  |
-| ^GSPC | Index | ok | 2513 | 2026-12-17 |  |  |
-| ^VIX | Index | ok | 2516 | 2026-12-17 |  |  |
+| T | US | ok | 2513 | 2026-12-17 |  |  |
+| TGT | US | ok | 2513 | 2026-12-17 |  |  |
+| TLT | ETF | ok | 2513 | 2026-12-17 |  |  |
+| TMO | US | ok | 2513 | 2026-12-17 |  |  |
+| TMUS | US | ok | 2513 | 2026-12-17 |  |  |
+| TSLA | US | ok | 2513 | 2026-12-17 |  |  |
+| TXN | US | ok | 2513 | 2026-12-17 |  |  |
+| UNH | US | ok | 2513 | 2026-12-17 |  |  |
+| UNP | US | ok | 2513 | 2026-12-17 |  |  |
+| UPS | US | ok | 2513 | 2026-12-17 |  |  |
+| USB | US | ok | 2513 | 2026-12-17 |  |  |
+| USO | Commodity | ok | 2513 | 2026-12-17 |  |  |
+| V | US | ok | 2513 | 2026-12-17 |  |  |
+| VAL.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| VOD.JO | JSE | ok | 2506 | 2026-12-17 | yahoo |  (fixed: 2025-01-10 x100 (rand/cents glitch)) |
+| VZ | US | ok | 2513 | 2026-12-17 |  |  |
+| WFC | US | ok | 2513 | 2026-12-17 |  |  |
+| WHL.JO | JSE | ok | 2506 | 2026-12-17 |  |  |
+| WMT | US | ok | 2513 | 2026-12-17 |  |  |
+| XLB | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLC | ETF | ok | 2137 | 2026-12-17 |  |  |
+| XLE | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLF | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLI | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLK | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLP | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLRE | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLU | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLV | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XLY | ETF | ok | 2513 | 2026-12-17 |  |  |
+| XOM | US | ok | 2513 | 2026-12-17 |  |  |
+| ZAR=X | FX | ok | 2603 | 2026-12-19 |  |  |
+| ^GSPC | Index | ok | 2514 | 2026-12-18 |  |  |
+| ^VIX | Index | ok | 2517 | 2026-12-18 |  |  |
 
 | Economy series | Status | Rows | Last value date |
 |---|---|---|---|
@@ -193,6 +193,6 @@ Instruments: **176 ok**, 5 with warnings, **1 failed** (of 182). Economy series:
 | CORE_CPI (bls) | ok | 238 | 2026-11-01 |
 | UNRATE (bls) | ok | 238 | 2026-11-01 |
 | PAYROLLS (bls) | ok | 239 | 2026-11-01 |
-| T3M (treasury) | ok | 2740 | 2026-12-17 |
-| T2Y (treasury) | ok | 2740 | 2026-12-17 |
-| T10Y (treasury) | ok | 2740 | 2026-12-17 |
+| T3M (treasury) | ok | 2741 | 2026-12-18 |
+| T2Y (treasury) | ok | 2741 | 2026-12-18 |
+| T10Y (treasury) | ok | 2741 | 2026-12-18 |
