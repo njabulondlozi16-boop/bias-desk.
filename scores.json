@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "10:01 SAST",
+  "date": "2026-12-19",
+  "generated_at": "09:45 SAST",
   "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
-      "score": 1,
-      "label": "Neutral",
-      "reason": "ECB hawkish rate hike slightly outpaces USD profit-taking pullback today."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Fed tightening expectations easily overpower ECB rate support, keeping the pair heavily pressured."
     },
     "GBPUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Dovish surprise BoE rate freeze weighs heavily against fundamentally dominant US dollar."
+      "score": -7,
+      "label": "Strong Bearish",
+      "reason": "Dovish surprise BoE pause contrasts sharply with the hawkish Federal Reserve outlook."
     },
     "AUDUSD": {
-      "score": -3,
-      "label": "Moderately Bearish",
-      "reason": "Australian recession risks and weak momentum leave Aussie lagging despite dollar pause."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Australian economic slowdown and domestic recession worries lag behind strong dollar momentum."
     },
     "NZDUSD": {
-      "score": -4,
-      "label": "Moderately Bearish",
-      "reason": "Downbeat New Zealand GDP miss dampens Kiwi against persistent broader US rate expectations."
+      "score": -7,
+      "label": "Strong Bearish",
+      "reason": "Weak New Zealand GDP data and Fed rate-hike odds heavily restrict kiwi upside."
     },
     "USDCHF": {
-      "score": 4,
-      "label": "Moderately Bullish",
-      "reason": "Vast US-Swiss yield gap and carry trade demand favor upside despite short-term consolidation."
+      "score": 7,
+      "label": "Strong Bullish",
+      "reason": "Widening monetary divergence with zero Swiss rates keeps USDCHF supported on carry trades."
     },
     "XAUUSD": {
-      "score": -2,
-      "label": "Neutral",
-      "reason": "Rebound from multi-week lows capped by aggressive Fed and ECB interest rate expectations."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Hawkish Fed rate expectations and firmer Treasury yields drag non-yielding bullion lower."
     },
     "US30": {
-      "score": -2,
-      "label": "Neutral",
-      "reason": "Micron earnings disappointment dampens sentiment after Thursday's huge AI-fueled equity rally."
+      "score": 5,
+      "label": "Moderately Bullish",
+      "reason": "Broad market rally and AI capital expenditure confidence lift industrials and blue chips."
     },
     "US100": {
-      "score": -4,
-      "label": "Moderately Bearish",
-      "reason": "Micron weak outlook and ongoing Fed rate hike bets pressure tech-heavy index futures."
+      "score": 6,
+      "label": "Strong Bullish",
+      "reason": "Tech rebound driven by AI project optimism and US-China chip cooperation headlines."
     },
     "GER30": {
-      "score": 2,
-      "label": "Neutral",
-      "reason": "Ifo business climate rose for eighth consecutive month, counterbalancing ECB policy tightening."
+      "score": 4,
+      "label": "Moderately Bullish",
+      "reason": "European equities rise tracking tech recovery, partially tempered by looming ECB hikes."
     },
     "BTCUSD": {
-      "score": -3,
+      "score": -5,
       "label": "Moderately Bearish",
-      "reason": "Quantum AI security fears and fragile risk mood keep sentiment subdued near lows."
+      "reason": "Severe lingering concerns over AI post-quantum cryptography vulnerabilities suppress crypto sentiment."
     }
   },
   "currencies": {
     "USD": {
-      "score": 3,
-      "reason": "Hawkish Fed outlook underpins trend, though profit-taking causes minor daily consolidation."
+      "score": 7,
+      "reason": "Strong hawkish Fed bets for January and March maintain robust broad dollar demand."
     },
     "EUR": {
-      "score": 4,
-      "reason": "ECB delivered a rate hike and raised multi-year inflation forecasts, boosting yield support."
+      "score": 1,
+      "reason": "ECB hiked rates and signaled more tightening, but energy and growth risks linger."
     },
     "GBP": {
       "score": -4,
-      "reason": "Unexpected dovish BoE pause in narrow 5-4 vote triggers sharp sterling underperformance."
+      "reason": "BoE unexpectedly paused rate hikes in a close vote, undermining sterling's yield support."
     },
     "AUD": {
-      "score": -2,
-      "reason": "Gains from risk rally capped by looming domestic recession fears and Westpac warnings."
+      "score": -3,
+      "reason": "Recession concerns and RBA gold reserve sales weigh despite modest risk recovery."
     },
     "NZD": {
-      "score": -3,
-      "reason": "Weak Q3 GDP miss and record lows leave kiwi fundamentally vulnerable despite slight rebound."
+      "score": -4,
+      "reason": "Underwhelming Q3 GDP growth severely clouds the economic outlook despite elevated domestic inflation."
     },
     "CHF": {
-      "score": -3,
-      "reason": "SNB held at 0% while peers hike, widening rate differentials and spurring carry outflows."
+      "score": -6,
+      "reason": "SNB held rates at zero, widening yield differentials and fueling carry trade outflows."
     }
   },
   "sources": {
@@ -103,12 +103,12 @@
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 6,
+      "headlines": 2,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 6,
+      "headlines": 5,
       "problems": []
     },
     "GOLD": {
