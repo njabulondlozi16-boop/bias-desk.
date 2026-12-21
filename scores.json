@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "09:55 SAST",
+  "date": "2026-12-21",
+  "generated_at": "10:45 SAST",
   "model": "gemini-3.5-flash-lite",
   "scores": {
     "EURUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Fed-ECB policy divergence and strong dollar pressure the pair."
+      "score": -2,
+      "label": "Neutral",
+      "reason": "USD strength outweighs ECB rate hike support for the euro."
     },
     "GBPUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "BoE hold and hawkish Fed drive down cable."
+      "score": -3,
+      "label": "Moderately Bearish",
+      "reason": "Pound constrained by BoE pause while US dollar remains strongly bid."
     },
     "AUDUSD": {
-      "score": -5,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Softer US dollar offset by domestic growth concerns."
+      "reason": "Aussie recovery limited by broad US dollar strength and Fed rate bets."
     },
     "NZDUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "Disappointing Q3 GDP and strong USD weigh heavily."
+      "score": -4,
+      "label": "Moderately Bearish",
+      "reason": "Weighed down by weak New Zealand GDP and strong US dollar demand."
     },
     "USDCHF": {
-      "score": 7,
-      "label": "Strong Bullish",
-      "reason": "Wide interest rate differential pushes dollar higher against franc."
+      "score": 5,
+      "label": "Moderately Bullish",
+      "reason": "Yield differential and SNB policy divergence drive dollar strength over franc."
     },
     "XAUUSD": {
-      "score": -6,
-      "label": "Strong Bearish",
-      "reason": "Hawkish Fed expectations and rising yields pressure gold."
+      "score": -4,
+      "label": "Moderately Bearish",
+      "reason": "Higher Treasury yields and a strong US dollar pressure gold prices."
     },
     "US30": {
-      "score": 5,
+      "score": 4,
       "label": "Moderately Bullish",
-      "reason": "AI optimism and tech rebound lift equities broadly."
+      "reason": "Tech and cyclical rebound lifted index despite ongoing Fed rate concerns."
     },
     "US100": {
-      "score": 5,
+      "score": 4,
       "label": "Moderately Bullish",
-      "reason": "Tech sector rebound and positive AI updates drive gains."
+      "reason": "Strong recovery in AI and semiconductor shares drives tech futures higher."
     },
     "GER30": {
       "score": 4,
       "label": "Moderately Bullish",
-      "reason": "Tech stock recovery and ECB rate hike boost DAX."
+      "reason": "DAX extends recovery with strong gains in defense, tech, and industrials."
     },
     "BTCUSD": {
-      "score": -4,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Quantum AI security fears and macro rate pressures limit recovery."
+      "reason": "Struggles near $45k due to quantum crypto fears and ETF outflows."
     }
   },
   "currencies": {
     "USD": {
-      "score": 8,
-      "reason": "Strong Fed rate hike expectations and eighth consecutive weekly gain."
+      "score": 6,
+      "reason": "Strong safe-haven demand from Middle East tensions and hawkish Fed rate expectations."
     },
     "EUR": {
       "score": 3,
-      "reason": "ECB rate hike and hawkish warning offset by US dollar strength."
+      "reason": "ECB rate hike and tightening bias helped stabilize the euro from lows."
     },
     "GBP": {
-      "score": -3,
-      "reason": "BoE surprise hold and third weekly loss weigh on sterling."
+      "score": 1,
+      "reason": "Stabilized near lows after surprise BoE hold with a hawkish minority."
     },
     "AUD": {
-      "score": -2,
-      "reason": "Sluggish economic outlook and recession concerns weigh on Aussie."
+      "score": 2,
+      "reason": "Recovering slightly as global equities rebound despite strong US dollar headwinds."
     },
     "NZD": {
-      "score": -3,
-      "reason": "Weak Q3 GDP data and fragile economic backdrop pressure kiwi."
+      "score": 1,
+      "reason": "Modest recovery on risk sentiment offset by weak domestic GDP data."
     },
     "CHF": {
-      "score": -5,
-      "reason": "SNB policy rate at zero drives wide yield gap vs US."
+      "score": -3,
+      "reason": "Weakened past 0.86 as wide US-Swiss rate differential fuels carry trades."
     }
   },
   "sources": {
@@ -88,8 +88,10 @@
     },
     "EUR": {
       "paragraphs": 3,
-      "headlines": 6,
-      "problems": []
+      "headlines": 0,
+      "problems": [
+        "Google News failed: HTTP Error 429: Too Many Requests"
+      ]
     },
     "GBP": {
       "paragraphs": 3,
@@ -98,21 +100,17 @@
     },
     "AUD": {
       "paragraphs": 3,
-      "headlines": 0,
-      "problems": [
-        "Google News failed: HTTP Error 429: Too Many Requests"
-      ]
+      "headlines": 6,
+      "problems": []
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 0,
-      "problems": [
-        "Google News failed: HTTP Error 429: Too Many Requests"
-      ]
+      "headlines": 6,
+      "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 0,
+      "headlines": 3,
       "problems": []
     },
     "GOLD": {
@@ -127,8 +125,10 @@
     },
     "US100": {
       "paragraphs": 3,
-      "headlines": 6,
-      "problems": []
+      "headlines": 0,
+      "problems": [
+        "Google News failed: HTTP Error 429: Too Many Requests"
+      ]
     },
     "GER30": {
       "paragraphs": 3,
