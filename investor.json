@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 14:37 SAST",
+ "generated_at": "2026-12-23 12:48 SAST",
  "data_date": "2026-12-21",
  "markets_scanned": 181,
  "note": "Ideas to research with your own technical analysis - not trade signals and not financial advice.",
@@ -543,7 +543,7 @@
  },
  "top3": [
   "CSCO|breakout_52w",
-  "APN.JO|breakout_52w",
+  "DIS|breakout_52w",
   "VOD.JO|breakout_52w"
  ],
  "swing": [
@@ -558,7 +558,7 @@
    "chg_1d_pct": 0.4047,
    "r63_pct": 24.02,
    "momentum_rank": 98,
-   "vol_ratio": 1.8378,
+   "vol_ratio": 1.8442,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -590,94 +590,6 @@
    },
    "confirm": "A daily close above 132.36 on strong volume",
    "cancel": "A close back below the 20-day average (111.45)"
-  },
-  {
-   "ticker": "APN.JO",
-   "name": "Aspen Pharmacare Holdings Limited",
-   "market": "JSE",
-   "price": 19136.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:APN",
-   "chg_1d_pct": 0.7688,
-   "r63_pct": 22.85,
-   "momentum_rank": 98,
-   "vol_ratio": 2.0574,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "breakout_52w",
-   "setup_name": "Near a 52-week high in an uptrend",
-   "side": "long",
-   "score": 94,
-   "reasons": [
-    "-3.0% from the 52-week high",
-    "Above the 50- and 200-day averages, 50 above 200",
-    "Volume this week 2.1x normal",
-    "3-month return +22.8% (stronger than 98% of the list)"
-   ],
-   "levels": {
-    "trigger": 19720.0,
-    "support": 18658.05,
-    "stop_idea": 18172.0
-   },
-   "history": {
-    "key": "breakout_52w",
-    "status": "research",
-    "trades": 604,
-    "win_rate": 0.467,
-    "avg_ret_pct": 0.72,
-    "holding_pct": 1.81,
-    "edge_pct": -1.09,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
-   },
-   "confirm": "A daily close above 19720.0 on strong volume",
-   "cancel": "A close back below the 20-day average (18658.05)"
-  },
-  {
-   "ticker": "VOD.JO",
-   "name": "Vodacom Group Limited",
-   "market": "JSE",
-   "price": 19341.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:VOD",
-   "chg_1d_pct": 1.2618,
-   "r63_pct": 25.18,
-   "momentum_rank": 99,
-   "vol_ratio": 1.6128,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "breakout_52w",
-   "setup_name": "Near a 52-week high in an uptrend",
-   "side": "long",
-   "score": 93,
-   "reasons": [
-    "-0.2% from the 52-week high",
-    "Above the 50- and 200-day averages, 50 above 200",
-    "Volume this week 1.6x normal",
-    "3-month return +25.2% (stronger than 99% of the list)"
-   ],
-   "levels": {
-    "trigger": 19378.0,
-    "support": 18447.44,
-    "stop_idea": 17877.0
-   },
-   "history": {
-    "key": "breakout_52w",
-    "status": "research",
-    "trades": 604,
-    "win_rate": 0.467,
-    "avg_ret_pct": 0.72,
-    "holding_pct": 1.81,
-    "edge_pct": -1.09,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
-   },
-   "confirm": "A daily close above 19378.0 on strong volume",
-   "cancel": "A close back below the 20-day average (18447.44)"
   },
   {
    "ticker": "DIS",
@@ -724,6 +636,94 @@
    "cancel": "A close back below the 20-day average (128.41)"
   },
   {
+   "ticker": "VOD.JO",
+   "name": "Vodacom Group Limited",
+   "market": "JSE",
+   "price": 19411.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:VOD",
+   "chg_1d_pct": 0.3619,
+   "r63_pct": 27.71,
+   "momentum_rank": 99,
+   "vol_ratio": 1.48,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "breakout_52w",
+   "setup_name": "Near a 52-week high in an uptrend",
+   "side": "long",
+   "score": 92,
+   "reasons": [
+    "-0.8% from the 52-week high",
+    "Above the 50- and 200-day averages, 50 above 200",
+    "Volume this week 1.5x normal",
+    "3-month return +27.7% (stronger than 99% of the list)"
+   ],
+   "levels": {
+    "trigger": 19559.0,
+    "support": 18515.21,
+    "stop_idea": 17877.0
+   },
+   "history": {
+    "key": "breakout_52w",
+    "status": "research",
+    "trades": 604,
+    "win_rate": 0.467,
+    "avg_ret_pct": 0.72,
+    "holding_pct": 1.81,
+    "edge_pct": -1.09,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
+   },
+   "confirm": "A daily close above 19559.0 on strong volume",
+   "cancel": "A close back below the 20-day average (18515.21)"
+  },
+  {
+   "ticker": "DSY.JO",
+   "name": "Discovery Limited",
+   "market": "JSE",
+   "price": 29910.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:DSY",
+   "chg_1d_pct": 0.0937,
+   "r63_pct": 12.88,
+   "momentum_rank": 89,
+   "vol_ratio": 2.1164,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "breakout_52w",
+   "setup_name": "Near a 52-week high in an uptrend",
+   "side": "long",
+   "score": 92,
+   "reasons": [
+    "-1.5% from the 52-week high",
+    "Above the 50- and 200-day averages, 50 above 200",
+    "Volume this week 2.1x normal",
+    "3-month return +12.9% (stronger than 89% of the list)"
+   ],
+   "levels": {
+    "trigger": 30354.0,
+    "support": 28572.55,
+    "stop_idea": 28289.0
+   },
+   "history": {
+    "key": "breakout_52w",
+    "status": "research",
+    "trades": 604,
+    "win_rate": 0.467,
+    "avg_ret_pct": 0.72,
+    "holding_pct": 1.81,
+    "edge_pct": -1.09,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
+   },
+   "confirm": "A daily close above 30354.0 on strong volume",
+   "cancel": "A close back below the 20-day average (28572.55)"
+  },
+  {
    "ticker": "V",
    "name": "Visa Inc.",
    "market": "US",
@@ -766,50 +766,6 @@
    },
    "confirm": "A daily close above 441.49 on strong volume",
    "cancel": "A close back below the 20-day average (427.41)"
-  },
-  {
-   "ticker": "DSY.JO",
-   "name": "Discovery Limited",
-   "market": "JSE",
-   "price": 29882.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:DSY",
-   "chg_1d_pct": 3.0059,
-   "r63_pct": 10.48,
-   "momentum_rank": 84,
-   "vol_ratio": 2.1415,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "breakout_52w",
-   "setup_name": "Near a 52-week high in an uptrend",
-   "side": "long",
-   "score": 90,
-   "reasons": [
-    "-1.6% from the 52-week high",
-    "Above the 50- and 200-day averages, 50 above 200",
-    "Volume this week 2.1x normal",
-    "3-month return +10.5% (stronger than 84% of the list)"
-   ],
-   "levels": {
-    "trigger": 30354.0,
-    "support": 28373.55,
-    "stop_idea": 28289.0
-   },
-   "history": {
-    "key": "breakout_52w",
-    "status": "research",
-    "trades": 604,
-    "win_rate": 0.467,
-    "avg_ret_pct": 0.72,
-    "holding_pct": 1.81,
-    "edge_pct": -1.09,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
-   },
-   "confirm": "A daily close above 30354.0 on strong volume",
-   "cancel": "A close back below the 20-day average (28373.55)"
   },
   {
    "ticker": "AMT",
@@ -865,8 +821,8 @@
    "tv": "GM",
    "chg_1d_pct": 7.4383,
    "r63_pct": 9.8049,
-   "momentum_rank": 82,
-   "vol_ratio": 2.6786,
+   "momentum_rank": 81,
+   "vol_ratio": 2.6842,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -878,7 +834,7 @@
     "-2.2% from the 52-week high",
     "Above the 50- and 200-day averages, 50 above 200",
     "Volume this week 2.7x normal",
-    "3-month return +9.8% (stronger than 82% of the list)"
+    "3-month return +9.8% (stronger than 81% of the list)"
    ],
    "levels": {
     "trigger": 93.49,
@@ -910,7 +866,7 @@
    "chg_1d_pct": -0.7,
    "r63_pct": 17.53,
    "momentum_rank": 93,
-   "vol_ratio": 1.2846,
+   "vol_ratio": 1.2877,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -944,61 +900,17 @@
    "cancel": "A close back below the 20-day average (173.61)"
   },
   {
-   "ticker": "SHP.JO",
-   "name": "Shoprite Holdings Ltd",
-   "market": "JSE",
-   "price": 35789.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:SHP",
-   "chg_1d_pct": 1.6415,
-   "r63_pct": 14.29,
-   "momentum_rank": 90,
-   "vol_ratio": 1.4359,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "breakout_52w",
-   "setup_name": "Near a 52-week high in an uptrend",
-   "side": "long",
-   "score": 89,
-   "reasons": [
-    "-0.0% from the 52-week high",
-    "Above the 50- and 200-day averages, 50 above 200",
-    "Volume this week 1.4x normal",
-    "3-month return +14.3% (stronger than 90% of the list)"
-   ],
-   "levels": {
-    "trigger": 35801.0,
-    "support": 34917.1,
-    "stop_idea": 34314.0
-   },
-   "history": {
-    "key": "breakout_52w",
-    "status": "research",
-    "trades": 604,
-    "win_rate": 0.467,
-    "avg_ret_pct": 0.72,
-    "holding_pct": 1.81,
-    "edge_pct": -1.09,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
-   },
-   "confirm": "A daily close above 35801.0 on strong volume",
-   "cancel": "A close back below the 20-day average (34917.1)"
-  },
-  {
    "ticker": "OUT.JO",
    "name": "OUTsurance Group Limited",
    "market": "JSE",
-   "price": 9554.0,
+   "price": 9561.0,
    "currency": "ZAc",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "tv": "JSE:OUT",
-   "chg_1d_pct": 3.0081,
-   "r63_pct": 11.71,
+   "chg_1d_pct": 0.0733,
+   "r63_pct": 11.78,
    "momentum_rank": 87,
-   "vol_ratio": 1.5184,
+   "vol_ratio": 1.5571,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -1007,14 +919,14 @@
    "side": "long",
    "score": 89,
    "reasons": [
-    "-1.1% from the 52-week high",
+    "-1.0% from the 52-week high",
     "Above the 50- and 200-day averages, 50 above 200",
-    "Volume this week 1.5x normal",
-    "3-month return +11.7% (stronger than 87% of the list)"
+    "Volume this week 1.6x normal",
+    "3-month return +11.8% (stronger than 87% of the list)"
    ],
    "levels": {
     "trigger": 9661.0,
-    "support": 9318.1,
+    "support": 9339.9,
     "stop_idea": 9087.0
    },
    "history": {
@@ -1029,20 +941,20 @@
     "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
    },
    "confirm": "A daily close above 9661.0 on strong volume",
-   "cancel": "A close back below the 20-day average (9318.1)"
+   "cancel": "A close back below the 20-day average (9339.9)"
   },
   {
-   "ticker": "BID.JO",
-   "name": "Bid Corporation Limited",
+   "ticker": "SHP.JO",
+   "name": "Shoprite Holdings Ltd",
    "market": "JSE",
-   "price": 49072.0,
+   "price": 35335.0,
    "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:BID",
-   "chg_1d_pct": 1.5605,
-   "r63_pct": 10.99,
+   "date": "2026-12-21",
+   "tv": "JSE:SHP",
+   "chg_1d_pct": -1.2685,
+   "r63_pct": 10.94,
    "momentum_rank": 86,
-   "vol_ratio": 1.2283,
+   "vol_ratio": 1.3597,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -1051,14 +963,58 @@
    "side": "long",
    "score": 87,
    "reasons": [
-    "-2.3% from the 52-week high",
+    "-1.6% from the 52-week high",
+    "Above the 50- and 200-day averages, 50 above 200",
+    "Volume this week 1.4x normal",
+    "3-month return +10.9% (stronger than 86% of the list)"
+   ],
+   "levels": {
+    "trigger": 35895.0,
+    "support": 34979.95,
+    "stop_idea": 34323.0
+   },
+   "history": {
+    "key": "breakout_52w",
+    "status": "research",
+    "trades": 604,
+    "win_rate": 0.467,
+    "avg_ret_pct": 0.72,
+    "holding_pct": 1.81,
+    "edge_pct": -1.09,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
+   },
+   "confirm": "A daily close above 35895.0 on strong volume",
+   "cancel": "A close back below the 20-day average (34979.95)"
+  },
+  {
+   "ticker": "BID.JO",
+   "name": "Bid Corporation Limited",
+   "market": "JSE",
+   "price": 49312.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:BID",
+   "chg_1d_pct": 0.4891,
+   "r63_pct": 10.95,
+   "momentum_rank": 86,
+   "vol_ratio": 1.2214,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "breakout_52w",
+   "setup_name": "Near a 52-week high in an uptrend",
+   "side": "long",
+   "score": 87,
+   "reasons": [
+    "-1.8% from the 52-week high",
     "Above the 50- and 200-day averages, 50 above 200",
     "Volume this week 1.2x normal",
-    "3-month return +11.0% (stronger than 86% of the list)"
+    "3-month return +10.9% (stronger than 86% of the list)"
    ],
    "levels": {
     "trigger": 50241.0,
-    "support": 48574.0,
+    "support": 48640.85,
     "stop_idea": 47874.0
    },
    "history": {
@@ -1073,7 +1029,51 @@
     "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
    },
    "confirm": "A daily close above 50241.0 on strong volume",
-   "cancel": "A close back below the 20-day average (48574.0)"
+   "cancel": "A close back below the 20-day average (48640.85)"
+  },
+  {
+   "ticker": "BVT.JO",
+   "name": "The Bidvest Group Limited",
+   "market": "JSE",
+   "price": 25279.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:BVT",
+   "chg_1d_pct": 0.9827,
+   "r63_pct": 8.2096,
+   "momentum_rank": 75,
+   "vol_ratio": 1.8965,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "breakout_52w",
+   "setup_name": "Near a 52-week high in an uptrend",
+   "side": "long",
+   "score": 87,
+   "reasons": [
+    "-2.7% from the 52-week high",
+    "Above the 50- and 200-day averages, 50 above 200",
+    "Volume this week 1.9x normal",
+    "3-month return +8.2% (stronger than 75% of the list)"
+   ],
+   "levels": {
+    "trigger": 25988.92,
+    "support": 24722.75,
+    "stop_idea": 24251.0
+   },
+   "history": {
+    "key": "breakout_52w",
+    "status": "research",
+    "trades": 604,
+    "win_rate": 0.467,
+    "avg_ret_pct": 0.72,
+    "holding_pct": 1.81,
+    "edge_pct": -1.09,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 47% of 604 cases, avg +0.72% a trade after costs, vs +1.81% for just holding."
+   },
+   "confirm": "A daily close above 25988.92 on strong volume",
+   "cancel": "A close back below the 20-day average (24722.75)"
   },
   {
    "ticker": "VZ",
@@ -1085,7 +1085,7 @@
    "tv": "VZ",
    "chg_1d_pct": 0.1397,
    "r63_pct": 9.7059,
-   "momentum_rank": 81,
+   "momentum_rank": 80,
    "vol_ratio": 1.2906,
    "sector": null,
    "favoured": false,
@@ -1098,7 +1098,7 @@
     "-1.4% from the 52-week high",
     "Above the 50- and 200-day averages, 50 above 200",
     "Volume this week 1.3x normal",
-    "3-month return +9.7% (stronger than 81% of the list)"
+    "3-month return +9.7% (stronger than 80% of the list)"
    ],
    "levels": {
     "trigger": 50.88,
@@ -1118,50 +1118,6 @@
    },
    "confirm": "A daily close above 50.88 on strong volume",
    "cancel": "A close back below the 20-day average (48.06)"
-  },
-  {
-   "ticker": "MTN.JO",
-   "name": "MTN Group Limited",
-   "market": "JSE",
-   "price": 22246.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:MTN",
-   "chg_1d_pct": 3.3016,
-   "r63_pct": 12.31,
-   "momentum_rank": 88,
-   "vol_ratio": 2.0151,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "pullback_uptrend",
-   "setup_name": "Pullback to the 50-day in an uptrend",
-   "side": "long",
-   "score": 82,
-   "reasons": [
-    "Long-term uptrend (50-day above 200-day)",
-    "Pulled back to the 50-day average (21538.66)",
-    "RSI 46 - momentum has cooled"
-   ],
-   "levels": {
-    "buy_zone": 21538.66,
-    "support": 20857.69,
-    "target": 24390.0,
-    "stop_idea": 20397.5
-   },
-   "history": {
-    "key": "pullback_uptrend",
-    "status": "research",
-    "trades": 572,
-    "win_rate": 0.428,
-    "avg_ret_pct": 0.35,
-    "holding_pct": 1.66,
-    "edge_pct": -1.31,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
-   },
-   "confirm": "A bullish reversal candle at the 50-day average",
-   "cancel": "A close below 20500.0"
   },
   {
    "ticker": "COST",
@@ -1206,50 +1162,6 @@
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 959.85"
-  },
-  {
-   "ticker": "BTI.JO",
-   "name": "British American Tobacco p.l.c.",
-   "market": "JSE",
-   "price": 101613.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:BTI",
-   "chg_1d_pct": 0.7786,
-   "r63_pct": 12.1,
-   "momentum_rank": 88,
-   "vol_ratio": 1.3193,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "pullback_uptrend",
-   "setup_name": "Pullback to the 50-day in an uptrend",
-   "side": "long",
-   "score": 78,
-   "reasons": [
-    "Long-term uptrend (50-day above 200-day)",
-    "Pulled back to the 50-day average (100677.24)",
-    "RSI 47 - momentum has cooled"
-   ],
-   "levels": {
-    "buy_zone": 100677.24,
-    "support": 97734.09,
-    "target": 107725.0,
-    "stop_idea": 97245.42
-   },
-   "history": {
-    "key": "pullback_uptrend",
-    "status": "research",
-    "trades": 572,
-    "win_rate": 0.428,
-    "avg_ret_pct": 0.35,
-    "holding_pct": 1.66,
-    "edge_pct": -1.31,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
-   },
-   "confirm": "A bullish reversal candle at the 50-day average",
-   "cancel": "A close below 97734.09"
   },
   {
    "ticker": "MO",
@@ -1305,7 +1217,7 @@
    "tv": "WMT",
    "chg_1d_pct": -0.0985,
    "r63_pct": 10.7,
-   "momentum_rank": 85,
+   "momentum_rank": 84,
    "vol_ratio": 1.295,
    "sector": null,
    "favoured": false,
@@ -1340,6 +1252,50 @@
    "cancel": "A close below 118.28"
   },
   {
+   "ticker": "BTI.JO",
+   "name": "British American Tobacco p.l.c.",
+   "market": "JSE",
+   "price": 100013.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:BTI",
+   "chg_1d_pct": -1.5746,
+   "r63_pct": 10.16,
+   "momentum_rank": 83,
+   "vol_ratio": 1.4238,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "pullback_uptrend",
+   "setup_name": "Pullback to the 50-day in an uptrend",
+   "side": "long",
+   "score": 77,
+   "reasons": [
+    "Long-term uptrend (50-day above 200-day)",
+    "Pulled back to the 50-day average (100843.3)",
+    "RSI 42 - momentum has cooled"
+   ],
+   "levels": {
+    "buy_zone": 100843.3,
+    "support": 97733.11,
+    "target": 107725.0,
+    "stop_idea": 97244.45
+   },
+   "history": {
+    "key": "pullback_uptrend",
+    "status": "research",
+    "trades": 572,
+    "win_rate": 0.428,
+    "avg_ret_pct": 0.35,
+    "holding_pct": 1.66,
+    "edge_pct": -1.31,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
+   },
+   "confirm": "A bullish reversal candle at the 50-day average",
+   "cancel": "A close below 97733.11"
+  },
+  {
    "ticker": "PLTR",
    "name": "Palantir Technologies Inc.",
    "market": "US",
@@ -1350,7 +1306,7 @@
    "chg_1d_pct": 1.361,
    "r63_pct": 11.92,
    "momentum_rank": 87,
-   "vol_ratio": 1.0048,
+   "vol_ratio": 1.0071,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -1393,7 +1349,7 @@
    "tv": "CL",
    "chg_1d_pct": -0.7038,
    "r63_pct": 9.2126,
-   "momentum_rank": 78,
+   "momentum_rank": 77,
    "vol_ratio": 1.2955,
    "sector": null,
    "favoured": false,
@@ -1437,7 +1393,7 @@
    "tv": "SBUX",
    "chg_1d_pct": -1.373,
    "r63_pct": 9.4009,
-   "momentum_rank": 79,
+   "momentum_rank": 78,
    "vol_ratio": 1.2241,
    "sector": null,
    "favoured": false,
@@ -1470,50 +1426,6 @@
    },
    "confirm": "A bullish reversal candle at the 50-day average",
    "cancel": "A close below 100.11"
-  },
-  {
-   "ticker": "REM.JO",
-   "name": "Remgro Limited",
-   "market": "JSE",
-   "price": 20657.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:REM",
-   "chg_1d_pct": 2.7098,
-   "r63_pct": 5.5386,
-   "momentum_rank": 68,
-   "vol_ratio": 1.8821,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "pullback_uptrend",
-   "setup_name": "Pullback to the 50-day in an uptrend",
-   "side": "long",
-   "score": 75,
-   "reasons": [
-    "Long-term uptrend (50-day above 200-day)",
-    "Pulled back to the 50-day average (20781.24)",
-    "RSI 49 - momentum has cooled"
-   ],
-   "levels": {
-    "buy_zone": 20781.24,
-    "support": 19590.24,
-    "target": 21651.0,
-    "stop_idea": 19492.29
-   },
-   "history": {
-    "key": "pullback_uptrend",
-    "status": "research",
-    "trades": 572,
-    "win_rate": 0.428,
-    "avg_ret_pct": 0.35,
-    "holding_pct": 1.66,
-    "edge_pct": -1.31,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
-   },
-   "confirm": "A bullish reversal candle at the 50-day average",
-   "cancel": "A close below 19590.24"
   },
   {
    "ticker": "ABBV",
@@ -1701,7 +1613,7 @@
    "tv": "TMO",
    "chg_1d_pct": 1.2886,
    "r63_pct": 9.6511,
-   "momentum_rank": 80,
+   "momentum_rank": 79,
    "vol_ratio": 1.0583,
    "sector": null,
    "favoured": false,
@@ -1714,7 +1626,7 @@
     "-0.8% from the 52-week high",
     "Above the 50- and 200-day averages, 50 above 200",
     "Volume this week 1.1x normal",
-    "3-month return +9.7% (stronger than 80% of the list)"
+    "3-month return +9.7% (stronger than 79% of the list)"
    ],
    "levels": {
     "trigger": 727.05,
@@ -1734,50 +1646,6 @@
    },
    "confirm": "A daily close above 727.05 on strong volume",
    "cancel": "A close back below the 20-day average (692.87)"
-  },
-  {
-   "ticker": "BLK",
-   "name": "BlackRock, Inc.",
-   "market": "US",
-   "price": 1117.8,
-   "currency": "USD",
-   "date": "2026-12-21",
-   "tv": "BLK",
-   "chg_1d_pct": 1.0386,
-   "r63_pct": 5.3266,
-   "momentum_rank": 66,
-   "vol_ratio": 1.5689,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "pullback_uptrend",
-   "setup_name": "Pullback to the 50-day in an uptrend",
-   "side": "long",
-   "score": 73,
-   "reasons": [
-    "Long-term uptrend (50-day above 200-day)",
-    "Pulled back to the 50-day average (1139.2)",
-    "RSI 49 - momentum has cooled"
-   ],
-   "levels": {
-    "buy_zone": 1139.2,
-    "support": 1064.55,
-    "target": 1235.84,
-    "stop_idea": 1049.17
-   },
-   "history": {
-    "key": "pullback_uptrend",
-    "status": "research",
-    "trades": 572,
-    "win_rate": 0.428,
-    "avg_ret_pct": 0.35,
-    "holding_pct": 1.66,
-    "edge_pct": -1.31,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
-   },
-   "confirm": "A bullish reversal candle at the 50-day average",
-   "cancel": "A close below 1054.44"
   },
   {
    "ticker": "DHR",
@@ -1868,6 +1736,50 @@
    "cancel": "A close below 207.79"
   },
   {
+   "ticker": "BLK",
+   "name": "BlackRock, Inc.",
+   "market": "US",
+   "price": 1117.8,
+   "currency": "USD",
+   "date": "2026-12-21",
+   "tv": "BLK",
+   "chg_1d_pct": 1.0386,
+   "r63_pct": 5.3266,
+   "momentum_rank": 65,
+   "vol_ratio": 1.5689,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "pullback_uptrend",
+   "setup_name": "Pullback to the 50-day in an uptrend",
+   "side": "long",
+   "score": 72,
+   "reasons": [
+    "Long-term uptrend (50-day above 200-day)",
+    "Pulled back to the 50-day average (1139.2)",
+    "RSI 49 - momentum has cooled"
+   ],
+   "levels": {
+    "buy_zone": 1139.2,
+    "support": 1064.55,
+    "target": 1235.84,
+    "stop_idea": 1049.17
+   },
+   "history": {
+    "key": "pullback_uptrend",
+    "status": "research",
+    "trades": 572,
+    "win_rate": 0.428,
+    "avg_ret_pct": 0.35,
+    "holding_pct": 1.66,
+    "edge_pct": -1.31,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
+   },
+   "confirm": "A bullish reversal candle at the 50-day average",
+   "cancel": "A close below 1054.44"
+  },
+  {
    "ticker": "XLP",
    "name": "State Street Consumer Staples Select Sector SPDR ETF",
    "market": "ETF",
@@ -1877,8 +1789,8 @@
    "tv": "XLP",
    "chg_1d_pct": -1.1207,
    "r63_pct": 6.5406,
-   "momentum_rank": 70,
-   "vol_ratio": 0.9582,
+   "momentum_rank": 69,
+   "vol_ratio": 0.9584,
    "sector": "Consumer Staples",
    "favoured": false,
    "list": "swing",
@@ -1921,8 +1833,8 @@
    "tv": "KO",
    "chg_1d_pct": -0.6425,
    "r63_pct": 5.2877,
-   "momentum_rank": 66,
-   "vol_ratio": 1.1159,
+   "momentum_rank": 65,
+   "vol_ratio": 1.1337,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -1965,7 +1877,7 @@
    "tv": "XLV",
    "chg_1d_pct": 0.4139,
    "r63_pct": 5.231,
-   "momentum_rank": 65,
+   "momentum_rank": 64,
    "vol_ratio": 1.0952,
    "sector": "Health Care",
    "favoured": true,
@@ -2000,50 +1912,6 @@
    "cancel": "A close below 161.99"
   },
   {
-   "ticker": "NRP.JO",
-   "name": "NEPI Rockcastle N.V.",
-   "market": "JSE",
-   "price": 14533.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:NRP",
-   "chg_1d_pct": 0.5535,
-   "r63_pct": 0.2552,
-   "momentum_rank": 51,
-   "vol_ratio": 1.8666,
-   "sector": null,
-   "favoured": false,
-   "list": "swing",
-   "setup": "pullback_uptrend",
-   "setup_name": "Pullback to the 50-day in an uptrend",
-   "side": "long",
-   "score": 70,
-   "reasons": [
-    "Long-term uptrend (50-day above 200-day)",
-    "Pulled back to the 50-day average (14492.32)",
-    "RSI 45 - momentum has cooled"
-   ],
-   "levels": {
-    "buy_zone": 14492.32,
-    "support": 14413.64,
-    "target": 15298.0,
-    "stop_idea": 14200.64
-   },
-   "history": {
-    "key": "pullback_uptrend",
-    "status": "research",
-    "trades": 572,
-    "win_rate": 0.428,
-    "avg_ret_pct": 0.35,
-    "holding_pct": 1.66,
-    "edge_pct": -1.31,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
-   },
-   "confirm": "A bullish reversal candle at the 50-day average",
-   "cancel": "A close below 14272.0"
-  },
-  {
    "ticker": "AAPL",
    "name": "Apple Inc.",
    "market": "US",
@@ -2053,15 +1921,15 @@
    "tv": "AAPL",
    "chg_1d_pct": 1.2583,
    "r63_pct": 0.7417,
-   "momentum_rank": 52,
-   "vol_ratio": 1.4588,
+   "momentum_rank": 50,
+   "vol_ratio": 1.4602,
    "sector": null,
    "favoured": false,
    "list": "swing",
    "setup": "pullback_uptrend",
    "setup_name": "Pullback to the 50-day in an uptrend",
    "side": "long",
-   "score": 68,
+   "score": 67,
    "reasons": [
     "Long-term uptrend (50-day above 200-day)",
     "Pulled back to the 50-day average (345.48)",
@@ -2097,7 +1965,7 @@
    "tv": "XLF",
    "chg_1d_pct": 0.4626,
    "r63_pct": 0.6642,
-   "momentum_rank": 51,
+   "momentum_rank": 49,
    "vol_ratio": 1.3664,
    "sector": "Financials",
    "favoured": false,
@@ -2132,6 +2000,50 @@
    "cancel": "A close below 52.29"
   },
   {
+   "ticker": "CPI.JO",
+   "name": "Capitec Limited",
+   "market": "JSE",
+   "price": 452870.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:CPI",
+   "chg_1d_pct": 0.7946,
+   "r63_pct": 1.5608,
+   "momentum_rank": 53,
+   "vol_ratio": 1.2343,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "pullback_uptrend",
+   "setup_name": "Pullback to the 50-day in an uptrend",
+   "side": "long",
+   "score": 67,
+   "reasons": [
+    "Long-term uptrend (50-day above 200-day)",
+    "Pulled back to the 50-day average (457946.98)",
+    "RSI 48 - momentum has cooled"
+   ],
+   "levels": {
+    "buy_zone": 457946.98,
+    "support": 451103.4,
+    "target": 502394.0,
+    "stop_idea": 436978.13
+   },
+   "history": {
+    "key": "pullback_uptrend",
+    "status": "research",
+    "trades": 572,
+    "win_rate": 0.428,
+    "avg_ret_pct": 0.35,
+    "holding_pct": 1.66,
+    "edge_pct": -1.31,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 43% of 572 cases, avg +0.35% a trade after costs, vs +1.66% for just holding."
+   },
+   "confirm": "A bullish reversal candle at the 50-day average",
+   "cancel": "A close below 439174.0"
+  },
+  {
    "ticker": "TGT",
    "name": "Target Corporation",
    "market": "US",
@@ -2141,7 +2053,7 @@
    "tv": "TGT",
    "chg_1d_pct": -4.5795,
    "r63_pct": 0.8118,
-   "momentum_rank": 53,
+   "momentum_rank": 50,
    "vol_ratio": 1.0796,
    "sector": null,
    "favoured": false,
@@ -2149,7 +2061,7 @@
    "setup": "pullback_uptrend",
    "setup_name": "Pullback to the 50-day in an uptrend",
    "side": "long",
-   "score": 66,
+   "score": 65,
    "reasons": [
     "Long-term uptrend (50-day above 200-day)",
     "Pulled back to the 50-day average (161.63)",
@@ -2176,6 +2088,49 @@
    "cancel": "A close below 141.76"
   },
   {
+   "ticker": "MTN.JO",
+   "name": "MTN Group Limited",
+   "market": "JSE",
+   "price": 22533.0,
+   "currency": "ZAc",
+   "date": "2026-12-21",
+   "tv": "JSE:MTN",
+   "chg_1d_pct": 1.2901,
+   "r63_pct": 15.05,
+   "momentum_rank": 91,
+   "vol_ratio": 1.9821,
+   "sector": null,
+   "favoured": false,
+   "list": "swing",
+   "setup": "gap_drift_down",
+   "setup_name": "Big gap down that held",
+   "side": "avoid",
+   "score": 62,
+   "reasons": [
+    "Gapped -6.0% on 2026-12-17 on 5.4x normal volume",
+    "The gap has not been filled since",
+    "Often news-driven (results) - check the headline before you trade it"
+   ],
+   "levels": {
+    "gap_day_high": 21535.0,
+    "gap_fill": 22707.0,
+    "recent_high": 24390.0
+   },
+   "history": {
+    "key": "gap_drift_down",
+    "status": "research",
+    "trades": 135,
+    "win_rate": 0.267,
+    "avg_ret_pct": -1.17,
+    "holding_pct": -1.07,
+    "edge_pct": -0.1,
+    "period": "2023-01-01 to 2026-12-19",
+    "text": "Since 2023 this setup won 27% of 135 cases, avg -1.17% a trade after costs, vs -1.07% for just holding."
+   },
+   "confirm": "Bounces fail below the gap",
+   "cancel": "Price fills the gap (22707.0)"
+  },
+  {
    "ticker": "ORCL",
    "name": "Oracle Corporation",
    "market": "US",
@@ -2185,15 +2140,15 @@
    "tv": "ORCL",
    "chg_1d_pct": 0.4317,
    "r63_pct": -18.6143,
-   "momentum_rank": 9,
-   "vol_ratio": 1.4189,
+   "momentum_rank": 8,
+   "vol_ratio": 1.4194,
    "sector": null,
    "favoured": false,
    "list": "swing",
    "setup": "gap_drift_up",
    "setup_name": "Big gap up that held",
    "side": "long",
-   "score": 20,
+   "score": 19,
    "reasons": [
     "Gapped +4.5% on 2026-12-15 on 2.8x normal volume",
     "The gap has not been filled since",
@@ -2228,15 +2183,15 @@
    "tv": "BMY",
    "chg_1d_pct": 1.4005,
    "r63_pct": -9.5142,
-   "momentum_rank": 27,
-   "vol_ratio": 1.5583,
+   "momentum_rank": 25,
+   "vol_ratio": 1.5698,
    "sector": null,
    "favoured": false,
    "list": "swing",
    "setup": "gap_drift_down",
    "setup_name": "Big gap down that held",
    "side": "avoid",
-   "score": 11,
+   "score": 10,
    "reasons": [
     "Gapped -7.4% on 2026-12-14 on 4.0x normal volume",
     "The gap has not been filled since",
@@ -2265,14 +2220,14 @@
    "ticker": "SSW.JO",
    "name": "Sibanye Stillwater Limited",
    "market": "JSE",
-   "price": 3412.0,
+   "price": 3419.0,
    "currency": "ZAc",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "tv": "JSE:SSW",
-   "chg_1d_pct": -1.7281,
-   "r63_pct": -27.9713,
+   "chg_1d_pct": 0.2052,
+   "r63_pct": -26.394,
    "momentum_rank": 5,
-   "vol_ratio": 2.0697,
+   "vol_ratio": 1.6649,
    "sector": null,
    "favoured": false,
    "list": "swing",
@@ -2305,50 +2260,7 @@
    "cancel": "Price fills the gap (3661.0)"
   }
  ],
- "avoid": [
-  {
-   "ticker": "FSR.JO",
-   "name": "FirstRand Limited",
-   "market": "JSE",
-   "price": 8638.0,
-   "currency": "ZAc",
-   "date": "2026-12-18",
-   "tv": "JSE:FSR",
-   "chg_1d_pct": 1.6594,
-   "r63_pct": -8.3804,
-   "momentum_rank": 29,
-   "vol_ratio": 1.6321,
-   "sector": null,
-   "favoured": false,
-   "list": "avoid",
-   "setup": "breakdown_52w",
-   "setup_name": "Breaking down to 52-week lows",
-   "side": "avoid",
-   "score": 0,
-   "reasons": [
-    "+2.9% from the 52-week low",
-    "Below the 50- and 200-day averages"
-   ],
-   "levels": {
-    "52w_low": 8393.43,
-    "resistance": 9013.46,
-    "recent_high": 8982.0
-   },
-   "history": {
-    "key": "breakdown_52w",
-    "status": "research",
-    "trades": 78,
-    "win_rate": 0.346,
-    "avg_ret_pct": -3.62,
-    "holding_pct": -1.31,
-    "edge_pct": -2.31,
-    "period": "2023-01-01 to 2026-12-19",
-    "text": "Since 2023 this setup won 35% of 78 cases, avg -3.62% a trade after costs, vs -1.31% for just holding."
-   },
-   "confirm": "Lower lows continue",
-   "cancel": "A close back above the 50-day (9013.46)"
-  }
- ],
+ "avoid": [],
  "sectors": [
   {
    "ticker": "XLV",
