@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-23T23:33:31Z",
+ "fetched": "2026-12-24T07:56:15Z",
  "events": [
   {
    "t": 1797951600,
@@ -43,7 +43,7 @@
    "previous": "1.9%"
   },
   {
-   "t": 1798074300,
+   "t": 1798083840,
    "cur": "JPY",
    "title": "BOJ Gov Ueda Speaks",
    "impact": "high",
