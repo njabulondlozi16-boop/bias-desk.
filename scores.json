@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "04:35 SAST",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-25",
+  "generated_at": "04:33 SAST",
+  "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
       "score": -6,
       "label": "Strong Bearish",
-      "reason": "Strong US data contrasts with euro zone pressures."
+      "reason": "Diverging economic strength and hawkish Fed outlook keep heavy downward pressure on euro."
     },
     "GBPUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Sterling lags as aggressive Fed expectations boost dollar."
-    },
-    "AUDUSD": {
       "score": -4,
       "label": "Moderately Bearish",
-      "reason": "Aussie weighed down by persistent dollar strength."
+      "reason": "Dollar tightening expectations outpace BoE pricing despite relatively hawkish UK policy backdrop."
+    },
+    "AUDUSD": {
+      "score": -2,
+      "label": "Neutral",
+      "reason": "Firm RBA stance and trade optimism partly offset broad dollar strength."
     },
     "NZDUSD": {
-      "score": -5,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "New Zealand dollar limited by domestic growth and strong USD."
+      "reason": "Fragile New Zealand domestic recovery leaves currency vulnerable to strong Fed rate-hike bets."
     },
     "USDCHF": {
       "score": 6,
       "label": "Strong Bullish",
-      "reason": "Wide interest rate differential pushes dollar higher against franc."
+      "reason": "Massive rate differential favoring the US dollar drives sustained carry-trade demand."
     },
     "XAUUSD": {
-      "score": -5,
+      "score": -3,
       "label": "Moderately Bearish",
-      "reason": "Gold drops as persistent Fed rate hike bets weigh."
+      "reason": "Sticky core PCE and 85% January Fed hike odds limit gold upside."
     },
     "US30": {
       "score": 5,
       "label": "Moderately Bullish",
-      "reason": "Christmas rally and strong corporate earnings lift Dow."
+      "reason": "US-China trade truce extension, falling fuel prices, and Santa Claus rally boost sentiment."
     },
     "US100": {
       "score": 4,
       "label": "Moderately Bullish",
-      "reason": "Tech stocks rebound despite rate hike pressures."
+      "reason": "Trade truce lifts tech, though semiconductor export worries and Fed hikes temper gains."
     },
     "GER30": {
-      "score": 6,
-      "label": "Strong Bullish",
-      "reason": "DAX surges on strong Christmas holiday rally and cyclical buying."
+      "score": 5,
+      "label": "Moderately Bullish",
+      "reason": "Cyclical rally in banking and auto shares alongside lower oil prices drives gains."
     },
     "BTCUSD": {
-      "score": 2,
-      "label": "Neutral",
-      "reason": "Bitcoin recovers above 48k following security clarifications."
+      "score": 4,
+      "label": "Moderately Bullish",
+      "reason": "Rebounds past $49,000 as AI cryptography panic fades and trade tensions ease."
     }
   },
   "currencies": {
     "USD": {
-      "score": 7,
-      "reason": "Sticky PCE and strong labor data drive Fed hike bets."
+      "score": 6,
+      "reason": "Strong Fed rate hike bets (85% January probability) and US-China trade truce extension support."
     },
     "EUR": {
-      "score": -5,
-      "reason": "Weighed down by broad dollar strength and regional risks."
+      "score": -4,
+      "reason": "Persistent weakness against dollar, delayed inflation return target, and European economic headwinds."
     },
     "GBP": {
-      "score": -4,
-      "reason": "Softer pound pressured by US rate divergence and BoE pause."
+      "score": -2,
+      "reason": "Hawkish BoE pricing offers modest support, but overshadowed by dominant dollar strength."
     },
     "AUD": {
-      "score": 2,
-      "reason": "Steady near support despite broader US dollar strength."
+      "score": 3,
+      "reason": "Supported by restrictive RBA minutes, six-day winning streak, and US-China trade truce."
     },
     "NZD": {
       "score": 1,
-      "reason": "Recovering slightly on improved risk sentiment, limited by weak GDP."
+      "reason": "Trade truce and risk mood help rebound, but weaker domestic GDP caps gains."
     },
     "CHF": {
-      "score": -6,
-      "reason": "Weakened past 0.86 as wide yield gap drives carry trades."
+      "score": -5,
+      "reason": "Wide US-Swiss yield gap and zero SNB rates keep franc an active funding currency."
     }
   },
   "sources": {
@@ -103,12 +103,12 @@
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 6,
+      "headlines": 3,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 5,
+      "headlines": 2,
       "problems": []
     },
     "GOLD": {
