@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2026-12-28T08:53:32Z",
+ "fetched": "2026-12-28T13:44:01Z",
  "events": [
   {
    "t": 1798401600,
@@ -31,6 +31,14 @@
    "cur": "CAD",
    "title": "Bank Holiday",
    "impact": "holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1798468200,
+   "cur": "USD",
+   "title": "President Trump Speaks",
+   "impact": "medium",
    "forecast": "",
    "previous": ""
   },
