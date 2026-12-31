@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "04:40 SAST",
+  "date": "2026-12-31",
+  "generated_at": "04:39 SAST",
   "model": "gemini-3.8-flash",
   "scores": {
     "EURUSD": {
       "score": -7,
       "label": "Strong Bearish",
-      "reason": "Widening monetary divergence with Fed hawkishness heavily contrasting an impending ECB pause."
+      "reason": "Sharp policy divergence favors USD as Fed signals further hikes while ECB cycle pauses."
     },
     "GBPUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Strong dollar pressure and looming BoE pause curb sterling despite higher gilt yields."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Strong dollar momentum and fading BoE rate expectations keep heavy downward pressure on sterling."
     },
     "AUDUSD": {
-      "score": -5,
-      "label": "Moderately Bearish",
-      "reason": "Subdued by broad US dollar strength and lingering trade concerns despite restrictive RBA."
+      "score": -6,
+      "label": "Strong Bearish",
+      "reason": "Australian rate cycle peaks as Fed tightening outlook strengthens, driving pair below 0.6500."
     },
     "NZDUSD": {
       "score": -6,
       "label": "Strong Bearish",
-      "reason": "Kiwi hovering near multi-year lows driven by sluggish economy and aggressive Fed expectations."
+      "reason": "Kiwi remains depressed near historic lows under severe US yield and monetary divergence."
     },
     "USDCHF": {
       "score": 7,
       "label": "Strong Bullish",
-      "reason": "Massive US-Swiss yield gap and franc carry selling continue pushing the pair higher."
+      "reason": "Massive rate differential and carry-trade flows strongly favor the dollar over negative-yielding franc."
     },
     "XAUUSD": {
-      "score": -6,
+      "score": -7,
       "label": "Strong Bearish",
-      "reason": "Surging US Treasury yields above 5% and persistent Fed hike bets pressure gold."
+      "reason": "Hawkish Fed minutes, rising Treasury yields, and strong dollar severely undermine non-yielding gold."
     },
     "US30": {
-      "score": -3,
+      "score": -5,
       "label": "Moderately Bearish",
-      "reason": "Elevated yields and cautious sentiment ahead of Fed minutes dampen equity appetite."
+      "reason": "Persistent Fed rate hike expectations and surging bond yields drive three-day equity sell-off."
     },
     "US100": {
-      "score": -6,
+      "score": -7,
       "label": "Strong Bearish",
-      "reason": "Yields topping 5.06% and heightened regulatory scrutiny on AI models hit tech stocks."
+      "reason": "Higher rate expectations and export curbs heavily punish debt-heavy tech hyperscalers and chipmakers."
     },
     "GER30": {
-      "score": 3,
+      "score": 5,
       "label": "Moderately Bullish",
-      "reason": "DAX extends winning streak to seven sessions supported by strong defence and banking shares."
+      "reason": "Extends winning streak to eight sessions as low tech exposure attracts rotation into industrials."
     },
     "BTCUSD": {
-      "score": -4,
+      "score": -5,
       "label": "Moderately Bearish",
-      "reason": "Heavy ETF outflows, quantum encryption concerns, and high rates limit upside momentum."
+      "reason": "Heavy ETF outflows, quantum computing cryptographic fears, and rising real yields weigh on crypto."
     }
   },
   "currencies": {
     "USD": {
-      "score": 7,
-      "reason": "Hawkish Fed rate hike outlook and rising Treasury yields above 5% keep dollar strong."
+      "score": 8,
+      "reason": "Hawkish FOMC minutes signal multiple 2027 rate hikes, lifting Treasury yields and the DXY."
     },
     "EUR": {
-      "score": -4,
-      "reason": "ECB approaching end of tightening cycle while French political instability and energy woes weigh."
+      "score": -5,
+      "reason": "ECB tightening cycle peaks amid French political instability and surging energy import costs."
     },
     "GBP": {
-      "score": -2,
-      "reason": "BoE held rates and terminal rate nears, though Gilt yields offer slight support."
+      "score": -3,
+      "reason": "BoE pauses tightening while market anticipates final hike soon, lagging behind hawkish Fed."
     },
     "AUD": {
-      "score": -1,
-      "reason": "RBA holds restrictive stance at 4.85%, but rate cuts priced for mid-2027."
+      "score": -4,
+      "reason": "RBA tightening has peaked with rate cuts priced for 2027 amid slowing domestic demand."
     },
     "NZD": {
       "score": -4,
-      "reason": "RBNZ hikes fail to lift sentiment amid weak domestic growth and heavy dollar pressure."
+      "reason": "Sluggish economy and widening interest rate differentials keep kiwi pinned near multi-year lows."
     },
     "CHF": {
-      "score": -5,
-      "reason": "SNB held at 0% creating wide rate differentials, accelerating carry trade funding outflows."
+      "score": -6,
+      "reason": "SNB remains at zero percent rates, entrenching franc as primary global carry-trade funding currency."
     }
   },
   "sources": {
@@ -103,16 +103,16 @@
     },
     "NZD": {
       "paragraphs": 3,
-      "headlines": 5,
+      "headlines": 2,
       "problems": []
     },
     "CHF": {
       "paragraphs": 3,
-      "headlines": 4,
+      "headlines": 5,
       "problems": []
     },
     "GOLD": {
-      "paragraphs": 2,
+      "paragraphs": 3,
       "headlines": 6,
       "problems": []
     },
