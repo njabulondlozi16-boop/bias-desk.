@@ -1,4 +1,4 @@
-# Investor desk - data quality (2026-12-31 04:51 SAST)
+# Investor desk - data quality (2026-12-31 10:39 SAST)
 
 Instruments: **176 ok**, 5 with warnings, **1 failed** (of 182). Economy series: 7 ok, 0 failed.
 
