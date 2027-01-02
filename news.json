@@ -1,6 +1,6 @@
 {
  "source": "Forex Factory economic calendar",
- "fetched": "2027-01-02T00:16:09Z",
+ "fetched": "2027-01-02T08:34:50Z",
  "events": [
   {
    "t": 1798401600,
@@ -151,6 +151,14 @@
    "cur": "USD",
    "title": "Bank Holiday",
    "impact": "holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1798898400,
+   "cur": "USD",
+   "title": "President Trump Speaks",
+   "impact": "medium",
    "forecast": "",
    "previous": ""
   }
