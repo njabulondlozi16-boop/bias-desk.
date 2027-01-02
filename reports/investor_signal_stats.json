@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26 15:24 SAST",
- "train_period": "2017-09-04 to 2022-12-31",
- "test_period": "2023-01-01 to 2026-12-26",
+ "generated_at": "2027-01-02 15:53 SAST",
+ "train_period": "2017-09-11 to 2022-12-31",
+ "test_period": "2023-01-01 to 2027-01-02",
  "costs_per_side": {
   "US": 0.002,
   "ETF": 0.0013,
@@ -28,8 +28,8 @@
    "markets": [
     "ETF"
    ],
-   "baseline_avg_ret_pct": 1.16,
-   "edge_vs_holding_pct": -0.72,
+   "baseline_avg_ret_pct": 1.15,
+   "edge_vs_holding_pct": -0.71,
    "train": {
     "trades": 154,
     "win_rate": 0.468,
@@ -48,19 +48,19 @@
     "avg_ret_pct": 0.44,
     "profit_factor": 1.39,
     "max_dd_pct_at_1pct_risk": -15.1,
-    "cagr_pct_at_1pct_risk": 5.7,
+    "cagr_pct_at_1pct_risk": 5.6,
     "sharpe": 0.74,
     "avg_days": 28.3
    },
    "walk_forward": {
-    "trades": 1866,
-    "win_rate": 0.482,
-    "avg_R": 0.08,
+    "trades": 1870,
+    "win_rate": 0.483,
+    "avg_R": 0.081,
     "avg_ret_pct": 0.83,
     "profit_factor": 1.17,
-    "max_dd_pct_at_1pct_risk": -56.1,
-    "cagr_pct_at_1pct_risk": 18.1,
-    "sharpe": 0.93,
+    "max_dd_pct_at_1pct_risk": -55.9,
+    "cagr_pct_at_1pct_risk": 18.5,
+    "sharpe": 0.95,
     "avg_days": 27.0
    },
    "test_by_market": {
@@ -71,7 +71,7 @@
      "avg_ret_pct": 0.44,
      "profit_factor": 1.39,
      "max_dd_pct_at_1pct_risk": -15.1,
-     "cagr_pct_at_1pct_risk": 5.7,
+     "cagr_pct_at_1pct_risk": 5.6,
      "sharpe": 0.74,
      "avg_days": 28.3
     }
@@ -181,9 +181,9 @@
      "date": "2026-03-09",
      "exit": "2026-03-11",
      "entry": 85.3694,
-     "stop": 84.6196,
+     "stop": 84.6195,
      "ret": -0.0144,
-     "R": -1.6422,
+     "R": -1.6421,
      "why": "stop",
      "days": null,
      "ticker": "TLT",
@@ -204,7 +204,7 @@
     {
      "date": "2024-08-01",
      "exit": "2024-09-27",
-     "entry": 88.5108,
+     "entry": 88.5109,
      "stop": 85.6569,
      "ret": 0.0128,
      "R": 0.3957,
@@ -276,40 +276,40 @@
     "ETF",
     "US"
    ],
-   "baseline_avg_ret_pct": 1.64,
-   "edge_vs_holding_pct": -1.29,
+   "baseline_avg_ret_pct": 1.62,
+   "edge_vs_holding_pct": -1.28,
    "train": {
-    "trades": 738,
-    "win_rate": 0.515,
-    "avg_R": 0.23,
-    "avg_ret_pct": 1.72,
-    "profit_factor": 1.52,
+    "trades": 737,
+    "win_rate": 0.516,
+    "avg_R": 0.233,
+    "avg_ret_pct": 1.74,
+    "profit_factor": 1.53,
     "max_dd_pct_at_1pct_risk": -53.9,
-    "cagr_pct_at_1pct_risk": 33.7,
-    "sharpe": 1.27,
+    "cagr_pct_at_1pct_risk": 34.3,
+    "sharpe": 1.28,
     "avg_days": 30.2
    },
    "test": {
-    "trades": 572,
-    "win_rate": 0.428,
-    "avg_R": -0.064,
-    "avg_ret_pct": 0.35,
-    "profit_factor": 0.88,
-    "max_dd_pct_at_1pct_risk": -47.6,
-    "cagr_pct_at_1pct_risk": -10.1,
-    "sharpe": -0.52,
+    "trades": 575,
+    "win_rate": 0.426,
+    "avg_R": -0.068,
+    "avg_ret_pct": 0.34,
+    "profit_factor": 0.87,
+    "max_dd_pct_at_1pct_risk": -48.5,
+    "cagr_pct_at_1pct_risk": -10.7,
+    "sharpe": -0.55,
     "avg_days": 30.2
    },
    "walk_forward": {
-    "trades": 1607,
+    "trades": 1610,
     "win_rate": 0.452,
-    "avg_R": 0.001,
+    "avg_R": -0.0,
     "avg_ret_pct": 0.8,
     "profit_factor": 1.0,
-    "max_dd_pct_at_1pct_risk": -73.5,
-    "cagr_pct_at_1pct_risk": -1.9,
-    "sharpe": 0.01,
-    "avg_days": 27.7
+    "max_dd_pct_at_1pct_risk": -74.2,
+    "cagr_pct_at_1pct_risk": -2.3,
+    "sharpe": -0.0,
+    "avg_days": 27.6
    },
    "test_by_market": {
     "ETF": {
@@ -324,20 +324,20 @@
      "avg_days": 29.7
     },
     "US": {
-     "trades": 477,
-     "win_rate": 0.438,
-     "avg_R": -0.01,
-     "avg_ret_pct": 0.57,
-     "profit_factor": 0.98,
-     "max_dd_pct_at_1pct_risk": -32.7,
-     "cagr_pct_at_1pct_risk": -2.5,
-     "sharpe": -0.07,
-     "avg_days": 30.3
+     "trades": 480,
+     "win_rate": 0.435,
+     "avg_R": -0.016,
+     "avg_ret_pct": 0.55,
+     "profit_factor": 0.97,
+     "max_dd_pct_at_1pct_risk": -32.6,
+     "cagr_pct_at_1pct_risk": -3.2,
+     "sharpe": -0.11,
+     "avg_days": 30.2
     }
    },
-   "p_value": 0.848,
+   "p_value": 0.8692,
    "p_value_adjusted": 1.0,
-   "avg_ret_pct_in_zar_test": 0.19,
+   "avg_ret_pct_in_zar_test": 0.2,
    "status": "research",
    "last_trades": [
     {
@@ -534,8 +534,8 @@
    "markets": [
     "US"
    ],
-   "baseline_avg_ret_pct": 1.88,
-   "edge_vs_holding_pct": 0.08,
+   "baseline_avg_ret_pct": 1.87,
+   "edge_vs_holding_pct": 0.09,
    "train": {
     "trades": 155,
     "win_rate": 0.342,
@@ -543,7 +543,7 @@
     "avg_ret_pct": 2.76,
     "profit_factor": 1.79,
     "max_dd_pct_at_1pct_risk": -30.6,
-    "cagr_pct_at_1pct_risk": 19.0,
+    "cagr_pct_at_1pct_risk": 19.1,
     "sharpe": 0.94,
     "avg_days": 27.7
    },
@@ -554,7 +554,7 @@
     "avg_ret_pct": 1.96,
     "profit_factor": 1.33,
     "max_dd_pct_at_1pct_risk": -25.6,
-    "cagr_pct_at_1pct_risk": 10.7,
+    "cagr_pct_at_1pct_risk": 10.6,
     "sharpe": 0.59,
     "avg_days": 28.2
    },
@@ -577,7 +577,7 @@
      "avg_ret_pct": 1.96,
      "profit_factor": 1.33,
      "max_dd_pct_at_1pct_risk": -25.6,
-     "cagr_pct_at_1pct_risk": 10.7,
+     "cagr_pct_at_1pct_risk": 10.6,
      "sharpe": 0.59,
      "avg_days": 28.2
     }
@@ -593,7 +593,7 @@
      "entry": 164.8645,
      "stop": 161.2696,
      "ret": 0.1212,
-     "R": 5.5605,
+     "R": 5.5606,
      "why": "time",
      "days": 60,
      "ticker": "TXN",
@@ -605,7 +605,7 @@
      "entry": 152.2993,
      "stop": 151.2775,
      "ret": -0.0152,
-     "R": -2.2654,
+     "R": -2.2653,
      "why": "stop",
      "days": 2,
      "ticker": "TXN",
@@ -614,7 +614,7 @@
     {
      "date": "2026-04-27",
      "exit": "2026-07-23",
-     "entry": 263.496,
+     "entry": 263.4959,
      "stop": 255.4381,
      "ret": 0.0668,
      "R": 2.1856,
@@ -663,7 +663,7 @@
      "date": "2024-04-18",
      "exit": "2024-07-16",
      "entry": 467.1525,
-     "stop": 437.6383,
+     "stop": 437.6382,
      "ret": 0.1051,
      "R": 1.6628,
      "why": "time",
@@ -686,8 +686,8 @@
     {
      "date": "2025-04-10",
      "exit": "2025-04-17",
-     "entry": 562.4048,
-     "stop": 522.8115,
+     "entry": 562.4047,
+     "stop": 522.8114,
      "ret": -0.1856,
      "R": -2.6369,
      "why": "stop",
@@ -699,7 +699,7 @@
      "date": "2025-08-19",
      "exit": "2025-08-26",
      "entry": 294.6819,
-     "stop": 283.4391,
+     "stop": 283.439,
      "ret": -0.0422,
      "R": -1.1048,
      "why": "stop",
@@ -761,7 +761,7 @@
      "entry": 72.2839,
      "stop": 71.1304,
      "ret": 0.1484,
-     "R": 9.3002,
+     "R": 9.3,
      "why": "time",
      "days": 60,
      "ticker": "WMT",
@@ -782,8 +782,8 @@
     "US",
     "JSE"
    ],
-   "baseline_avg_ret_pct": -1.06,
-   "edge_vs_holding_pct": -0.14,
+   "baseline_avg_ret_pct": -1.08,
+   "edge_vs_holding_pct": -0.12,
    "train": {
     "trades": 119,
     "win_rate": 0.361,
@@ -802,20 +802,20 @@
     "avg_ret_pct": -1.2,
     "profit_factor": 0.51,
     "max_dd_pct_at_1pct_risk": -43.6,
-    "cagr_pct_at_1pct_risk": -13.7,
+    "cagr_pct_at_1pct_risk": -13.6,
     "sharpe": -1.72,
     "avg_days": 8.8
    },
    "walk_forward": {
-    "trades": 272,
-    "win_rate": 0.261,
-    "avg_R": -0.426,
-    "avg_ret_pct": -1.61,
-    "profit_factor": 0.49,
-    "max_dd_pct_at_1pct_risk": -70.0,
-    "cagr_pct_at_1pct_risk": -15.6,
-    "sharpe": -1.93,
-    "avg_days": 10.9
+    "trades": 275,
+    "win_rate": 0.284,
+    "avg_R": -0.397,
+    "avg_ret_pct": -1.41,
+    "profit_factor": 0.51,
+    "max_dd_pct_at_1pct_risk": -68.7,
+    "cagr_pct_at_1pct_risk": -14.8,
+    "sharpe": -1.81,
+    "avg_days": 10.7
    },
    "test_by_market": {
     "JSE": {
@@ -836,7 +836,7 @@
      "avg_ret_pct": -1.12,
      "profit_factor": 0.5,
      "max_dd_pct_at_1pct_risk": -42.9,
-     "cagr_pct_at_1pct_risk": -13.4,
+     "cagr_pct_at_1pct_risk": -13.3,
      "sharpe": -1.71,
      "avg_days": 8.7
     }
@@ -861,7 +861,7 @@
     {
      "date": "2025-05-23",
      "exit": "2025-06-02",
-     "entry": 286.0155,
+     "entry": 286.0154,
      "stop": 296.0045,
      "ret": -0.0389,
      "R": -1.1145,
@@ -886,7 +886,7 @@
      "date": "2023-04-27",
      "exit": "2023-05-25",
      "entry": 144.0782,
-     "stop": 149.0969,
+     "stop": 149.097,
      "ret": 0.0184,
      "R": 0.5288,
      "why": "time",
@@ -933,8 +933,8 @@
     {
      "date": "2023-03-15",
      "exit": "2023-04-13",
-     "entry": 29.6699,
-     "stop": 32.3672,
+     "entry": 29.3654,
+     "stop": 32.035,
      "ret": -0.0226,
      "R": -0.2487,
      "why": "time",
@@ -1040,8 +1040,8 @@
    "markets": [
     "JSE"
    ],
-   "baseline_avg_ret_pct": -1.31,
-   "edge_vs_holding_pct": -2.33,
+   "baseline_avg_ret_pct": -1.32,
+   "edge_vs_holding_pct": -2.32,
    "train": {
     "trades": 104,
     "win_rate": 0.49,
@@ -1065,15 +1065,15 @@
     "avg_days": 15.7
    },
    "walk_forward": {
-    "trades": 384,
-    "win_rate": 0.37,
-    "avg_R": -0.132,
-    "avg_ret_pct": -1.64,
-    "profit_factor": 0.72,
-    "max_dd_pct_at_1pct_risk": -61.5,
-    "cagr_pct_at_1pct_risk": -6.4,
-    "sharpe": -0.92,
-    "avg_days": 20.9
+    "trades": 354,
+    "win_rate": 0.376,
+    "avg_R": -0.123,
+    "avg_ret_pct": -1.49,
+    "profit_factor": 0.75,
+    "max_dd_pct_at_1pct_risk": -61.7,
+    "cagr_pct_at_1pct_risk": -6.3,
+    "sharpe": -0.85,
+    "avg_days": 21.8
    },
    "test_by_market": {
     "JSE": {
@@ -1097,7 +1097,7 @@
      "date": "2023-02-10",
      "exit": "2023-03-10",
      "entry": 1893.801,
-     "stop": 2098.6714,
+     "stop": 2098.6712,
      "ret": 0.0421,
      "R": 0.3895,
      "why": "time",
@@ -1193,7 +1193,7 @@
      "date": "2025-12-10",
      "exit": "2026-01-13",
      "entry": 18371.239,
-     "stop": 21890.0001,
+     "stop": 21889.9981,
      "ret": 0.09,
      "R": 0.4698,
      "why": "time",
@@ -1217,7 +1217,7 @@
      "date": "2024-01-17",
      "exit": "2024-01-26",
      "entry": 6602.0801,
-     "stop": 6853.8945,
+     "stop": 6853.895,
      "ret": -0.0477,
      "R": -1.2498,
      "why": "stop",
@@ -1229,7 +1229,7 @@
      "date": "2024-03-05",
      "exit": "2024-03-28",
      "entry": 6575.3607,
-     "stop": 6866.0226,
+     "stop": 6866.0221,
      "ret": -0.0522,
      "R": -1.181,
      "why": "stop",
@@ -1253,7 +1253,7 @@
      "date": "2023-10-25",
      "exit": "2023-11-22",
      "entry": 5786.7098,
-     "stop": 6412.064,
+     "stop": 6412.0645,
      "ret": -0.0182,
      "R": -0.1683,
      "why": "time",
@@ -1286,14 +1286,14 @@
     "ETF"
    ],
    "train": {
-    "trades": 183,
-    "win_rate": 0.601,
-    "avg_R": 0.192,
-    "avg_ret_pct": 0.96,
-    "profit_factor": 1.47,
-    "max_dd_pct_at_1pct_risk": -14.8,
-    "cagr_pct_at_1pct_risk": 6.5,
-    "sharpe": 0.86,
+    "trades": 180,
+    "win_rate": 0.594,
+    "avg_R": 0.174,
+    "avg_ret_pct": 0.87,
+    "profit_factor": 1.42,
+    "max_dd_pct_at_1pct_risk": -14.3,
+    "cagr_pct_at_1pct_risk": 5.8,
+    "sharpe": 0.77,
     "avg_days": 21.0
    },
    "test": {
@@ -1309,7 +1309,7 @@
    },
    "walk_forward": {},
    "test_by_market": {},
-   "avg_excess_vs_spy_pct_train": -0.03,
+   "avg_excess_vs_spy_pct_train": -0.05,
    "avg_excess_vs_spy_pct_test": -0.97,
    "baseline_avg_ret_pct": null,
    "edge_vs_holding_pct": -0.97,
